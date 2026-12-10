@@ -1016,8 +1016,23 @@ table.data-table tbody tr.clickable {
   }
 
   .brand-title {
-    font-size: 18px;
-    white-space: nowrap;
+    font-size: 16px;
+    line-height: 1.08;
+  }
+
+  .team-filter-inner {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .team-filter-inner::-webkit-scrollbar {
+    display: none;
+  }
+
+  .team-chip {
+    flex-shrink: 0;
   }
 
   .brand-sub {
