@@ -1,0 +1,8114 @@
+[
+  {
+    "game_id": 144954,
+    "season_id": "201109",
+    "date_iso": "2011-09-15",
+    "date_raw": "Thursday Sep 15, 2011",
+    "time_raw": "7:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "64",
+    "ref2": "24",
+    "home_team_id": 14799,
+    "home_team": "Hockey Socks",
+    "home_score": 4,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 14799,
+    "opponent_name": "Hockey Socks",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Default Goal",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "01",
+        "player_name": "Shawn MacKinnon",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Andrew Capling",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Leo Dell'Anno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Blair Mahaney",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scott Green",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "James McBride",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Casey Witham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "80",
+        "player_name": "Stipe Antolos",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Trevor Watson",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Joe Ammaturo",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Everett Chubbs",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "01",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Shawn MacKinnon",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Trevor Watson",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "James McBride",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "92",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Everett Chubbs",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "91",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mike Terlecky",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 145175,
+    "season_id": "201109",
+    "date_iso": "2011-09-22",
+    "date_raw": "Thursday Sep 22, 2011",
+    "time_raw": "10:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "49",
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 1,
+    "away_team_id": 15059,
+    "away_team": "Iceholes",
+    "away_score": 3,
+    "is_blue_devils_home": true,
+    "opponent_id": 15059,
+    "opponent_name": "Iceholes",
+    "bd_score": 1,
+    "opp_score": 3,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Chris Greenfield",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "3",
+        "player_name": "Ian Moore",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Alex Shang",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Rick Stoddart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Jose Soares",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "Matthieu Giard",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren Smith",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Bennett Kavals",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Duane Smith",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Jason Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Chris Greenfield",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "32",
+        "player_name": "John Bradbury",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "35",
+        "player_name": "Ryan Collings",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "James Vasiliadis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Richard Perng",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Clement Ma",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Maciel",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Bennett Kavals",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "35",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Collings",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "96",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Clement Ma",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "21",
+        "player_name": "Ryan Maciel",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "11",
+        "player_name": "Jose Soares",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": null,
+    "season_id": "201109",
+    "date_iso": "2011-09-29",
+    "date_raw": "Sep 29",
+    "time_raw": "01:01 AM",
+    "rink": "Bye Week",
+    "status": "Bye Week",
+    "league_banner": null,
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": null,
+    "away_team_id": 14855,
+    "away_team": "Blade Runners",
+    "away_score": null,
+    "is_blue_devils_home": true,
+    "opponent_id": 14855,
+    "opponent_name": "Blade Runners",
+    "bd_score": null,
+    "opp_score": null,
+    "result": "BYE",
+    "home_goalie": null,
+    "away_goalie": null,
+    "bd_goalie": null,
+    "has_gamesheet": false,
+    "home_roster": [],
+    "away_roster": [],
+    "home_scoring": [],
+    "away_scoring": [],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 145394,
+    "season_id": "201109",
+    "date_iso": "2011-10-03",
+    "date_raw": "Monday Oct 3, 2011",
+    "time_raw": "7:30PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 1,
+    "away_team_id": 14855,
+    "away_team": "Blade Runners",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14855,
+    "opponent_name": "Blade Runners",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Jeff Baines",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Jeff Baines",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Eymard Angulo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ian Cowan",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "8",
+        "player_name": "Steven Biczok",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "10",
+        "player_name": "amit mistry",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "David Upshall",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Hardeep Mithra",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Lee Reboredo",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "17a",
+        "player_name": "Aldwin Oliveros",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Baljit More",
+        "g": 4,
+        "a": 0,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Cory Kawa",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Chris Gurney",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Mike Winter",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "62",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Causi",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Baljit More",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Baljit More",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lee Reboredo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Baljit More",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lee Reboredo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Baljit More",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Mario Delgadinho",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Mario Delgadinho",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Ian Cowan",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Steven Biczok",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Steven Biczok",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 145526,
+    "season_id": "201109",
+    "date_iso": "2011-10-06",
+    "date_raw": "Thursday Oct 6, 2011",
+    "time_raw": "9:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "29",
+    "ref2": null,
+    "home_team_id": 15071,
+    "home_team": "Brampton Bullets",
+    "home_score": 5,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 0,
+    "is_blue_devils_home": false,
+    "opponent_id": 15071,
+    "opponent_name": "Brampton Bullets",
+    "bd_score": 0,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Saul Morales",
+    "away_goalie": "Christena Skinner",
+    "bd_goalie": "Christena Skinner",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Tom Zdolec",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Craig Cameron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "David Cameron",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "32",
+        "player_name": "Larry McKenna",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Len Papp",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Jon Baker",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "55",
+        "player_name": "Ken Colley",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Michael Grierson",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Scott Cameron",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Saul Morales",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Christena Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6b",
+        "player_name": "Andrew Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Mario Delgadinho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Tom Zdolec",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "55",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ken Colley",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "89",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Scott Cameron",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "66",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Grierson",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Cameron",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "17",
+        "player_name": "David Cameron",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "44",
+        "player_name": "Jon Baker",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 145621,
+    "season_id": "201109",
+    "date_iso": "2011-10-13",
+    "date_raw": "Thursday Oct 13, 2011",
+    "time_raw": "8:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "43",
+    "ref2": null,
+    "home_team_id": 15005,
+    "home_team": "That Team",
+    "home_score": 4,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 15005,
+    "opponent_name": "That Team",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Louie De Ruvo",
+    "away_goalie": "Christena Skinner",
+    "bd_goalie": "Christena Skinner",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Bob Barron",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "scott lawrie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "STEVEN Paiva",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Mark Lambe",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Nick Minicucci",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Rick Gennaro",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Bilal Rabah",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Alexei Daniline",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Louie De Ruvo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "40",
+        "player_name": "David Martin",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "45",
+        "player_name": "Steve Mendoza",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "63",
+        "player_name": "Paul Ferreira",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "sam kyriakopoulos",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Bryan Carreira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Christena Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "72",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "sam kyriakopoulos",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "63",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Paul Ferreira",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Gennaro",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "STEVEN Paiva",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Aleks Uzelac",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Too Many Men"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 145821,
+    "season_id": "201109",
+    "date_iso": "2011-10-20",
+    "date_raw": "Thursday Oct 20, 2011",
+    "time_raw": "8:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15081,
+    "home_team": "Mississauga Zombies",
+    "home_score": 5,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 0,
+    "is_blue_devils_home": false,
+    "opponent_id": 15081,
+    "opponent_name": "Mississauga Zombies",
+    "bd_score": 0,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Glen Plumridge",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Johnny Garcia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Lauren Terrell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Andrew Hrushowy",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Stacey Christian",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "jeffrey gillingham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Nicholas Turner",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Jonathan Thomas",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Daryl Hellewell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "34",
+        "player_name": "Glen Plumridge",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Trevor McLean",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "glenn whitter",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "71",
+        "player_name": "Anthony Turner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Scott Lillie",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Adam Murphy",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "84",
+        "player_name": "Michael Reilly",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "98",
+        "player_name": "Darren Lee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nicholas Turner",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "77",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Adam Murphy",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nicholas Turner",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nicholas Turner",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "75",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Scott Lillie",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "55",
+        "player_name": "glenn whitter",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "84",
+        "player_name": "Michael Reilly",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "95",
+        "player_name": "Michael Gordon",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "73",
+        "player_name": "Nick Quach",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ]
+  },
+  {
+    "game_id": 146006,
+    "season_id": "201109",
+    "date_iso": "2011-10-27",
+    "date_raw": "Thursday Oct 27, 2011",
+    "time_raw": "7:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "19",
+    "ref2": null,
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 0,
+    "away_team_id": 14822,
+    "away_team": "Brampton Rangers",
+    "away_score": 5,
+    "is_blue_devils_home": true,
+    "opponent_id": 14822,
+    "opponent_name": "Brampton Rangers",
+    "bd_score": 0,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Thao Dam",
+    "away_goalie": "Rodney Minden",
+    "bd_goalie": "Thao Dam",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "31",
+        "player_name": "Thao Dam",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Rodney Minden",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "06",
+        "player_name": "Kevin Trac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ching Mac",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Brian Ellul",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Jason Mazaris",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Roy Marra",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "27",
+        "player_name": "Andrew Carolan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Simon Chung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Rick Naismith",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Peter Kelcey",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "76",
+        "player_name": "Omar Ismail",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Taylor Smyth",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Randy Grochowski",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brian Ellul",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "55",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Naismith",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "55",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Naismith",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ching Mac",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "66",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Peter Kelcey",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "25",
+        "player_name": "Roy Marra",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 146191,
+    "season_id": "201109",
+    "date_iso": "2011-11-03",
+    "date_raw": "Thursday Nov 3, 2011",
+    "time_raw": "9:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "17",
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 0,
+    "away_team_id": 14855,
+    "away_team": "Blade Runners",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 14855,
+    "opponent_name": "Blade Runners",
+    "bd_score": 0,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Christena Skinner",
+    "away_goalie": "Jeff Baines",
+    "bd_goalie": "Christena Skinner",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Christena Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Jeff Baines",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Eymard Angulo",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "SHELLEY GAUDET",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ian Cowan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Steven Biczok",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "amit mistry",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Hardeep Mithra",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "14",
+        "player_name": "Lee Reboredo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Baljit More",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Cory Kawa",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Chris Gurney",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Mike Winter",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "88",
+        "player_name": "Rolando Mabalay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Eymard Angulo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "amit mistry",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Baljit More",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Baljit More",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "21",
+        "player_name": "Ryan Maciel",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "66",
+        "player_name": "Mike Winter",
+        "pim": 2,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "10",
+        "player_name": "amit mistry",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "Hardeep Mithra",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ]
+  },
+  {
+    "game_id": 146372,
+    "season_id": "201109",
+    "date_iso": "2011-11-10",
+    "date_raw": "Thursday Nov 10, 2011",
+    "time_raw": "7:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "83",
+    "home_team_id": 14799,
+    "home_team": "Hockey Socks",
+    "home_score": 5,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 14799,
+    "opponent_name": "Hockey Socks",
+    "bd_score": 2,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Jana Emond",
+    "away_goalie": "Thao Dam",
+    "bd_goalie": "Thao Dam",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "01",
+        "player_name": "Shawn MacKinnon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Andrew Capling",
+        "g": 1,
+        "a": 3,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Gary Hogan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Leo Dell'Anno",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Blair Mahaney",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scott Green",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Casey Witham",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Dave Dunaway",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Jana Emond",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "80",
+        "player_name": "Stipe Antolos",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Trevor Watson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Joe Ammaturo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Everett Chubbs",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "8b",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "Thao Dam",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dave Dunaway",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "2",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Andrew Capling",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "92",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Everett Chubbs",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dave Dunaway",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dave Dunaway",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "charles edwards",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6",
+        "player_name": "Blair Mahaney",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 146577,
+    "season_id": "201109",
+    "date_iso": "2011-11-17",
+    "date_raw": "Thursday Nov 17, 2011",
+    "time_raw": "9:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 5,
+    "away_team_id": 15059,
+    "away_team": "Iceholes",
+    "away_score": 0,
+    "is_blue_devils_home": true,
+    "opponent_id": 15059,
+    "opponent_name": "Iceholes",
+    "bd_score": 5,
+    "opp_score": 0,
+    "result": "W",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Chris Greenfield",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6b",
+        "player_name": "Andrew Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6c",
+        "player_name": "Derek Diette",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8b",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "4",
+        "player_name": "Alex Shang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Rick Stoddart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Joe Ha",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Jose Soares",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Matthieu Giard",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren Smith",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Bennett Kavals",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "24",
+        "player_name": "Jason Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "29",
+        "player_name": "Chris Greenfield",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "32",
+        "player_name": "John Bradbury",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Marc Bertrand",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "James Vasiliadis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Richard Perng",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Clement Ma",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "61",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Steve Causi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6DDiette",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": null,
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6DDiette",
+        "player_name": null,
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6DDiette",
+        "player_name": null,
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "Bennett Kavals",
+        "pim": 2,
+        "infraction": "Goaltender Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Joe Ha",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 146762,
+    "season_id": "201109",
+    "date_iso": "2011-11-24",
+    "date_raw": "Thursday Nov 24, 2011",
+    "time_raw": "9:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "19",
+    "home_team_id": 15071,
+    "home_team": "Brampton Bullets",
+    "home_score": 4,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 15071,
+    "opponent_name": "Brampton Bullets",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Saul Morales",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Ryan Tomba",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Tom Zdolec",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Coutney Owen",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Craig Cameron",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Greg Jemmett",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Len Papp",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Jon Baker",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Ken Colley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Rob Pogue",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Scott Cameron",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Saul Morales",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6b",
+        "player_name": "Andrew Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "27",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Greg Jemmett",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Craig Cameron",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "44",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jon Baker",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "39",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Len Papp",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "95",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Gordon",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 146952,
+    "season_id": "201109",
+    "date_iso": "2011-12-01",
+    "date_raw": "Thursday Dec 1, 2011",
+    "time_raw": "8:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "83",
+    "ref2": null,
+    "home_team_id": 15005,
+    "home_team": "That Team",
+    "home_score": 3,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 15005,
+    "opponent_name": "That Team",
+    "bd_score": 1,
+    "opp_score": 3,
+    "result": "L",
+    "home_goalie": "Default Goal",
+    "away_goalie": "Christena Skinner",
+    "bd_goalie": "Christena Skinner",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Bob Barron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "scott lawrie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "STEVEN Paiva",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Nick Minicucci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Rick Gennaro",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "17",
+        "player_name": "Dawn Stringer",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Bilal Rabah",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Alexei Daniline",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "45",
+        "player_name": "Steve Mendoza",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "63",
+        "player_name": "Paul Ferreira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "sam kyriakopoulos",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "John Spracklin",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Bryan Carreira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Christena Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6b",
+        "player_name": "Andrew Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "STEVEN Paiva",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Gennaro",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "STEVEN Paiva",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "charles edwards",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "16",
+        "player_name": "Rick Gennaro",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 147157,
+    "season_id": "201109",
+    "date_iso": "2011-12-08",
+    "date_raw": "Thursday Dec 8, 2011",
+    "time_raw": "10:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "29",
+    "ref2": "50",
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 4,
+    "away_team_id": 15081,
+    "away_team": "Mississauga Zombies",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 15081,
+    "opponent_name": "Mississauga Zombies",
+    "bd_score": 4,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Glen Plumridge",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6b",
+        "player_name": "Andrew Wong",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 17
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Lauren Terrell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Andrew Hrushowy",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Stacey Christian",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Nicholas Turner",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "Jonathan Thomas",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Jason Thomas",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Daryl Hellewell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "34",
+        "player_name": "Glen Plumridge",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "glenn whitter",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "71",
+        "player_name": "Anthony Turner",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Scott Lillie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "98",
+        "player_name": "Darren Lee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Craig Rhodes",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6b",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Andrew Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Stacey Christian",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "55",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "glenn whitter",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "71",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Turner",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "71",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Turner",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nicholas Turner",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Thomas",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "charles edwards",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "4",
+        "player_name": "Craig Rhodes",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6b",
+        "player_name": "Andrew Wong",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6b",
+        "player_name": "Andrew Wong",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6b",
+        "player_name": "Andrew Wong",
+        "pim": 5,
+        "infraction": "Match"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6b",
+        "player_name": "Andrew Wong",
+        "pim": 10,
+        "infraction": "Game Misconduct"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "55",
+        "player_name": "glenn whitter",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "17",
+        "player_name": "Nicholas Turner",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 147197,
+    "season_id": "201109",
+    "date_iso": "2011-12-15",
+    "date_raw": "Thursday Dec 15, 2011",
+    "time_raw": "10:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "64",
+    "home_team_id": 14822,
+    "home_team": "Brampton Rangers",
+    "home_score": 3,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 0,
+    "is_blue_devils_home": false,
+    "opponent_id": 14822,
+    "opponent_name": "Brampton Rangers",
+    "bd_score": 0,
+    "opp_score": 3,
+    "result": "L",
+    "home_goalie": "Rodney Minden",
+    "away_goalie": "Default Goal",
+    "bd_goalie": "Default Goal",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Rodney Minden",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "06",
+        "player_name": "Kevin Trac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ching Mac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Craig Lockie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Brian Ellul",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Jason Mazaris",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "27",
+        "player_name": "Andrew Carolan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Simon Chung",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Rick Naismith",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Peter Kelcey",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Taylor Smyth",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Randy Grochowski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8b",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Mazaris",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "28",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Simon Chung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "66",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Peter Kelcey",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "20",
+        "player_name": "Jason Mazaris",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Too Many Men"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "21",
+        "player_name": "Ryan Maciel",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 147527,
+    "season_id": "201109",
+    "date_iso": "2011-12-22",
+    "date_raw": "Thursday Dec 22, 2011",
+    "time_raw": "7:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14855,
+    "home_team": "Blade Runners",
+    "home_score": 5,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 0,
+    "is_blue_devils_home": false,
+    "opponent_id": 14855,
+    "opponent_name": "Blade Runners",
+    "bd_score": 0,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Jeff Baines",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Jeff Baines",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Jeff Kruger",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ian Cowan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Steven Biczok",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "amit mistry",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "David Upshall",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Hardeep Mithra",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Lee Reboredo",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Baljit More",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Cory Kawa",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Chris Gurney",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Rolando Mabalay",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Upshall",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "amit mistry",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Baljit More",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "amit mistry",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lee Reboredo",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 147725,
+    "season_id": "201109",
+    "date_iso": "2012-01-05",
+    "date_raw": "Thursday Jan 5, 2012",
+    "time_raw": "7:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "29",
+    "ref2": "23",
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 4,
+    "away_team_id": 14799,
+    "away_team": "Hockey Socks",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14799,
+    "opponent_name": "Hockey Socks",
+    "bd_score": 4,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Jana Emond",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "01",
+        "player_name": "Shawn MacKinnon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Andrew Capling",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Gary Hogan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "6",
+        "player_name": "Blair Mahaney",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scott Green",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Casey Witham",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "30",
+        "player_name": "lee munro",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Jana Emond",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "34",
+        "player_name": "Dan Fleury",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "80",
+        "player_name": "Stipe Antolos",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Trevor Watson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "89",
+        "player_name": "Joe Ammaturo",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "charles edwards",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Maciel",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Zathureczky",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Blair Mahaney",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "89",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Joe Ammaturo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Blair Mahaney",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Blair Mahaney",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Casey Witham",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gary Hogan",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "88",
+        "player_name": "Trevor Watson",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "3",
+        "player_name": "Gary Hogan",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 147928,
+    "season_id": "201109",
+    "date_iso": "2012-01-12",
+    "date_raw": "Thursday Jan 12, 2012",
+    "time_raw": "10:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "49",
+    "ref2": null,
+    "home_team_id": 15059,
+    "home_team": "Iceholes",
+    "home_score": 1,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 3,
+    "is_blue_devils_home": false,
+    "opponent_id": 15059,
+    "opponent_name": "Iceholes",
+    "bd_score": 3,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "Default Goal",
+    "away_goalie": "Christena Skinner",
+    "bd_goalie": "Christena Skinner",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "3",
+        "player_name": "Ian Moore",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Alex Shang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Rick Stoddart",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Joe Ha",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Jose Soares",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Darren Smith",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Bennett Kavals",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "24",
+        "player_name": "Jason Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "32",
+        "player_name": "John Bradbury",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Marc Bertrand",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "86",
+        "player_name": "James Vasiliadis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Christena Skinner",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6c",
+        "player_name": "Derek Diette",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Stoddart",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "Bennett Kavals",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "6c",
+        "player_name": "Derek Diette",
+        "pim": 2,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "9",
+        "player_name": "Lowell Selorio",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": null,
+    "season_id": "201109",
+    "date_iso": "2012-01-19",
+    "date_raw": "Jan 19",
+    "time_raw": "02:01 AM",
+    "rink": "Bye Week",
+    "status": "Bye Week",
+    "league_banner": null,
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": null,
+    "away_team_id": 15071,
+    "away_team": "Brampton Bullets",
+    "away_score": null,
+    "is_blue_devils_home": true,
+    "opponent_id": 15071,
+    "opponent_name": "Brampton Bullets",
+    "bd_score": null,
+    "opp_score": null,
+    "result": "BYE",
+    "home_goalie": null,
+    "away_goalie": null,
+    "bd_goalie": null,
+    "has_gamesheet": false,
+    "home_roster": [],
+    "away_roster": [],
+    "home_scoring": [],
+    "away_scoring": [],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 148278,
+    "season_id": "201109",
+    "date_iso": "2012-01-26",
+    "date_raw": "Thursday Jan 26, 2012",
+    "time_raw": "8:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "24",
+    "ref2": "19",
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 3,
+    "away_team_id": 15005,
+    "away_team": "That Team",
+    "away_score": 3,
+    "is_blue_devils_home": true,
+    "opponent_id": 15005,
+    "opponent_name": "That Team",
+    "bd_score": 3,
+    "opp_score": 3,
+    "result": "T",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Louie De Ruvo",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8b",
+        "player_name": "Carlo Iaccino",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "6",
+        "player_name": "Joey Paradis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "scott lawrie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "STEVEN Paiva",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Rick Gennaro",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Dawn Stringer",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Louie De Ruvo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "45",
+        "player_name": "Steve Mendoza",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "72",
+        "player_name": "sam kyriakopoulos",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Bryan Carreira",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": null,
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "61",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Steve Causi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "72",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "sam kyriakopoulos",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "92",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Bryan Carreira",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rick Gennaro",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "45",
+        "player_name": "Steve Mendoza",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "11",
+        "player_name": "STEVEN Paiva",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ]
+  },
+  {
+    "game_id": 148474,
+    "season_id": "201109",
+    "date_iso": "2012-02-02",
+    "date_raw": "Thursday Feb 2, 2012",
+    "time_raw": "8:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "19",
+    "ref2": null,
+    "home_team_id": 15081,
+    "home_team": "Mississauga Zombies",
+    "home_score": 3,
+    "away_team_id": 15013,
+    "away_team": "Tar Heels",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 15081,
+    "opponent_name": "Mississauga Zombies",
+    "bd_score": 5,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "Glen Plumridge",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Lauren Terrell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Andrew Hrushowy",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "jeffrey gillingham",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Jonathan Thomas",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "22",
+        "player_name": "Jason Thomas",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Daryl Hellewell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "34",
+        "player_name": "Glen Plumridge",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Trevor McLean",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "glenn whitter",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "75",
+        "player_name": "Scott Lillie",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "98",
+        "player_name": "Darren Lee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "jeffrey gillingham",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Andrew Hrushowy",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Andrew Hrushowy",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "61",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Steve Causi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "charles edwards",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "95",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Gordon",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "Jonathan Thomas",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "75",
+        "player_name": "Scott Lillie",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 148555,
+    "season_id": "201109",
+    "date_iso": "2012-02-06",
+    "date_raw": "Monday Feb 6, 2012",
+    "time_raw": "7:30PM",
+    "rink": "Spectator",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "82",
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 4,
+    "away_team_id": 15071,
+    "away_team": "Brampton Bullets",
+    "away_score": 2,
+    "is_blue_devils_home": true,
+    "opponent_id": 15071,
+    "opponent_name": "Brampton Bullets",
+    "bd_score": 4,
+    "opp_score": 2,
+    "result": "W",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Saul Morales",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 1,
+        "a": 3,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Ryan Tomba",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "5",
+        "player_name": "Dwight Cameron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "Tom Zdolec",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Coutney Owen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "David Cameron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "39",
+        "player_name": "Len Papp",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Jon Baker",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Rob Pogue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Scott Cameron",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Saul Morales",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "95",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Gordon",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Aleks Uzelac",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "39",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Len Papp",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "39",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Len Papp",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "95",
+        "player_name": "Michael Gordon",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "2",
+        "player_name": "Ryan Tomba",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "5",
+        "player_name": "Dwight Cameron",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "2",
+        "player_name": "Ryan Tomba",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ]
+  },
+  {
+    "game_id": 148682,
+    "season_id": "201109",
+    "date_iso": "2012-02-09",
+    "date_raw": "Thursday Feb 9, 2012",
+    "time_raw": "10:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": "83",
+    "ref2": null,
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 3,
+    "away_team_id": 14822,
+    "away_team": "Brampton Rangers",
+    "away_score": 5,
+    "is_blue_devils_home": true,
+    "opponent_id": 14822,
+    "opponent_name": "Brampton Rangers",
+    "bd_score": 3,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Rodney Minden",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Jamie Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Rodney Minden",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "06",
+        "player_name": "Kevin Trac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Ching Mac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "12",
+        "player_name": "Craig Lockie",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Brian Ellul",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Jason Mazaris",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Roy Marra",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Andrew Carolan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Simon Chung",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Rick Naismith",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "76",
+        "player_name": "Omar Ismail",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Taylor Smyth",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Randy Grochowski",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Aleks Uzelac",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Craig Rhodes",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Mazaris",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "28",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Simon Chung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Mazaris",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Craig Lockie",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "93",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Randy Grochowski",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "4",
+        "player_name": "Craig Rhodes",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Ching Mac",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      }
+    ]
+  },
+  {
+    "game_id": 148860,
+    "season_id": "201109",
+    "date_iso": "2012-02-16",
+    "date_raw": "Thursday Feb 16, 2012",
+    "time_raw": "8:45PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Winter 2011/12 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "83",
+    "home_team_id": 15013,
+    "home_team": "Tar Heels",
+    "home_score": 2,
+    "away_team_id": 14855,
+    "away_team": "Blade Runners",
+    "away_score": 5,
+    "is_blue_devils_home": true,
+    "opponent_id": 14855,
+    "opponent_name": "Blade Runners",
+    "bd_score": 2,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Jeff Baines",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "charles edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8b",
+        "player_name": "Carlo Iaccino",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "David Stewart",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Trevor Thatcher",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Ryan Maciel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Sukhi Khaira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "73",
+        "player_name": "Nick Quach",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "95",
+        "player_name": "Michael Gordon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Jeff Baines",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Eymard Angulo",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "SHELLEY GAUDET",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Jeff Kruger",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ian Cowan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Steven Biczok",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "amit mistry",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "David Upshall",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Hardeep Mithra",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Lee Reboredo",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Baljit More",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Cory Kawa",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Chris Gurney",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Mike Winter",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Rolando Mabalay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8b",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Nick Quach",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "44",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Gurney",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "amit mistry",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Eymard Angulo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "44",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Gurney",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lee Reboredo",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "61",
+        "player_name": "Steve Causi",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": []
+  }
+]

@@ -1,0 +1,42 @@
+name: Sync Blue Devils & Rebuild Career Hub
+
+on:
+  schedule:
+    # Every Thursday at 14:30 UTC (~9:30 AM EST / 10:30 AM EDT), 30 min after Blue Devils' weekly refresh
+    - cron: "30 14 * * 4"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-career:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Pull latest Blue Devils SQLite & rebuild Career Hub
+        run: |
+          python3 scripts/build_career_db.py --fetch-bd
+          python3 scripts/export_career_dashboard.py
+
+      - name: Commit updated career database & JSON
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/career.sqlite data/external/bluedevils.sqlite docs/data/career.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Auto-sync Blue Devils & update Career Hub ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No career stat changes detected."
+          fi

@@ -1,0 +1,18 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+,201309,2013-12-01,Dec 01,01:10 PM,Rinx 2,Unplayed/Cancelled,16568,True North Senators,,16571,True North Predators,,False,16568,True North Senators,,,UNPLAYED,,,,,,False
+,201309,2013-12-08,Dec 08,01:10 PM,Rinx 2,Unplayed/Cancelled,16571,True North Predators,,16569,True North Sabres,,True,16569,True North Sabres,,,UNPLAYED,,,,,,False
+,201309,2013-12-15,Dec 15,01:10 PM,Rinx 2,Unplayed/Cancelled,16570,True North Wild,,16571,True North Predators,,False,16570,True North Wild,,,UNPLAYED,,,,,,False
+,201309,2013-12-22,Dec 22,12:10 PM,Rinx 2,Unplayed/Cancelled,16571,True North Predators,,16568,True North Senators,,True,16568,True North Senators,,,UNPLAYED,,,,,,False
+,201309,2014-01-05,Jan 05,12:10 PM,Rinx 2,Unplayed/Cancelled,16569,True North Sabres,,16571,True North Predators,,False,16569,True North Sabres,,,UNPLAYED,,,,,,False
+,201309,2014-01-12,Jan 12,12:10 PM,Rinx 2,Unplayed/Cancelled,16571,True North Predators,,16570,True North Wild,,True,16570,True North Wild,,,UNPLAYED,,,,,,False
+,201309,2014-01-19,Jan 19,01:10 PM,Rinx 2,Unplayed/Cancelled,16568,True North Senators,,16571,True North Predators,,False,16568,True North Senators,,,UNPLAYED,,,,,,False
+,201309,2014-01-26,Jan 26,12:10 PM,Rinx 2,Unplayed/Cancelled,16570,True North Wild,,16571,True North Predators,,False,16570,True North Wild,,,UNPLAYED,,,,,,False
+,201309,2014-02-02,Feb 02,01:10 PM,Rinx 2,Unplayed/Cancelled,16570,True North Wild,,16571,True North Predators,,False,16570,True North Wild,,,UNPLAYED,,,,,,False
+,201309,2014-02-09,Feb 09,12:10 PM,Rinx 2,Unplayed/Cancelled,16571,True North Predators,,16568,True North Senators,,True,16568,True North Senators,,,UNPLAYED,,,,,,False
+161105,201309,2014-02-23,"Sunday Feb 23, 2014",1:10PM,Rinx 2,Final,16568,True North Senators,4,16571,True North Predators,0,False,16568,True North Senators,0,4,L,Mark Bishop,Louis Sturm,Mark Bishop,,,True
+161298,201309,2014-03-02,"Sunday Mar 2, 2014",1:10PM,Rinx 2,Final,16571,True North Predators,1,16569,True North Sabres,1,True,16569,True North Sabres,1,1,T,Mark Bishop,Mark Bishop,thai nguyen,13,,True
+161418,201309,2014-03-09,"Sunday Mar 9, 2014",1:10PM,Rinx 2,Final,16570,True North Wild,6,16571,True North Predators,1,False,16570,True North Wild,1,6,L,Mark Bishop,Peter Jozwik,Mark Bishop,,,True
+161473,201309,2014-03-16,"Sunday Mar 16, 2014",12:10PM,Rinx 2,Final,16571,True North Predators,1,16568,True North Senators,4,True,16568,True North Senators,1,4,L,Mark Bishop,Mark Bishop,Brendon Lipchen,72,75,True
+161477,201309,2014-03-23,"Sunday Mar 23, 2014",12:10PM,Rinx 2,Final,16569,True North Sabres,4,16571,True North Predators,0,False,16569,True North Sabres,0,4,L,Mark Bishop,thai nguyen,Mark Bishop,13,,True
+161482,201309,2014-03-30,"Sunday Mar 30, 2014",4:10PM,Rinx 2,Final,16571,True North Predators,0,16570,True North Wild,3,True,16570,True North Wild,0,3,L,Mark Bishop,Mark Bishop,Peter Jozwik,,64,True
+161486,201309,2014-04-06,"Sunday Apr 6, 2014",8:10PM,Rinx 2,Final,16568,True North Senators,1,16571,True North Predators,3,False,16568,True North Senators,3,1,W,Mark Bishop,Louis Sturm,Mark Bishop,13,75,True

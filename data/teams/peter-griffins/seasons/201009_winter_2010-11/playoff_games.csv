@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201009,round_robin,Group A Round Robin,1A,Feb 27 07:10,Rinx 2,14463,Noobs,7,14267,Peter Griffins,2,False,(3rd Place - 5th Place),True,L
+201009,round_robin,Group A Round Robin,1B,Mar 06 12:00,Rinx 3,14245,Toronto Ice Dogs,9,14267,Peter Griffins,7,False,(1st Place - 5th Place),True,L
+201009,round_robin,Group A Round Robin,1C,Mar 13 04:40,Rinx 2,14245,Toronto Ice Dogs,8,14463,Noobs,10,False,(1st Place - 3rd Place),False,
+201009,round_robin,Semi-Final,Semi 1,Mar 20 07:30,Rinx 3,14463,Noobs,3,14226,Longhorns,4,False,(1st Group A - 2nd Group B),False,
+201009,round_robin,Final,Final,Mar 27 07:25,Rinx 2,14226,Longhorns,1,14245,Toronto Ice Dogs,6,False,,False,
+201009,round_robin,Group B Round Robin,2A,Feb 27 07:30,Rinx 3,14244,Toronto MIghty Pigs,1,14226,Longhorns,3,False,(4th Place - 6th Place),False,
+201009,round_robin,Group B Round Robin,2B,Mar 06 02:10,Rinx 2,14240,Demon Hawks,2,14226,Longhorns,1,False,(2nd Place - 6th Place),False,
+201009,round_robin,Group B Round Robin,2C,Mar 13 05:55,Rinx 2,14240,Demon Hawks,5,14244,Toronto MIghty Pigs,7,False,(2nd Place - 4th Place),False,
+201009,round_robin,Semi-Final,Semi 2,Mar 20 08:45,Rinx 3,14240,Demon Hawks,2,14245,Toronto Ice Dogs,5,False,(1st Group B - 2nd Group A),False,

@@ -1,0 +1,11 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+180370,201705,2017-05-07,"Sunday May 7, 2017",6:30PM,Rinx 1,Final,18907,Bobcats,1,18816,The Randy Savages,6,False,18907,Bobcats,6,1,W,Mark Bishop,Default Goal,Mark Bishop,86,,True
+180505,201705,2017-05-14,"Sunday May 14, 2017",5:30PM,Rinx 3,Final,18816,The Randy Savages,4,18803,Spoilers,9,True,18803,Spoilers,4,9,L,Default Goal,Default Goal,Rob Colburn,13,22,True
+180755,201705,2017-05-28,"Sunday May 28, 2017",9:30PM,Ford PC 3,Final,18901,Mighty Dukes,1,18816,The Randy Savages,6,False,18901,Mighty Dukes,6,1,W,Mark Bishop,Chris Kari,Mark Bishop,24,75,True
+180881,201705,2017-06-04,"Sunday Jun 4, 2017",7:15PM,Ford PC 4,Final,18816,The Randy Savages,6,18918,Super Seals,1,True,18918,Super Seals,6,1,W,Mark Bishop,Mark Bishop,Jason Lien,80,99,True
+181023,201705,2017-06-11,"Sunday Jun 11, 2017",9:15PM,Rinx 3,Final,18843,True North Admirals,1,18816,The Randy Savages,5,False,18843,True North Admirals,5,1,W,Mark Bishop,David Wainwright,Mark Bishop,,,True
+181162,201705,2017-06-18,"Sunday Jun 18, 2017",10:30PM,Rinx 2,Final,18816,The Randy Savages,6,18907,Bobcats,1,True,18907,Bobcats,6,1,W,Mark Bishop,Mark Bishop,Dan Stanghieri,,14,True
+181292,201705,2017-06-25,"Sunday Jun 25, 2017",9:00PM,Rinx 1,Final,18972,True North Komets,2,18816,The Randy Savages,6,False,18972,True North Komets,6,2,W,Mark Bishop,Logan Nash,Mark Bishop,14,,True
+181539,201705,2017-07-09,"Sunday Jul 9, 2017",6:45PM,Rinx 2,Final,18816,The Randy Savages,5,18901,Mighty Dukes,5,True,18901,Mighty Dukes,5,5,T,Mark Bishop,Mark Bishop,Chris Kari,99,91,True
+181674,201705,2017-07-16,"Sunday Jul 16, 2017",7:00PM,Ford PC 3,Final,18918,Super Seals,1,18816,The Randy Savages,5,False,18918,Super Seals,5,1,W,Mark Bishop,Jason Lien,Mark Bishop,83,,True
+181814,201705,2017-07-23,"Sunday Jul 23, 2017",8:00PM,Rinx 3,Final,18816,The Randy Savages,6,18843,True North Admirals,1,True,18843,True North Admirals,6,1,W,Mark Bishop,Mark Bishop,Pardeep Chahal,14,99,True

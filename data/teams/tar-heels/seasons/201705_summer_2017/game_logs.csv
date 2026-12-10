@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+180367,201705,2017-05-04,"Thursday May 4, 2017",11:00PM,Blue Rink,Final,18828,Tar Heels,8,18969,Toronto Jets,7,True,18969,Toronto Jets,8,7,W,Gord Rees,Gord Rees,Arron Gill,,,True
+180469,201705,2017-05-11,"Thursday May 11, 2017",6:00PM,Tire World - Gold,Final,18766,Paveal Roadrunners,8,18828,Tar Heels,7,False,18766,Paveal Roadrunners,7,8,L,Gord Rees,Tom Muringer,Gord Rees,,83,True
+180611,201705,2017-05-18,"Thursday May 18, 2017",7:15PM,Red Rink,Final,18828,Tar Heels,5,18824,Chicago Eye-Talians,4,True,18824,Chicago Eye-Talians,5,4,W,Gord Rees,Gord Rees,"George, is too fat, Tavares",75,49,True
+180717,201705,2017-05-25,"Thursday May 25, 2017",8:00PM,Blue Rink,Final,18828,Tar Heels,6,18717,SCHC,3,True,18717,SCHC,6,3,W,Paul Cesario,Paul Cesario,Stephen Seguin,,99,True
+180858,201705,2017-06-01,"Thursday Jun 1, 2017",9:15PM,Red Rink,Final,18776,Goapproval HC,3,18828,Tar Heels,4,False,18776,Goapproval HC,4,3,W,Paul Cesario,Damian Jarosz,Paul Cesario,49,99,True
+181004,201705,2017-06-08,"Thursday Jun 8, 2017",10:00PM,Blue Rink,Final,18969,Toronto Jets,4,18828,Tar Heels,7,False,18969,Toronto Jets,7,4,W,Gord Rees,Arron Gill,Gord Rees,43,,True
+181138,201705,2017-06-15,"Thursday Jun 15, 2017",9:45PM,Spectator,Final,18828,Tar Heels,3,18962,Hammersmith Hawks,3,True,18962,Hammersmith Hawks,3,3,T,Mike Causi,Mike Causi,Judson Stroud,49,97,True
+181246,201705,2017-06-22,"Thursday Jun 22, 2017",6:15PM,Red Rink,Final,18824,Chicago Eye-Talians,2,18828,Tar Heels,4,False,18824,Chicago Eye-Talians,4,2,W,Mike Causi,Jeff Lopez,Mike Causi,24,,True
+181412,201705,2017-06-29,"Thursday Jun 29, 2017",10:15PM,Red Rink,Final,18828,Tar Heels,5,18766,Paveal Roadrunners,6,True,18766,Paveal Roadrunners,5,6,L,Mike Causi,Mike Causi,Tom Muringer,83,,True
+181515,201705,2017-07-06,"Thursday Jul 6, 2017",8:15PM,Red Rink,Final,18828,Tar Heels,5,18776,Goapproval HC,3,True,18776,Goapproval HC,5,3,W,Mike Causi,Mike Causi,Damian Jarosz,43,59,True
+181653,201705,2017-07-13,"Thursday Jul 13, 2017",9:00PM,Tire World - Gold,Final,18798,Tailgators,1,18828,Tar Heels,6,False,18798,Tailgators,6,1,W,Mike Causi,Dillon Martin,Mike Causi,59,83,True
+181797,201705,2017-07-20,"Thursday Jul 20, 2017",10:00PM,Blue Rink,Final,18717,SCHC,4,18828,Tar Heels,7,False,18717,SCHC,7,4,W,Mike Causi,Stephen Seguin,Mike Causi,,99,True
+181941,201705,2017-07-27,"Thursday Jul 27, 2017",11:00PM,Blue Rink,Final,18828,Tar Heels,7,18969,Toronto Jets,5,True,18969,Toronto Jets,7,5,W,Mike Causi,Mike Causi,Arron Gill,37,,True

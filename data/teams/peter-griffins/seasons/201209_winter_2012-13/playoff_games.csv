@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201209,round_robin,Group A Round Robin,1A,Feb 24 08:25,Rinx 2,15793,Weekend Warriors,3,15810,Peter Griffins,4,False,(3rd Place - 5th Place),True,W
+201209,round_robin,Group A Round Robin,1B,Mar 03 09:40,Rinx 2,15520,Raagers,4,15810,Peter Griffins,2,False,(1st Place - 5th Place),True,L
+201209,round_robin,Group A Round Robin,1C,Mar 10 12:00,Rinx 3,15520,Raagers,4,15793,Weekend Warriors,2,False,(1st Place - 3rd Place),False,
+201209,round_robin,Semi-Final,Semi 1,Mar 17 02:00,Rinx 3,15520,Raagers,2,15503,Inferno,1,False,(1st Group A - 2nd Group B),False,
+201209,round_robin,Final,Final,Mar 24 07:40,Rinx 2,15520,Raagers,6,15668,Chiefskates,5,False,,False,
+201209,round_robin,Group B Round Robin,2A,Feb 24 08:45,Rinx 3,15503,Inferno,3,15668,Chiefskates,4,False,(4th Place - 6th Place),False,
+201209,round_robin,Group B Round Robin,2B,Mar 03 10:00,Rinx 3,15627,Roughnecks,5,15668,Chiefskates,3,False,(2nd Place - 6th Place),False,
+201209,round_robin,Group B Round Robin,2C,Mar 10 01:15,Rinx 3,15627,Roughnecks,3,15503,Inferno,4,False,(2nd Place - 4th Place),False,
+201209,round_robin,Semi-Final,Semi 2,Mar 17 02:10,Rinx 2,15668,Chiefskates,2,15810,Peter Griffins,1,False,(1st Group B - 2nd Group A),True,L

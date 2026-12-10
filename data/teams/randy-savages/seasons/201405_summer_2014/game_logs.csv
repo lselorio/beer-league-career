@@ -1,0 +1,11 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+161490,201405,2014-05-04,"Sunday May 4, 2014",9:30PM,Rinx 2,Final,16612,Randy Savages,1,16855,True North Red Wings,6,True,16855,True North Red Wings,1,6,L,Mark Bishop,Mark Bishop,Ted Francis,61,38,True
+161639,201405,2014-05-11,"Sunday May 11, 2014",10:30PM,Rinx 3,Final,16769,Toronto Renegades,9,16612,Randy Savages,4,False,16769,Toronto Renegades,4,9,L,Mark Bishop,Kevin Pettigrew,Mark Bishop,14,47,True
+161900,201405,2014-05-25,"Sunday May 25, 2014",7:00PM,Rinx 2,Final,16612,Randy Savages,0,16845,Cluster Pucks,4,True,16845,Cluster Pucks,0,4,L,Mark Bishop,Mark Bishop,HUGH MURPHY,19,,True
+162045,201405,2014-06-01,"Sunday Jun 1, 2014",8:30PM,Rinx 1,Final,16612,Randy Savages,1,16820,Ice Hawks,6,True,16820,Ice Hawks,1,6,L,Mark Bishop,Mark Bishop,Gianpaolo D'Amico,80,86,True
+162180,201405,2014-06-08,"Sunday Jun 8, 2014",8:00PM,Rinx 3,Final,16624,True North Wild,2,16612,Randy Savages,5,False,16624,True North Wild,5,2,W,Mark Bishop,Prashath Perry,Mark Bishop,31,14,True
+162336,201405,2014-06-15,"Sunday Jun 15, 2014",9:30PM,Rinx 2,Final,16612,Randy Savages,3,16808,Spoilers,4,True,16808,Spoilers,3,4,L,Mark Bishop,Mark Bishop,Lisa Colburn,82,19,True
+162469,201405,2014-06-22,"Sunday Jun 22, 2014",8:00PM,Rinx 3,Final,16612,Randy Savages,1,16672,Snowbirds,1,True,16672,Snowbirds,1,1,T,Mark Bishop,Mark Bishop,David McBey,,86,True
+162679,201405,2014-07-06,"Sunday Jul 6, 2014",7:00PM,Rinx 2,Final,16804,Toronto Masked Minions,6,16612,Randy Savages,1,False,16804,Toronto Masked Minions,1,6,L,Mark Bishop,Chance Chan,Mark Bishop,83,,True
+162832,201405,2014-07-13,"Sunday Jul 13, 2014",10:30PM,Rinx 3,Final,16612,Randy Savages,2,16769,Toronto Renegades,6,True,16769,Toronto Renegades,2,6,L,Mark Bishop,Mark Bishop,Kevin Pettigrew,,82,True
+162971,201405,2014-07-20,"Sunday Jul 20, 2014",9:30PM,Rinx 2,Final,16845,Cluster Pucks,7,16612,Randy Savages,2,False,16845,Cluster Pucks,2,7,L,Mark Bishop,Default Goal,Mark Bishop,47,14,True

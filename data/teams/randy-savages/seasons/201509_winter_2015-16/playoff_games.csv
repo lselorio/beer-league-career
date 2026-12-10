@@ -1,0 +1,14 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201509,lose2,Main Bracket - Round 1,Game 1,Mar 06 08:15,Ford PC 3,17995,Puck Norris,6,17992,Toro's,3,False,(6th Place ) vs (7th Place ),False,
+201509,lose2,Main Bracket - Round 1,Game 2,Mar 06 09:45,Rinx 2,17729,The Randy Savages,2,17863,Toronto Knights,5,False,(3rd Place ) vs (4th Place ),True,L
+201509,lose2,Main Bracket - Round 1,Game 3,Mar 06 10:00,Rinx 3,17899,TN Predators,7,17628,Ugly Pucklings,2,False,(2nd Place ) vs (5th Place ),False,
+201509,lose2,Main Bracket - Round 2,Game 4,Mar 13 04:45,Rinx 2,17995,Puck Norris,2,17703,Raging Canucks,5,False,(Winner 1) vs (1st Place ),False,
+201509,lose2,Main Bracket - Round 2,Game 5,Mar 13 05:00,Rinx 3,17863,Toronto Knights,5,17899,TN Predators,7,False,(Winner 2) vs (Winner 3),False,
+201509,lose2,Main Bracket - Round 2,Game 6,Mar 13 05:45,Ford PC 3,17729,The Randy Savages,6,17628,Ugly Pucklings,1,False,(Loser 2) vs (Loser 3),True,W
+201509,lose2,Main Bracket - Round 3,Game 7,Mar 20 06:00,Rinx 2,17995,Puck Norris,2,17729,The Randy Savages,6,False,(Loser 4) vs (Winner 6),True,W
+201509,lose2,Main Bracket - Round 3,Game 8,Mar 20 06:15,Rinx 3,17992,Toro's,3,17863,Toronto Knights,8,False,(Loser 1) vs (Loser 5),False,
+201509,lose2,Main Bracket - Round 4,Game 9,Mar 20 06:30,Ford PC 3,17703,Raging Canucks,5,17899,TN Predators,6,False,(Winner 4) vs (Winner 5),False,
+201509,lose2,Main Bracket - Round 4,Game 10,Mar 23 10:20,Rinx 1,17729,The Randy Savages,3,17863,Toronto Knights,4,False,(Winner 7) vs (Winner 8),True,L
+201509,lose2,Main Bracket - Round 5,Game 11,Apr 03 09:00,Ford PC 2,17703,Raging Canucks,2,17863,Toronto Knights,4,False,(Loser 9) vs (Winner 10),False,
+201509,lose2,Main Bracket - Round 6,Game 12,Apr 10 08:30,Rinx 2,17899,TN Predators,6,17863,Toronto Knights,3,False,(Winner 9) vs (Winner 11),False,
+201509,lose2,Main Bracket - Round 7 (if needed),Game 13,Apr 17 08:00,Rinx 3,,,,17899,TN Predators,,False,(Loser 12 if 1st loss) vs (Winner 12),False,

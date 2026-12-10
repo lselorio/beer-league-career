@@ -1,0 +1,8 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201805,lose2,Main Bracket - Round 1,Game 1,Jul 22 08:30,Rinx 3,19615,The Randy Savages,5,19571,Date Night Hockey,1,False,(1st Place ) vs (4th Place ),True,W
+201805,lose2,Main Bracket - Round 1,Game 2,Jul 22 09:00,Rinx 1,19500,Bobcats,5,19679,TN Invaders,6,False,(2nd Place ) vs (3rd Place ),False,
+201805,lose2,Main Bracket - Round 2,Game 3,Jul 29 06:00,Rinx 3,19615,The Randy Savages,1,19679,TN Invaders,2,False,(Winner 1) vs (Winner 2),True,L
+201805,lose2,Main Bracket - Round 2,Game 4,Jul 29 06:30,Rinx 1,19571,Date Night Hockey,2,19500,Bobcats,4,False,(Loser 1) vs (Loser 2),False,
+201805,lose2,Main Bracket - Round 3,Game 5,Aug 12 07:15,Rinx 3,19615,The Randy Savages,4,19500,Bobcats,3,False,(Loser 3) vs (Winner 4),True,W
+201805,lose2,Main Bracket - Round 4,Game 6,Aug 19 08:30,Ford PC 4,19679,TN Invaders,2,19615,The Randy Savages,4,False,(Winner 3) vs (Winner 5),True,W
+201805,lose2,Main Bracket - Round 5 (if needed),Game 7,Aug 26 07:30,Rinx 2,19679,TN Invaders,3,19615,The Randy Savages,4,False,(Loser 6 if 1st loss) vs Winner,True,W

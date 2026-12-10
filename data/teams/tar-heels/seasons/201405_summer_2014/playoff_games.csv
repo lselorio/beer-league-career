@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201405,round_robin,Group A Round Robin,1A,Aug 14 07:00,Tire World - Gold,16644,Finnsoft Fury,2,16811,Iceholes,0,False,(3rd Place - 5th Place),False,
+201405,round_robin,Group A Round Robin,1B,Aug 21 08:00,Tire World - Gold,16706,That Team,5,16811,Iceholes,2,False,(1st Place - 5th Place),False,
+201405,round_robin,Group A Round Robin,1C,Aug 28 10:00,Tire World - Gold,16706,That Team,3,16644,Finnsoft Fury,1,False,(1st Place - 3rd Place),False,
+201405,round_robin,Semi-Final,Semi 1,Sep 04 07:00,Tire World - Gold,16706,That Team,3,16591,Tar Heels,5,False,(1st Group A - 2nd Group B),True,W
+201405,round_robin,Final,Final,Sep 11 07:15,Red Rink,16591,Tar Heels,2,16813,Shamrocks,4,False,,True,L
+201405,round_robin,Group B Round Robin,2A,Aug 14 07:15,Red Rink,16591,Tar Heels,2,16813,Shamrocks,3,False,(4th Place - 6th Place),True,L
+201405,round_robin,Group B Round Robin,2B,Aug 21 08:15,Red Rink,16812,Brampton Bullets,2,16813,Shamrocks,1,True,(2nd Place - 6th Place),False,
+201405,round_robin,Group B Round Robin,2C,Aug 28 10:15,Red Rink,16812,Brampton Bullets,1,16591,Tar Heels,4,False,(2nd Place - 4th Place),True,W
+201405,round_robin,Semi-Final,Semi 2,Sep 04 07:15,Red Rink,16813,Shamrocks,3,16644,Finnsoft Fury,0,False,(1st Group B - 2nd Group A),False,

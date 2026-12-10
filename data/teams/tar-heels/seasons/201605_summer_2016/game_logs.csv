@@ -1,0 +1,14 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+174142,201605,2016-05-05,"Thursday May 5, 2016",10:15PM,Spectator,Final,18030,Tar Heels,3,18181,D12,8,True,18181,D12,3,8,L,Mike Causi,Mike Causi,Eli Lapidot,60,49,True
+174275,201605,2016-05-12,"Thursday May 12, 2016",11:00PM,Blue Rink,Final,18082,Goapproval HC,2,18030,Tar Heels,6,False,18082,Goapproval HC,6,2,W,Mike Causi,George Tavares,Mike Causi,,60,True
+174392,201605,2016-05-19,"Thursday May 19, 2016",6:15PM,Red Rink,Final,18255,Generals,5,18030,Tar Heels,6,False,18255,Generals,6,5,W,Mike Causi,Sheldon Stuckless,Mike Causi,,,True
+174506,201605,2016-05-26,"Thursday May 26, 2016",8:00PM,Blue Rink,Final,18030,Tar Heels,3,18012,Hellfish,6,True,18012,Hellfish,3,6,L,Mike Causi,Mike Causi,Brian Benison,37,,True
+174647,201605,2016-06-02,"Thursday Jun 2, 2016",8:00PM,Tire World - Gold,Final,18279,B-Town Capitals,3,18030,Tar Heels,6,False,18279,B-Town Capitals,6,3,W,Mike Causi,Patrick Wise,Mike Causi,,37,True
+174787,201605,2016-06-09,"Thursday Jun 9, 2016",9:00PM,Blue Rink,Final,18030,Tar Heels,3,18264,Cleveland Steamers,1,True,18264,Cleveland Steamers,3,1,W,Mike Causi,Mike Causi,Patrick Cooper,,83,True
+174925,201605,2016-06-16,"Thursday Jun 16, 2016",8:15PM,Spectator,Final,18030,Tar Heels,5,18164,Chicago Eye-Talians,6,True,18164,Chicago Eye-Talians,5,6,L,Mike Causi,Mike Causi,Michael Galey,83,,True
+175075,201605,2016-06-23,"Thursday Jun 23, 2016",11:00PM,Blue Rink,Final,18181,D12,6,18030,Tar Heels,3,False,18181,D12,3,6,L,Mike Causi,Eli Lapidot,Mike Causi,,70,True
+175182,201605,2016-06-30,"Thursday Jun 30, 2016",6:00PM,Blue Rink,Final,18030,Tar Heels,1,18082,Goapproval HC,0,True,18082,Goapproval HC,1,0,W,Mike Causi,Mike Causi,Pierre Bernard,49,83,True
+175322,201605,2016-07-07,"Thursday Jul 7, 2016",8:15PM,Red Rink,Final,18030,Tar Heels,6,18255,Generals,5,True,18255,Generals,6,5,W,Mike Causi,Mike Causi,Sheldon Stuckless,,59,True
+175451,201605,2016-07-14,"Thursday Jul 14, 2016",8:00PM,Blue Rink,Final,18012,Hellfish,7,18030,Tar Heels,2,False,18012,Hellfish,2,7,L,Mike Causi,Brian Benison,Mike Causi,,37,True
+175613,201605,2016-07-21,"Thursday Jul 21, 2016",10:15PM,Red Rink,Final,18030,Tar Heels,3,18279,B-Town Capitals,2,True,18279,B-Town Capitals,3,2,W,Mike Causi,Mike Causi,Patrick Wise,60,70,True
+175727,201605,2016-07-28,"Thursday Jul 28, 2016",10:00PM,Blue Rink,Final,18264,Cleveland Steamers,4,18030,Tar Heels,2,False,18264,Cleveland Steamers,2,4,L,Mike Causi,Default Goal,Mike Causi,32,60,True

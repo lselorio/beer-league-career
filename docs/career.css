@@ -1,0 +1,298 @@
+/* Career Hub specific styles layered cleanly on top of team-app/styles.css */
+
+.career-monogram {
+  background: linear-gradient(135deg, #2563eb 0%, #9333ea 55%, #0284c7 100%);
+  border-color: rgba(56, 189, 248, 0.7);
+  font-size: 20px;
+}
+
+/* Franchise Cards Grid */
+.franchise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.franchise-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  background: linear-gradient(165deg, #15233f 0%, #0e172a 100%);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--card-accent, var(--blue-bright));
+  border-radius: var(--radius);
+  padding: 16px;
+  text-decoration: none;
+  color: var(--text);
+  box-shadow: var(--shadow);
+  transition: transform 0.14s ease, border-color 0.15s ease, background 0.15s ease;
+  min-width: 0;
+}
+
+.franchise-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--card-accent, var(--cyan));
+  background: linear-gradient(165deg, #192b4d 0%, #111c33 100%);
+}
+
+.franchise-card.wide {
+  grid-column: span 2;
+}
+
+.fc-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.fc-name {
+  margin: 0;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  line-height: 1.1;
+}
+
+.fc-sub {
+  margin: 3px 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.fc-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  background: rgba(7, 13, 25, 0.45);
+  border: 1px solid rgba(31, 49, 84, 0.7);
+  border-radius: var(--radius-sm);
+  padding: 9px 10px;
+}
+
+.fc-stat-lbl {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-dim);
+}
+
+.fc-stat-val {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.fc-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.fc-cta {
+  font-weight: 700;
+  color: var(--card-accent, var(--cyan));
+  white-space: nowrap;
+}
+
+.beginner-subrows {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.beginner-subrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 7px;
+  background: rgba(7, 13, 25, 0.48);
+  border: 1px solid rgba(31, 49, 84, 0.65);
+  font-size: 12px;
+}
+
+/* Multi-team / simultaneous badges */
+.simul-badge {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  background: rgba(168, 85, 247, 0.22);
+  color: #d8b4fe;
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+.simul-badge.triple {
+  background: rgba(245, 158, 11, 0.22);
+  color: #fbbf24;
+  border-color: rgba(245, 158, 11, 0.5);
+}
+
+.team-pills-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.mini-team-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-light);
+  color: var(--text);
+  white-space: nowrap;
+}
+
+/* Milestones Timeline */
+.milestone-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.milestone-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--ms-color, var(--cyan));
+  border-radius: var(--radius-sm);
+}
+
+.ms-date {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.ms-title {
+  font-weight: 700;
+  font-size: 13px;
+  color: #fff;
+}
+
+.ms-detail {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.note-bar {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: rgba(56, 189, 248, 0.08);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+}
+
+.nav-btn-beverly {
+  border: 1px solid rgba(244, 114, 182, 0.35);
+  color: #f9a8d4;
+}
+
+.nav-btn-beverly:hover {
+  background: rgba(244, 114, 182, 0.14);
+  color: #fbcfe8;
+}
+
+.nav-btn-beverly.active {
+  background: linear-gradient(135deg, #db2777 0%, #9333ea 100%);
+  border-color: rgba(249, 168, 212, 0.55);
+  color: #fff;
+  box-shadow: 0 2px 12px rgba(219, 39, 119, 0.4);
+}
+
+.compare-side.accent-pink {
+  border-left: 4px solid #f472b6;
+}
+
+.compare-side.accent-purple {
+  border-left: 4px solid #a855f7;
+}
+
+.kpi-card.pink::before {
+  background: linear-gradient(90deg, #ec4899, #f472b6);
+}
+
+.modal-back-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  color: var(--cyan);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.modal-back-btn:hover {
+  background: rgba(56, 189, 248, 0.22);
+  color: #fff;
+}
+
+table.data-table tbody tr.highlight-pink {
+  background: rgba(236, 72, 153, 0.2);
+  font-weight: 600;
+}
+
+@media (max-width: 960px) {
+  .franchise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .franchise-card.wide {
+    grid-column: span 2;
+  }
+  .milestone-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .franchise-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .franchise-card.wide {
+    grid-column: span 1;
+  }
+  .fc-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 8px;
+  }
+  .fc-stat-val {
+    font-size: 17px;
+  }
+  .beginner-subrow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 3px;
+  }
+}

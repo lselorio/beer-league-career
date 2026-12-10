@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201509,round_robin,Group A Round Robin,1A,Mar 03 09:45,Tire World - Gold,17630,Tar Heels,1,17709,Mid-West,3,False,(3rd Place - 5th Place),True,L
+201509,round_robin,Group A Round Robin,1B,Mar 10 06:45,Tire World - Gold,17614,Saints,9,17709,Mid-West,4,False,(1st Place - 5th Place),False,
+201509,round_robin,Group A Round Robin,1C,Mar 17 08:30,Blue Rink,17614,Saints,8,17630,Tar Heels,4,False,(1st Place - 3rd Place),True,L
+201509,round_robin,Semi-Final,Semi 1,Mar 24 08:45,Tire World - Gold,17614,Saints,4,17843,Mr. Handyman,5,False,(1st Group A - 2nd Group B),False,
+201509,round_robin,Final,Final,Mar 31 07:45,Red Rink,17843,Mr. Handyman,3,17973,Generals,4,False,,False,
+201509,round_robin,Group B Round Robin,2A,Mar 03 09:45,Red Rink,17655,Tailgators,0,17843,Mr. Handyman,3,False,(4th Place - 6th Place),False,
+201509,round_robin,Group B Round Robin,2B,Mar 10 07:30,Blue Rink,17973,Generals,5,17843,Mr. Handyman,1,False,(2nd Place - 6th Place),False,
+201509,round_robin,Group B Round Robin,2C,Mar 17 09:30,Blue Rink,17973,Generals,2,17655,Tailgators,3,True,(2nd Place - 4th Place),False,
+201509,round_robin,Semi-Final,Semi 2,Mar 24 09:45,Red Rink,17973,Generals,2,17709,Mid-West,0,False,(1st Group B - 2nd Group A),False,

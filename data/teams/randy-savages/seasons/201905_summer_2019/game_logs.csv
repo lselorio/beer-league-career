@@ -1,0 +1,11 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+192888,201905,2019-05-05,"Sunday May 5, 2019",7:15PM,Rinx 3,Final,20339,The Randy Savages,6,20223,Sharks,8,True,20223,Sharks,6,8,L,Mark Bishop,Mark Bishop,Danish Chagani,,93,True
+193026,201905,2019-05-12,"Sunday May 12, 2019",9:30PM,Ford PC 3,Final,20382,TN Admirals,0,20339,The Randy Savages,4,False,20382,TN Admirals,4,0,W,Mark Bishop,Ravi Shankar,Mark Bishop,38,83,True
+193214,201905,2019-05-22,"Wednesday May 22, 2019",7:00PM,Mattamy AC,Final,20339,The Randy Savages,4,20139,Toronto RoadRunners,5,True,20139,Toronto RoadRunners,4,5,L,Mark Bishop,Mark Bishop,Joseph De Gregorio,47,18,True
+193261,201905,2019-05-26,"Sunday May 26, 2019",8:30PM,Ford PC 4,Final,20339,The Randy Savages,4,20184,Icehawks,1,True,20184,Icehawks,4,1,W,Mark Bishop,Mark Bishop,Shaun Abergel,18,72,True
+193395,201905,2019-06-02,"Sunday Jun 2, 2019",6:15PM,Rinx 2,Final,20339,The Randy Savages,2,20174,Ugly Pucklings,4,True,20174,Ugly Pucklings,2,4,L,Mark Bishop,Mark Bishop,Mike Fadden,38,,True
+193542,201905,2019-06-09,"Sunday Jun 9, 2019",9:00PM,Rinx 1,Final,20385,TN Sabres,4,20339,The Randy Savages,2,False,20385,TN Sabres,2,4,L,Mark Bishop,Matt Hook,Mark Bishop,,56,True
+193668,201905,2019-06-16,"Sunday Jun 16, 2019",7:30PM,Rinx 2,Final,20339,The Randy Savages,5,20223,Sharks,2,True,20223,Sharks,5,2,W,Mark Bishop,Mark Bishop,Danish Chagani,12,47,True
+193812,201905,2019-06-23,"Sunday Jun 23, 2019",9:45PM,Rinx 3,Final,20192,Spoilers,7,20339,The Randy Savages,2,False,20192,Spoilers,2,7,L,Mark Bishop,Lisa Morrison,Mark Bishop,13,67,True
+194033,201905,2019-07-07,"Sunday Jul 7, 2019",7:00PM,Ford PC 3,Final,20339,The Randy Savages,2,20213,Bobcats,6,True,20213,Bobcats,2,6,L,Default Goal,Default Goal,Dan Stanghieri,21,97,True
+194177,201905,2019-07-14,"Sunday Jul 14, 2019",9:45PM,Ford PC 4,Final,20174,Ugly Pucklings,6,20339,The Randy Savages,1,False,20174,Ugly Pucklings,1,6,L,Mark Bishop,Mackenzie Spice,Mark Bishop,38,18,True

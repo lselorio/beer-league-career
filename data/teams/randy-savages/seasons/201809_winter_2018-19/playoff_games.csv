@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201809,round_robin,Group A Round Robin,1A,Mar 03 04:30,Rinx 3,19875,Date Night Hockey,3,19983,Toronto Spitfires,6,False,(3rd Place - 5th Place),False,
+201809,round_robin,Group A Round Robin,1B,Mar 10 04:45,Rinx 2,19931,Spoilers,3,19983,Toronto Spitfires,0,False,(1st Place - 5th Place),False,
+201809,round_robin,Group A Round Robin,1C,Mar 17 04:15,Rinx 2,19931,Spoilers,5,19875,Date Night Hockey,4,True,(1st Place - 3rd Place),False,
+201809,round_robin,Semi-Final,Semi 1,Mar 24 05:45,Rinx 3,19931,Spoilers,5,19990,The Randy Savages,3,False,(1st Group A - 2nd Group B),True,L
+201809,round_robin,Final,Final,Mar 31 05:45,Rinx 3,19931,Spoilers,5,20065,TN Sharks,3,False,,False,
+201809,round_robin,Group B Round Robin,2A,Mar 03 05:15,Rinx 2,19990,The Randy Savages,5,20058,Toronto Hitmen,3,False,(4th Place - 6th Place),True,W
+201809,round_robin,Group B Round Robin,2B,Mar 10 06:00,Rinx 2,20065,TN Sharks,3,20058,Toronto Hitmen,0,False,(2nd Place - 6th Place),False,
+201809,round_robin,Group B Round Robin,2C,Mar 17 05:30,Rinx 2,20065,TN Sharks,3,19990,The Randy Savages,2,True,(2nd Place - 4th Place),True,OTL
+201809,round_robin,Semi-Final,Semi 2,Mar 24 07:00,Rinx 3,20065,TN Sharks,8,19983,Toronto Spitfires,5,False,(1st Group B - 2nd Group A),False,

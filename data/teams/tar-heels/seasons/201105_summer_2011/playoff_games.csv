@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201105,round_robin,Group A Round Robin,1A,Aug 04 09:00,Blue Rink,14510,Hockey Socks,5,14570,Tar Heels,0,False,(3rd Place - 5th Place),True,L
+201105,round_robin,Group A Round Robin,1B,Aug 11 07:00,Blue Rink,14682,Iceholes,2,14570,Tar Heels,1,False,(1st Place - 5th Place),True,L
+201105,round_robin,Group A Round Robin,1C,Aug 25 09:00,Blue Rink,14682,Iceholes,5,14510,Hockey Socks,1,False,(1st Place - 3rd Place),False,
+201105,round_robin,Semi-Final,Semi 1,Sep 01 07:00,Blue Rink,14682,Iceholes,7,14681,Spartans,2,False,(1st Group A - 2nd Group B),False,
+201105,round_robin,Final,Final,Sep 08 09:15,Red Rink,14682,Iceholes,2,14510,Hockey Socks,1,False,,False,
+201105,round_robin,Group B Round Robin,2A,Aug 04 10:00,Blue Rink,14518,Old Bullets,1,14681,Spartans,2,False,(4th Place - 6th Place),False,
+201105,round_robin,Group B Round Robin,2B,Aug 11 08:00,Blue Rink,14621,Blade Runners,5,14681,Spartans,2,False,(2nd Place - 6th Place),False,
+201105,round_robin,Group B Round Robin,2C,Aug 25 10:00,Blue Rink,14621,Blade Runners,3,14518,Old Bullets,0,False,(2nd Place - 4th Place),False,
+201105,round_robin,Semi-Final,Semi 2,Sep 01 08:00,Blue Rink,14621,Blade Runners,4,14510,Hockey Socks,5,False,(1st Group B - 2nd Group A),False,

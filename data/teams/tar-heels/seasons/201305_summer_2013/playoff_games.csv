@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201305,round_robin,Group A Round Robin,1A,Aug 08 07:15,Red Rink,15920,Nighthawks,4,15966,That Team,1,False,(3rd Place - 5th Place),False,
+201305,round_robin,Group A Round Robin,1B,Aug 15 09:15,Red Rink,16013,Old Average Joes,6,15966,That Team,5,False,(1st Place - 5th Place),False,
+201305,round_robin,Group A Round Robin,1C,Aug 22 07:15,Red Rink,16013,Old Average Joes,2,15920,Nighthawks,1,False,(1st Place - 3rd Place),False,
+201305,round_robin,Semi-Final,Semi 1,Aug 29 09:15,Red Rink,16013,Old Average Joes,4,15989,Tar Heels,2,False,(1st Group A - 2nd Group B),True,L
+201305,round_robin,Final,Final,Sep 05 07:15,Red Rink,16013,Old Average Joes,1,16121,Spartans,3,False,,False,
+201305,round_robin,Group B Round Robin,2A,Aug 08 08:15,Red Rink,15989,Tar Heels,2,15904,Hockey Socks,1,False,(4th Place - 6th Place),True,W
+201305,round_robin,Group B Round Robin,2B,Aug 15 10:15,Red Rink,16121,Spartans,4,15904,Hockey Socks,1,False,(2nd Place - 6th Place),False,
+201305,round_robin,Group B Round Robin,2C,Aug 22 08:15,Red Rink,16121,Spartans,3,15989,Tar Heels,2,False,(2nd Place - 4th Place),True,L
+201305,round_robin,Semi-Final,Semi 2,Aug 29 10:15,Red Rink,16121,Spartans,4,15920,Nighthawks,1,False,(1st Group B - 2nd Group A),False,

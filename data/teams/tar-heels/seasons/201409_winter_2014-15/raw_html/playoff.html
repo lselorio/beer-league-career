@@ -1,0 +1,863 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/bootstrap.css">
+    <link rel="stylesheet" href="/css/TNHCstyle.css">
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>
+
+   
+    <meta name="application-name" content="This is True North Hockey Canada" />
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="http://www.truenorthhockey.com/mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="http://www.truenorthhockey.com/mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="http://www.truenorthhockey.com/mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="http://www.truenorthhockey.com/mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="http://www.truenorthhockey.com/mstile-310x310.png" />
+
+    <script>
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function () { scrollFunction() };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                document.getElementById("upBtnR").style.display = "block";
+            } else {
+                document.getElementById("upBtnR").style.display = "none";
+            }
+        }
+
+        // When the user clicks on the button, scroll to the top of the document
+        function topFunction() {
+            document.body.scrollTop = 0; // For Chrome, Safari and Opera 
+            document.documentElement.scrollTop = 0; // For IE and Firefox
+        }
+        
+        function toggleSearch() {
+            var x = document.getElementById("searchdiv");
+             var headersearch = document.getElementById("headersearch");
+             var closesearch = document.getElementById("closesearch");
+            if (x.style.display === "none") {
+                x.style.display = "block";
+                headersearch.style.display ="none";
+                closesearch.style.display = "block";
+            } 
+            else {
+                x.style.display = "none";
+                headersearch.style.display = "block";
+                closesearch.style.display = "none";
+            }
+        }
+
+        function PrintBody() {
+           
+     window.print();
+        }
+    </script>
+</head>
+
+<button onclick="topFunction()" id="upBtnR" title="Go to top">Skate to the Top</button>
+
+<body class="body">
+
+    <div class="container">
+    <div class="row">
+        <div class="col-xl-12">
+            <div class="header-banner" align="center">
+                <a href="/default.aspx">
+                    <img class="center-block img-responsive" src="/IMG/homepage/Top-Banner-W21.png" alt="Adult Hockey for the GTA"></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="row">
+        <div class="col-xl-12">
+            <nav class="navbar navbar-default">
+                <div class="header-nav-banner">
+                    <div class="navbar-header ">
+                        <a class="navbar-brand" href="/office/login.aspx" style="font-size: 14px;">Team Rep Login</a>
+
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+
+                    </div>
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav">
+
+                            <li><a href="/default.aspx">Home</a></li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Registration <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="https://registration.truenorthhockey.com/">Summer Registration Info </a></li>  
+                                    <!--<li><a href="/asp_pages/winter23_24/leagueinfo.aspx">Winter Registration Info </a></li> -->
+                                    <!-- <li><a href="/asp_pages/winter23_24/beginnerreg.aspx">Beginners Register Here </a></li> -->
+                                    <!-- <li><a href="https://registration.truenorthhockey.com/">Summer Goalies Register Here </a></li> -->
+                                    <li><a href="/asp_pages/winter23_24/goaliereg.aspx">Winter Goalies Register Here </a></li> 
+                                    <!-- <li><a href="/asp_pages/winter22/goaliereg.aspx">Winter Goalies Register Here </a></li>  -->
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Stats & Scheds <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=1">416 Winter</a></li>
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=2">905 Winter</a></li>
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=4">Beginner Division</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Resources <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/asp_pages/Admins.aspx">Administrators</a></li>
+                                    <li><a href="/asp_pages/Rules.aspx">TNHC Rules</a></li>
+                                    <li><a href="/asp_pages/Arenas.aspx">TNHC Arenas</a></li>
+                                    <li><a href="/asp_pages/GoalieServices.aspx">Goalie Services</a></li>
+                                    <li><a href="/asp_pages/EquipmentGuide.aspx">Equipment Guide</a></li>
+                                    <li><a href="/asp_pages/true north hockey.pdf" target="_blank">Member Insurance</a></li>
+                                    <li><a href="/asp_pages/TNHCCup.aspx">TNHC Cup</a></li>
+                                </ul>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About TNHC <span class="caret"></span></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="/asp_pages/ContactUs.aspx">Contact Us</a></li>
+                                        <li><a href="/asp_pages/Philosophy.aspx">Philosophy</a></li>
+                                        <li><a href="/asp_pages/Calibre.aspx">Calibre</a></li>
+                                        <li><a href="/asp_pages/BeginnerProgram.aspx">Adult Beginner Program</a></li>
+                                        <li><a href="/asp_pages/WomensLeague.aspx">Women's League</a></li>
+                                        <li><a href="/asp_pages/RookieLeague.aspx">Rookie League</a></li>
+                                        <li><a href="/asp_pages/SuperSeries.aspx">Super Series</a></li>
+                                        <li><a href="/asp_pages/Skatebiz.aspx">Skatebiz Adult Hockey Schools</a></li>
+                                    </ul>
+                                </li>
+                            </li>
+                        </ul>
+                        <form class="navbar-form navbar-right" role="search">
+                            <div class="input-group add-on">
+
+                                <div class="input-group-btn">
+                                    <button id="headersearch" class="btn btn-default" onclick="toggleSearch();" type="button">Search TNHC&nbsp;<i class="glyphicon glyphicon-search"></i></button>
+                                    <button id="closesearch" style="display: none;" class="btn btn-default" onclick="toggleSearch();" type="button">Close Search&nbsp;<i class="glyphicon glyphicon-zoom-out"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="searchdiv" style="display: none;">
+                            <form method="get" action="/asp_pages/TeamPlayer.aspx" name="Search" class="navbar-form navbar-right" role="search">
+                                <div class="input-group add-on">
+
+                                    <select class="form-control" placeholder="Season" name="season">
+                                        <option value="202309">Winter 2023-2024</option>
+                                        <option value="202305">Summer 2023</option>
+                                        <option value="202209">Winter 2022-2023</option>
+                                        <option value="202205">Summer 2022</option>
+                                    </select>
+                                    <input class="form-control" placeholder="Player Name" type="text" id="player" name="player">
+                                    <input class="form-control" placeholder="Team Name" type="text" id="team" name="team" />
+                                    <button class="btn btn-form-top-pad" type="submit">Search &nbsp;<i class="glyphicon glyphicon-search"></i></button>
+                                </div>
+                                <div class="input-group-btn">
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- /.navbar-collapse -->
+            </nav>
+        </div>
+        <!-- /.container-fluid -->
+    </div>
+</div>
+
+
+
+
+    <div class="container">
+        <!--Row with single column-->
+
+        <div class="row">
+            <div class="col-xlg-12">
+                <div class="page-content">
+                    <form method="post" action="./DivisionPlayoffLose2.aspx?division_id=2448" id="form2">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTMyMTkzOTIyMA9kFgJmD2QWAgIDD2QWAgIDD2QWDGYPDxYCHgRUZXh0BQ5XaW50ZXIgMjAxNC8xNWRkAgEPDxYEHwAFAzkwNR4LTmF2aWdhdGVVcmwFJlN0YXRzLmFzcHg/c3RhdHNfaWQ9MiZzZWFzb25faWQ9MjAxNDA5ZGQCAg8PFgQfAAUIVGh1cnNkYXkfAQUZTGVhZ3VlLmFzcHg/bGVhZ3VlX2lkPTM0NGRkAgMPDxYCHwAFDERheSBQbGF5b2Zmc2RkAgUPDxYCHgdWaXNpYmxlZ2QWAgIBDw8WAh8CZ2RkAgYPDxYCHwJnZGRkp+155FTtt/MXGGoFNHqYT9hIh2ySOZickLsFbsCjc94=" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="2E39F13C" />
+</div>
+                        
+    <title>Day Playoffs - Thursday - 905 - Winter 2014/15 - True North Hockey Canada - True North Hockey Canada</title>
+
+
+                        
+    <h3>
+        <span id="ContentPlaceHolder2_LabelSeason">Winter 2014/15</span>
+
+        <a id="ContentPlaceHolder2_HyperLinkStats" href="Stats.aspx?stats_id=2&amp;season_id=201409">905</a>
+        <a id="ContentPlaceHolder2_HyperLinkLeague" href="League.aspx?league_id=344">Thursday</a>
+    </h3>
+
+    <h1>
+        <span id="ContentPlaceHolder2_LabelDivisionName">Day Playoffs</span>
+    </h1>
+
+    <p align="center"><img src="/Promotions/silveranniv/minilogo.jpg"  border="0"></a></p>
+
+
+
+
+<p align="center"><img src="/Promotions/attention/securevaluables2.png"  border="0"></a></p><p align="center"><a href="/Promotions/PlayoffEligibility/PlayoffMemo-Winter2014-15.pdf" target="_blank"><img src="/Promotions/PlayoffEligibility/playoffbanner1.gif" alt="playoffbanner1.gif" width="500" height="54" border="0"></a></p>
+
+	<p align="center"><a href="/Promotions/PlayoffEligibility/PlayoffMemo.pdf" target="_blank"><img src="/Promotions/PlayoffEligibility/2024PlayoffMemoBanner.png" alt="2024PlayoffMemoBanner.png" border="0"></a></p>
+
+    <h3 class="navbar"> 
+
+
+        <a href="Division.aspx?division_id=2448#ScheduleScores">Games</a>&nbsp;|&nbsp;
+        <a href="Division.aspx?division_id=2448#StatsLeaders">Stats
+            Leaders</a>&nbsp;
+
+        |&nbsp;<a href="Division.aspx?division_id=2448#Standings">Standings</a>
+        </h3>
+    <div id="ContentPlaceHolder2_PanelGroup1">
+	
+        <p>
+            <span id="ContentPlaceHolder2_LabelDivisionA">A Division</span>
+        </p>
+        
+<div id="to_be_printed">
+    <table class="table table-condensed">
+        <thead>
+            <tr class="rowheader">
+                <th colspan="2" class="padded">
+                    Round 1
+                </th>
+                <th colspan="2" class="padded">
+                    Round 2
+                </th>
+                <th colspan="2" class="padded">
+                    Round 3
+                </th>
+                <th colspan="2" class="padded">
+                    Round 4
+                </th>
+                <th colspan="2" class="padded">
+                    Round 5<br>
+                    (if&nbsp;needed)
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Table 1-->
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17025">
+                            That Team</a><br />
+                        (1st Place
+                    )
+                </td>
+                <td>
+                    <div style="border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt; padding: 0.3em;">
+                        4</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    Mar 12 08:30<br />
+                    Spectator
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">1</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17025">
+                            That Team</a>
+                    (Winner 1)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        3</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=">
+                            </a><br />
+                        (Loser 6<br />
+                    if&nbsp;1st&nbsp;loss)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: dashed; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        </div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17075">
+                            Tar Heels</a><br />
+                        (4th Place
+                    )
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        2</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    Mar 19 09:45<br />
+                    Red Rink
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">3</span>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17025">
+                            That Team</a><br />
+                    (Winner 3)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        4</div>
+                </td>
+                <td>
+                    Apr 09 06:45<br />
+                    Tire World - Gold
+                </td>
+                <td>
+                    <span align="right" style="border-width: 1px; border-style: solid;">7</span>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17162">
+                            Virus</a><br />
+                        (2nd Place
+                    )
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        6</div>
+                </td>
+                <td>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    Mar 12 08:45<br />
+                    Tire World - Gold
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">2</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17162">
+                            Virus</a><br />
+                    (Winner 2)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        2</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    Apr 02 08:45<br />
+                    Red Rink
+                </td>
+                <td>
+                    <span align="right" style="border-width: 1px; border-style: solid;">6</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17025">
+                            That Team</a><br />
+                    Winner
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: dashed; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        </div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17202">
+                            Iceholes</a><br />
+                        (3rd Place
+                    )
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        1</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17162">
+                            Virus</a><br />
+                    (Loser 3)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        3</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17075">
+                            Tar Heels</a><br />
+                    (Loser 1)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        5</div>
+                </td>
+                <td>
+                    Mar 26 10:45<br />
+                    Red Rink
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">5</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17162">
+                            Virus</a><br />
+                    (Winner 5)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        2</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    Mar 19 10:45<br />
+                    Red Rink
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">4</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17075">
+                            Tar Heels</a><br />
+                    (Winner 4)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        2</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17202">
+                            Iceholes</a>
+                    (Loser 2)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        0</div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+    
+</div>
+    <div id="ContentPlaceHolder2_PanelGroup2">
+	
+        <p>
+            <br /><span id="ContentPlaceHolder2_LabelDivisionB">B Division</span>
+        </p>
+        
+<div id="to_be_printed">
+    <table class="table table-condensed">
+        <thead>
+            <tr class="rowheader">
+                <th colspan="2" class="padded">
+                    Round 1
+                </th>
+                <th colspan="2" class="padded">
+                    Round 2
+                </th>
+                <th colspan="2" class="padded">
+                    Round 3
+                </th>
+                <th colspan="2" class="padded">
+                    Round 4
+                </th>
+                <th colspan="2" class="padded">
+                    Round 5<br>
+                    (if&nbsp;needed)
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Table 1-->
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=16907">
+                            Saints</a><br />
+                        (5th Place
+                    )
+                </td>
+                <td>
+                    <div style="border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt; padding: 0.3em;">
+                        5</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    Mar 12 08:30<br />
+                    Blue Rink
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">1</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=16907">
+                            Saints</a>
+                    (Winner 1)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        6</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=">
+                            </a><br />
+                        (Loser 6<br />
+                    if&nbsp;1st&nbsp;loss)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: dashed; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        </div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17051">
+                            Men With Wood</a><br />
+                        (8th Place
+                    )
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        2</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    Mar 19 07:45<br />
+                    Red Rink
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">3</span>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=16907">
+                            Saints</a><br />
+                    (Winner 3)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        6</div>
+                </td>
+                <td>
+                    Apr 09 07:45<br />
+                    Tire World - Gold
+                </td>
+                <td>
+                    <span align="right" style="border-width: 1px; border-style: solid;">7</span>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17219">
+                            Brampton Bullets</a><br />
+                        (6th Place
+                    )
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        2</div>
+                </td>
+                <td>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    Mar 12 08:45<br />
+                    Red Rink
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">2</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17219">
+                            Brampton Bullets</a><br />
+                    (Winner 2)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        1</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    Apr 02 08:45<br />
+                    Tire World - Gold
+                </td>
+                <td>
+                    <span align="right" style="border-width: 1px; border-style: solid;">6</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=16907">
+                            Saints</a><br />
+                    Winner
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: dashed; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        </div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=16898">
+                            Finnsoft Fury</a><br />
+                        (7th Place
+                    )
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        1</div>
+                </td>
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17219">
+                            Brampton Bullets</a><br />
+                    (Loser 3)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        2</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17051">
+                            Men With Wood</a><br />
+                    (Loser 1)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 1px 1px 0pt 0pt;">
+                        1</div>
+                </td>
+                <td>
+                    Mar 26 10:45<br />
+                    Tire World - Gold
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">5</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=17219">
+                            Brampton Bullets</a><br />
+                    (Winner 5)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        1</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    Mar 19 08:45<br />
+                    Red Rink
+                </td>
+                <td>
+                    <span style="border-width: 1px; border-style: solid;">4</span>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=16898">
+                            Finnsoft Fury</a><br />
+                    (Winner 4)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        1</div>
+                </td>
+            </tr>
+            <tr class="padded">
+                <td>
+                </td>
+                <td>
+                </td>
+                <td>
+                    <p>
+                        <a href="Team.aspx?team_id=16898">
+                            Finnsoft Fury</a>
+                    (Loser 2)
+                </td>
+                <td>
+                    <div style="padding: 0.3em; border-style: solid; border-color: Red; border-width: 0pt 1px 1px 0pt;">
+                        4</div>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+    
+</div>
+    
+
+
+
+                    </form>
+                    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>THIS IS TRUE NORTH HOCKEY CANADA</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <link href="../css/TNHCstyle.css" rel="stylesheet" type="text/css">
+</head>
+<body class="body">
+
+
+
+    <div class="row">
+        <div class="col-xlg-12">
+
+            <div class="footer-banner">
+                <hr class="style7">
+                &copy; 2024 True North Hockey Canada Inc.<br>
+                </hr>
+            </div>
+        </div>
+    </div>
+
+    </div>
+</body>
+</html>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

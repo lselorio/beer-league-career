@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201409,round_robin,Group A Round Robin,1A,Feb 22 07:45,Rinx 1,17186,Spoilers,1,16881,Tim Tam Slams,0,False,(3rd Place - 5th Place),False,
+201409,round_robin,Group A Round Robin,1B,Mar 01 03:00,Ford PC 2,17230,Snowbirds,4,16881,Tim Tam Slams,2,False,(1st Place - 5th Place),False,
+201409,round_robin,Group A Round Robin,1C,Mar 08 09:45,Rinx 3,17230,Snowbirds,4,17186,Spoilers,1,False,(1st Place - 3rd Place),False,
+201409,round_robin,Semi-Final,Semi 1,Mar 15 09:15,Ford PC 2,17230,Snowbirds,5,16955,The Randy Savages,0,False,(1st Group A - 2nd Group B),True,L
+201409,round_robin,Final,Final,Mar 22 06:30,Rinx 3,17230,Snowbirds,5,17186,Spoilers,4,False,,False,
+201409,round_robin,Group B Round Robin,2A,Feb 22 09:00,Rinx 1,17154,Bashers,2,16955,The Randy Savages,3,False,(4th Place - 6th Place),True,W
+201409,round_robin,Group B Round Robin,2B,Mar 01 03:00,Ford PC 3,16906,Post Busters,5,16955,The Randy Savages,2,False,(2nd Place - 6th Place),True,L
+201409,round_robin,Group B Round Robin,2C,Mar 08 09:45,Rinx 2,16906,Post Busters,5,17154,Bashers,1,False,(2nd Place - 4th Place),False,
+201409,round_robin,Semi-Final,Semi 2,Mar 15 09:30,Rinx 3,16906,Post Busters,1,17186,Spoilers,6,False,(1st Group B - 2nd Group A),False,

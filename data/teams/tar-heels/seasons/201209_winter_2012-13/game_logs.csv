@@ -1,0 +1,25 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+150995,201209,2012-09-13,"Thursday Sep 13, 2012",6:15PM,Tire World - Gold,Final,15827,Tar Heels,6,15620,That Team,1,True,15620,That Team,6,1,W,Jeff Meads,Jeff Meads,josh matier,10,,True
+151182,201209,2012-09-20,"Thursday Sep 20, 2012",8:00PM,Red Rink,Final,15732,Finnsoft Fury,2,15827,Tar Heels,6,False,15732,Finnsoft Fury,6,2,W,Thao Dam,Derek Keoughan,Thao Dam,,10,True
+,201209,2012-09-27,Sep 27,05:01 AM,Bye Week,Bye Week,15827,Tar Heels,,15836,Iceholes,,True,15836,Iceholes,,,BYE,,,,,,False
+151577,201209,2012-10-04,"Thursday Oct 4, 2012",10:45PM,Blue Rink,Final,15585,Brampton Bullets,4,15827,Tar Heels,2,False,15585,Brampton Bullets,2,4,L,Mike Causi,Marc Mercier,Mike Causi,,83,True
+151596,201209,2012-10-09,"Tuesday Oct 9, 2012",7:15PM,Tire World - Gold,Final,15836,Iceholes,1,15827,Tar Heels,4,False,15836,Iceholes,4,1,W,Mike Causi,Chris Greenfield,Mike Causi,24,,True
+151687,201209,2012-10-11,"Thursday Oct 11, 2012",9:00PM,Spectator,Final,15481,Brampton Rangers,2,15827,Tar Heels,4,False,15481,Brampton Rangers,4,2,W,Mike Causi,Rodney Minden,Mike Causi,29,80,True
+151891,201209,2012-10-18,"Thursday Oct 18, 2012",10:00PM,Spectator,Final,15827,Tar Heels,2,15620,That Team,2,True,15620,That Team,2,2,T,Mike Causi,Mike Causi,Adam Laing,37,,True
+152097,201209,2012-10-25,"Thursday Oct 25, 2012",11:00PM,Spectator,Final,15827,Tar Heels,7,15791,Virus,2,True,15791,Virus,7,2,W,Mike Causi,Mike Causi,Ted Francis,,19,True
+152261,201209,2012-11-01,"Thursday Nov 1, 2012",7:00PM,Spectator,Final,15467,Hockey Socks,1,15827,Tar Heels,4,False,15467,Hockey Socks,4,1,W,Mike Causi,Paul Webster,Mike Causi,,,True
+152455,201209,2012-11-08,"Thursday Nov 8, 2012",8:00PM,Spectator,Final,15827,Tar Heels,6,15853,Lizard Kings,2,True,15853,Lizard Kings,6,2,W,Jeff Meads,Jeff Meads,Scott Griffith,,,True
+152653,201209,2012-11-15,"Thursday Nov 15, 2012",9:15PM,Tire World - Gold,Final,15827,Tar Heels,3,15634,Isotopes,4,True,15634,Isotopes,3,4,L,Default Goal,Default Goal,Mark Reich,37,19,True
+152862,201209,2012-11-22,"Thursday Nov 22, 2012",10:15PM,Tire World - Gold,Final,15637,SEW Eurodrive,1,15827,Tar Heels,2,False,15637,SEW Eurodrive,2,1,W,Jeff Meads,Wes Cramp,Jeff Meads,,83,True
+153038,201209,2012-11-29,"Thursday Nov 29, 2012",7:45PM,Blue Rink,Final,15827,Tar Heels,5,15791,Virus,1,True,15791,Virus,5,1,W,Mike Causi,Mike Causi,Ted Francis,,,True
+153248,201209,2012-12-06,"Thursday Dec 6, 2012",9:15PM,Tire World - Gold,Final,15467,Hockey Socks,2,15827,Tar Heels,3,False,15467,Hockey Socks,3,2,W,Mike Causi,Paul Webster,Mike Causi,,,True
+153423,201209,2012-12-13,"Thursday Dec 13, 2012",6:15PM,Tire World - Gold,Final,15827,Tar Heels,4,15853,Lizard Kings,2,True,15853,Lizard Kings,4,2,W,Mike Causi,Mike Causi,Default Goal,,43,True
+153629,201209,2012-12-20,"Thursday Dec 20, 2012",8:15PM,Tire World - Gold,Final,15827,Tar Heels,5,15634,Isotopes,2,True,15634,Isotopes,5,2,W,Mike Causi,Mike Causi,Mark Reich,,,True
+153770,201209,2013-01-03,"Thursday Jan 3, 2013",7:15PM,Tire World - Gold,Final,15827,Tar Heels,1,15637,SEW Eurodrive,1,True,15637,SEW Eurodrive,1,1,T,William Rees,William Rees,Wes Cramp,,24,True
+153970,201209,2013-01-10,"Thursday Jan 10, 2013",10:00PM,Red Rink,Final,15791,Virus,4,15827,Tar Heels,4,False,15791,Virus,4,4,T,Mike Causi,Ted Francis,Mike Causi,49,83,True
+154147,201209,2013-01-17,"Thursday Jan 17, 2013",8:45PM,Blue Rink,Final,15827,Tar Heels,7,15467,Hockey Socks,5,True,15467,Hockey Socks,7,5,W,Mike Causi,Mike Causi,Jana Emond,64,,True
+154345,201209,2013-01-24,"Thursday Jan 24, 2013",11:00PM,Spectator,Final,15732,Finnsoft Fury,3,15827,Tar Heels,0,False,15732,Finnsoft Fury,0,3,L,Mike Causi,Derek Keoughan,Mike Causi,64,83,True
+154504,201209,2013-01-31,"Thursday Jan 31, 2013",6:15PM,Tire World - Gold,Final,15827,Tar Heels,7,15637,SEW Eurodrive,3,True,15637,SEW Eurodrive,7,3,W,Mike Causi,Mike Causi,Chuck Zahra,,,True
+,201209,2013-02-07,Feb 07,03:01 AM,Bye Week,Bye Week,15637,SEW Eurodrive,,15827,Tar Heels,,False,15637,SEW Eurodrive,,,BYE,,,,,,False
+154891,201209,2013-02-14,"Thursday Feb 14, 2013",9:15PM,Tire World - Gold,Final,15634,Isotopes,1,15827,Tar Heels,4,False,15634,Isotopes,4,1,W,Mike Causi,Mark Reich,Mike Causi,,83,True
+155105,201209,2013-02-21,"Thursday Feb 21, 2013",10:00PM,Spectator,Final,15467,Hockey Socks,1,15827,Tar Heels,6,False,15467,Hockey Socks,6,1,W,Mike Causi,Jana Emond,Mike Causi,19,,True

@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201705,lose2,A Division - Round 1,Game 1,Aug 03 06:00,Tire World - Gold,18828,Tar Heels,5,18776,Goapproval HC,5,False,(1st Place ) vs (4th Place ),True,T
+201705,lose2,A Division - Round 1,Game 2,Aug 03 06:15,Red Rink,18962,Hammersmith Hawks,5,18766,Paveal Roadrunners,4,False,(2nd Place ) vs (3rd Place ),False,
+201705,lose2,A Division - Round 2,Game 3,Aug 10 09:00,Blue Rink,18776,Goapproval HC,0,18962,Hammersmith Hawks,3,False,(Winner 1) vs (Winner 2),False,
+201705,lose2,A Division - Round 2,Game 4,Aug 10 10:00,Blue Rink,18828,Tar Heels,6,18766,Paveal Roadrunners,7,False,(Loser 1) vs (Loser 2),True,L
+201705,lose2,A Division - Round 3,Game 5,Aug 17 07:00,Blue Rink,18776,Goapproval HC,7,18766,Paveal Roadrunners,3,False,(Loser 3) vs (Winner 4),False,
+201705,lose2,A Division - Round 4,Game 6,Aug 24 08:00,Blue Rink,18962,Hammersmith Hawks,0,18776,Goapproval HC,1,False,(Winner 3) vs (Winner 5),False,
+201705,lose2,A Division - Round 5 (if needed),Game 7,Aug 31 09:15,Red Rink,18962,Hammersmith Hawks,3,18776,Goapproval HC,4,False,(Loser 6 if 1st loss) vs Winner,False,
+201705,lose2,B Division - Round 1,Game 1,Aug 03 07:00,Blue Rink,18798,Tailgators,3,18969,Toronto Jets,6,False,(5th Place ) vs (8th Place ),False,
+201705,lose2,B Division - Round 1,Game 2,Aug 03 08:00,Blue Rink,18717,SCHC,7,18824,Chicago Eye-Talians,2,False,(6th Place ) vs (7th Place ),False,
+201705,lose2,B Division - Round 2,Game 3,Aug 10 06:00,Tire World - Gold,18969,Toronto Jets,2,18717,SCHC,1,False,(Winner 1) vs (Winner 2),False,
+201705,lose2,B Division - Round 2,Game 4,Aug 10 06:15,Red Rink,18798,Tailgators,3,18824,Chicago Eye-Talians,2,False,(Loser 1) vs (Loser 2),False,
+201705,lose2,B Division - Round 3,Game 5,Aug 17 08:00,Blue Rink,18717,SCHC,7,18798,Tailgators,2,False,(Loser 3) vs (Winner 4),False,
+201705,lose2,B Division - Round 4,Game 6,Aug 24 09:00,Blue Rink,18969,Toronto Jets,3,18717,SCHC,4,False,(Winner 3) vs (Winner 5),False,
+201705,lose2,B Division - Round 5 (if needed),Game 7,Aug 31 10:00,Tire World - Gold,18969,Toronto Jets,3,18717,SCHC,6,False,(Loser 6 if 1st loss) vs Winner,False,

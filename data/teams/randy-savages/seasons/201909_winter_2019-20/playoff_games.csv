@@ -1,0 +1,7 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201909,round_robin,Group A Round Robin,1A,Mar 01 02:15,Rinx 2,20727,Toronto Renegades,5,20741,Hot Rods,4,False,(3rd Place - 5th Place),False,
+201909,round_robin,Group A Round Robin,1B,Mar 08 06:30,Rinx 2,20551,Date Night Hockey,5,20741,Hot Rods,7,False,(1st Place - 5th Place),False,
+201909,round_robin,Group A Round Robin,1C,Mar 15 06:00,Rinx 2,20551,Date Night Hockey,,20727,Toronto Renegades,,False,(1st Place - 3rd Place),False,
+201909,round_robin,Group B Round Robin,2A,Mar 01 03:30,Rinx 2,20501,Ugly Pucklings,4,20763,The Randy Savages,3,True,(4th Place - 6th Place),True,OTL
+201909,round_robin,Group B Round Robin,2B,Mar 08 07:45,Rinx 2,20699,Mighty Dukes,4,20763,The Randy Savages,3,False,(2nd Place - 6th Place),True,L
+201909,round_robin,Group B Round Robin,2C,Mar 15 07:15,Rinx 2,20699,Mighty Dukes,,20501,Ugly Pucklings,,False,(2nd Place - 4th Place),False,

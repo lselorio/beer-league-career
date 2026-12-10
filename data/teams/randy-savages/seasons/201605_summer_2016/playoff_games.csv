@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201605,round_robin,Group A Round Robin,1A,Jul 24 08:45,Rinx 2,18269,Thunder,2,18092,Ugly Pucklings,3,False,(3rd Place - 5th Place),False,
+201605,round_robin,Group A Round Robin,1B,Aug 07 08:30,Rinx 3,18280,Sabres,1,18092,Ugly Pucklings,2,False,(1st Place - 5th Place),False,
+201605,round_robin,Group A Round Robin,1C,Aug 14 08:45,Ford PC 4,18280,Sabres,8,18269,Thunder,4,False,(1st Place - 3rd Place),False,
+201605,round_robin,Semi-Final,Semi 1,Aug 21 08:45,Rinx 2,18092,Ugly Pucklings,5,18123,The Randy Savages,7,False,(1st Group A - 2nd Group B),True,W
+201605,round_robin,Final,Final,Aug 28 07:15,Rinx 2,18123,The Randy Savages,3,18280,Sabres,5,False,,True,L
+201605,round_robin,Group B Round Robin,2A,Jul 24 10:00,Rinx 2,18123,The Randy Savages,7,18213,Teemu's Salami,2,False,(4th Place - 6th Place),True,W
+201605,round_robin,Group B Round Robin,2B,Aug 07 09:45,Rinx 3,18039,Hot Rods,8,18213,Teemu's Salami,4,False,(2nd Place - 6th Place),False,
+201605,round_robin,Group B Round Robin,2C,Aug 14 09:00,Ford PC 3,18039,Hot Rods,4,18123,The Randy Savages,3,False,(2nd Place - 4th Place),True,L
+201605,round_robin,Semi-Final,Semi 2,Aug 21 10:00,Rinx 2,18039,Hot Rods,5,18280,Sabres,6,False,(1st Group B - 2nd Group A),False,

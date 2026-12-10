@@ -1,0 +1,223 @@
+{
+  "player_name": "Lowell Selorio",
+  "site_url": "https://lselorio.github.io/beer-league-career/",
+  "blue_devils": {
+    "slug": "blue-devils",
+    "display_name": "Blue Devils",
+    "short_name": "Blue Devils",
+    "league_area": "905",
+    "day_of_week": "Wednesday",
+    "league_label": "905 Wednesday",
+    "era": "regular",
+    "status": "active",
+    "local_sqlite": "../tnhl_bluedevils/data/bluedevils.sqlite",
+    "remote_sqlite_url": "https://raw.githubusercontent.com/lselorio/tnhl-bluedevils-stats/main/data/bluedevils.sqlite",
+    "dashboard_url": "https://lselorio.github.io/tnhl-bluedevils-stats/",
+    "accent_primary": "#2563eb",
+    "accent_secondary": "#38bdf8",
+    "badge_color": "#3b82f6"
+  },
+  "historical_teams": [
+    {
+      "slug": "knights",
+      "display_name": "Old Knights",
+      "short_name": "Old Knights",
+      "dashboard_group": "beginner",
+      "stats_id": 2,
+      "league_area": "905",
+      "day_of_week": "Monday",
+      "league_label": "905 Monday (Gilmour Beginners)",
+      "era": "beginner",
+      "season_team_ids": {
+        "200809": 13085
+      },
+      "match_patterns": ["knights"],
+      "badge_color": "#f59e0b",
+      "pure_goalies": [],
+      "name_aliases": {},
+      "exclude_game_ids": [131663],
+      "manual_attendance_games": {
+        "Lowell Selorio": {
+          "jersey": "9",
+          "game_ids": [130982, 131100, 131240, 131283, 131298, 131304, 131308]
+        }
+      }
+    },
+    {
+      "slug": "ice-dogs",
+      "display_name": "Brampton Ice Dogs",
+      "short_name": "Ice Dogs",
+      "dashboard_group": "beginner",
+      "stats_id": 2,
+      "league_area": "905",
+      "day_of_week": "Monday",
+      "league_label": "905 Monday (Gilmour Beginners)",
+      "era": "beginner",
+      "season_team_ids": {
+        "200909": 13815
+      },
+      "match_patterns": ["ice\\s*dogs"],
+      "badge_color": "#38bdf8",
+      "pure_goalies": ["Chad Pettitt"],
+      "name_aliases": {},
+      "manual_attendance_games": {
+        "Lowell Selorio": {
+          "jersey": "9",
+          "game_ids": [137291]
+        }
+      }
+    },
+    {
+      "slug": "predators",
+      "display_name": "True North Predators",
+      "short_name": "Predators",
+      "dashboard_group": "beginner",
+      "stats_id": 1,
+      "league_area": "416",
+      "day_of_week": "Sunday",
+      "league_label": "416 Salming Beginner",
+      "era": "beginner",
+      "season_team_ids": {
+        "201309": 16571
+      },
+      "match_patterns": ["predators"],
+      "badge_color": "#eab308",
+      "pure_goalies": [],
+      "name_aliases": {}
+    },
+    {
+      "slug": "peter-griffins",
+      "display_name": "Peter Griffins",
+      "short_name": "Peter Griffins",
+      "dashboard_group": "peter-griffins",
+      "stats_id": 1,
+      "league_area": "416",
+      "day_of_week": "Sunday",
+      "league_label": "416 Sunday",
+      "era": "regular",
+      "season_team_ids": {
+        "201009": 14267,
+        "201209": 15810
+      },
+      "match_patterns": ["peter\\s*griffin"],
+      "badge_color": "#16a34a",
+      "pure_goalies": [],
+      "name_aliases": {
+        "steven wong": "Steve Wong"
+      }
+    },
+    {
+      "slug": "tar-heels",
+      "display_name": "Tar Heels",
+      "short_name": "Tar Heels",
+      "dashboard_group": "tar-heels",
+      "stats_id": 2,
+      "league_area": "905",
+      "day_of_week": "Thursday",
+      "league_label": "905 Thursday",
+      "era": "regular",
+      "start_season": "201105",
+      "end_season": "201705",
+      "match_patterns": ["tar\\s*heel"],
+      "badge_color": "#56a0d3",
+      "pure_goalies": [],
+      "name_aliases": {
+        "tommy botelho": "Tom Botelho",
+        "rich petrungaro": "Richard Petrungaro",
+        "christena skinner": "Christine Skinner",
+        "sotirios tsomokos": "Soto Tsomokos"
+      }
+    },
+    {
+      "slug": "randy-savages",
+      "display_name": "The Randy Savages",
+      "short_name": "Randy Savages",
+      "dashboard_group": "randy-savages",
+      "stats_id": 1,
+      "league_area": "416",
+      "day_of_week": "Sunday",
+      "league_label": "416 Sunday",
+      "era": "regular",
+      "start_season": "201405",
+      "end_season": "201909",
+      "match_patterns": ["randy\\s*savage"],
+      "badge_color": "#9333ea",
+      "pure_goalies": [],
+      "name_aliases": {
+        "clay chow": "Clayton Chow",
+        "mike gouzopoulos": "Michael Gouzopoulos",
+        "daniel tolensky": "Danny Tolensky"
+      }
+    }
+  ],
+  "dashboard_groups": {
+    "randy-savages": {
+      "slug": "randy-savages",
+      "title": "THE RANDY SAVAGES",
+      "display_name": "The Randy Savages",
+      "short_name": "Randy Savages",
+      "subtitle": "Toronto True North Hockey • 416 Sunday • Summer 2014 – Winter 2019-20",
+      "era_label": "Summer 2014 – Winter 2019-20",
+      "teams": ["randy-savages"],
+      "is_grouped": false,
+      "theme": {
+        "primary": "#9333ea",
+        "primary_bright": "#a855f7",
+        "secondary": "#f59e0b",
+        "bg_glow": "#2a1245",
+        "badge_text": "#d8b4fe"
+      }
+    },
+    "tar-heels": {
+      "slug": "tar-heels",
+      "title": "TAR HEELS",
+      "display_name": "Tar Heels",
+      "short_name": "Tar Heels",
+      "subtitle": "Brampton True North Hockey • 905 Thursday • Summer 2011 – Summer 2017",
+      "era_label": "Summer 2011 – Summer 2017",
+      "teams": ["tar-heels"],
+      "is_grouped": false,
+      "theme": {
+        "primary": "#3b82b8",
+        "primary_bright": "#56a0d3",
+        "secondary": "#e2e8f0",
+        "bg_glow": "#0f2740",
+        "badge_text": "#93c5fd"
+      }
+    },
+    "peter-griffins": {
+      "slug": "peter-griffins",
+      "title": "PETER GRIFFINS",
+      "display_name": "Peter Griffins",
+      "short_name": "Peter Griffins",
+      "subtitle": "Toronto True North Hockey • 416 Sunday • Winter 2010-11 & Winter 2012-13",
+      "era_label": "Winter 2010-11 & Winter 2012-13",
+      "teams": ["peter-griffins"],
+      "is_grouped": false,
+      "theme": {
+        "primary": "#16a34a",
+        "primary_bright": "#22c55e",
+        "secondary": "#eab308",
+        "bg_glow": "#0d2b1c",
+        "badge_text": "#86efac"
+      }
+    },
+    "beginner": {
+      "slug": "beginner",
+      "title": "BEGINNER LEAGUE TEAMS",
+      "display_name": "Beginner League Teams",
+      "short_name": "Beginner Teams",
+      "subtitle": "True North Hockey • Old Knights (2008-09) • Brampton Ice Dogs (2009-10) • True North Predators (2013-14)",
+      "era_label": "Winter 2008-09 – Winter 2013-14",
+      "teams": ["knights", "ice-dogs", "predators"],
+      "is_grouped": true,
+      "theme": {
+        "primary": "#0284c7",
+        "primary_bright": "#38bdf8",
+        "secondary": "#94a3b8",
+        "bg_glow": "#0c253a",
+        "badge_text": "#7dd3fc"
+      }
+    }
+  }
+}

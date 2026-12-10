@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201409,lose2,A Division - Round 1,Game 1,Mar 12 08:30,Spectator,17025,That Team,4,17075,Tar Heels,2,False,(1st Place ) vs (4th Place ),True,L
+201409,lose2,A Division - Round 1,Game 2,Mar 12 08:45,Tire World - Gold,17162,Virus,6,17202,Iceholes,1,False,(2nd Place ) vs (3rd Place ),False,
+201409,lose2,A Division - Round 2,Game 3,Mar 19 09:45,Red Rink,17025,That Team,3,17162,Virus,2,False,(Winner 1) vs (Winner 2),False,
+201409,lose2,A Division - Round 2,Game 4,Mar 19 10:45,Red Rink,17075,Tar Heels,5,17202,Iceholes,0,False,(Loser 1) vs (Loser 2),True,W
+201409,lose2,A Division - Round 3,Game 5,Mar 26 10:45,Red Rink,17162,Virus,3,17075,Tar Heels,2,False,(Loser 3) vs (Winner 4),True,L
+201409,lose2,A Division - Round 4,Game 6,Apr 02 08:45,Red Rink,17025,That Team,4,17162,Virus,2,False,(Winner 3) vs (Winner 5),False,
+201409,lose2,A Division - Round 5 (if needed),Game 7,Apr 09 06:45,Tire World - Gold,,,,17025,That Team,,False,(Loser 6 if 1st loss) vs Winner,False,
+201409,lose2,B Division - Round 1,Game 1,Mar 12 08:30,Blue Rink,16907,Saints,5,17051,Men With Wood,2,False,(5th Place ) vs (8th Place ),False,
+201409,lose2,B Division - Round 1,Game 2,Mar 12 08:45,Red Rink,17219,Brampton Bullets,2,16898,Finnsoft Fury,1,False,(6th Place ) vs (7th Place ),False,
+201409,lose2,B Division - Round 2,Game 3,Mar 19 07:45,Red Rink,16907,Saints,6,17219,Brampton Bullets,1,False,(Winner 1) vs (Winner 2),False,
+201409,lose2,B Division - Round 2,Game 4,Mar 19 08:45,Red Rink,17051,Men With Wood,1,16898,Finnsoft Fury,4,False,(Loser 1) vs (Loser 2),False,
+201409,lose2,B Division - Round 3,Game 5,Mar 26 10:45,Tire World - Gold,17219,Brampton Bullets,2,16898,Finnsoft Fury,1,False,(Loser 3) vs (Winner 4),False,
+201409,lose2,B Division - Round 4,Game 6,Apr 02 08:45,Tire World - Gold,16907,Saints,6,17219,Brampton Bullets,1,False,(Winner 3) vs (Winner 5),False,
+201409,lose2,B Division - Round 5 (if needed),Game 7,Apr 09 07:45,Tire World - Gold,,,,16907,Saints,,False,(Loser 6 if 1st loss) vs Winner,False,

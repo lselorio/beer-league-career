@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201109,lose2,A Division - Round 1,Game 1,Feb 23 08:45,Blue Rink,14855,Blade Runners,6,14822,Brampton Rangers,3,False,(1st Place ) vs (4th Place ),False,
+201109,lose2,A Division - Round 1,Game 2,Feb 23 09:00,Red Rink,15059,Iceholes,4,14799,Hockey Socks,3,False,(2nd Place ) vs (3rd Place ),False,
+201109,lose2,A Division - Round 2,Game 3,Mar 01 08:45,Blue Rink,14855,Blade Runners,1,15059,Iceholes,5,False,(Winner 1) vs (Winner 2),False,
+201109,lose2,A Division - Round 2,Game 4,Mar 01 09:00,Red Rink,14822,Brampton Rangers,3,14799,Hockey Socks,6,False,(Loser 1) vs (Loser 2),False,
+201109,lose2,A Division - Round 3,Game 5,Mar 08 07:45,Blue Rink,14855,Blade Runners,5,14799,Hockey Socks,2,False,(Loser 3) vs (Winner 4),False,
+201109,lose2,A Division - Round 4,Game 6,Mar 15 08:45,Blue Rink,15059,Iceholes,5,14855,Blade Runners,2,False,(Winner 3) vs (Winner 5),False,
+201109,lose2,A Division - Round 5 (if needed),Game 7,Mar 22 09:15,Tire World - Gold,,,,15059,Iceholes,,False,(Loser 6 if 1st loss) vs Winner,False,
+201109,lose2,B Division - Round 1,Game 1,Feb 23 09:45,Blue Rink,15071,Brampton Bullets,5,15013,Tar Heels,0,False,(5th Place ) vs (8th Place ),True,L
+201109,lose2,B Division - Round 1,Game 2,Feb 23 10:00,Red Rink,15005,That Team,3,15081,Mississauga Zombies,6,False,(6th Place ) vs (7th Place ),False,
+201109,lose2,B Division - Round 2,Game 3,Mar 01 07:45,Blue Rink,15071,Brampton Bullets,8,15081,Mississauga Zombies,3,False,(Winner 1) vs (Winner 2),False,
+201109,lose2,B Division - Round 2,Game 4,Mar 01 08:00,Red Rink,15013,Tar Heels,2,15005,That Team,3,False,(Loser 1) vs (Loser 2),True,L
+201109,lose2,B Division - Round 3,Game 5,Mar 08 08:45,Blue Rink,15081,Mississauga Zombies,2,15005,That Team,5,False,(Loser 3) vs (Winner 4),False,
+201109,lose2,B Division - Round 4,Game 6,Mar 15 07:45,Blue Rink,15071,Brampton Bullets,4,15005,That Team,1,False,(Winner 3) vs (Winner 5),False,
+201109,lose2,B Division - Round 5 (if needed),Game 7,Mar 22 10:00,Red Rink,,,,15071,Brampton Bullets,,False,(Loser 6 if 1st loss) vs Winner,False,

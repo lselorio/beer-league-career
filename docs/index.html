@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lowell Selorio — Beer League Hockey Career Hub (2008–2027)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="team-app/styles.css?v=20261210" />
+  <link rel="stylesheet" href="career.css?v=20261210" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="career.js?v=20261210" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand" id="career-home" role="button" tabindex="0">
+        <div class="brand-monogram career-monogram" aria-hidden="true">#9</div>
+        <div>
+          <h1 class="brand-title">LOWELL SELORIO <span class="accent">CAREER HUB</span></h1>
+          <p class="brand-sub">True North Hockey • 7 Teams • 905 Brampton &amp; 416 Toronto • Winter 2008-09 – Present</p>
+        </div>
+      </div>
+      <div class="header-meta" id="career-header-meta"></div>
+    </div>
+    <nav class="nav-bar" aria-label="Career Hub sections">
+      <div class="container nav-inner">
+        <button class="nav-btn active" data-tab="overview">Overview &amp; Franchises</button>
+        <button class="nav-btn" data-tab="timeline">Season Timeline</button>
+        <button class="nav-btn" data-tab="splits">Splits &amp; Eras</button>
+        <button class="nav-btn" data-tab="highlights">Best Games &amp; Streaks</button>
+        <button class="nav-btn" data-tab="teammates">Teammates &amp; Chemistry</button>
+        <button class="nav-btn" data-tab="opponents">Opponents &amp; Goalies</button>
+        <button class="nav-btn" data-tab="logs">Game, Goal &amp; Penalty Logs</button>
+        <button class="nav-btn nav-btn-beverly" data-tab="beverly">Lowell vs. Beverly</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div id="loading-state" class="loading-box">
+      <div class="spinner"></div>
+      <p>Loading 18+ years of beer league hockey history across 7 teams...</p>
+    </div>
+
+    <section id="tab-overview" class="tab-panel hidden"></section>
+    <section id="tab-timeline" class="tab-panel hidden"></section>
+    <section id="tab-splits" class="tab-panel hidden"></section>
+    <section id="tab-highlights" class="tab-panel hidden"></section>
+    <section id="tab-teammates" class="tab-panel hidden"></section>
+    <section id="tab-opponents" class="tab-panel hidden"></section>
+    <section id="tab-logs" class="tab-panel hidden"></section>
+    <section id="tab-beverly" class="tab-panel hidden"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Lowell Selorio Beer League Career Hub • 7 True North Hockey Franchises (2008–2027)</span>
+      <span id="footer-updated"></span>
+    </div>
+  </footer>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <div id="modal-title-wrap"></div>
+        <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>

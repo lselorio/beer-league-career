@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201705,round_robin,Group A Round Robin,1A,Jul 30 08:15,Ford PC 3,18907,Bobcats,3,18901,Mighty Dukes,2,False,(3rd Place - 5th Place),False,
+201705,round_robin,Group A Round Robin,1B,Aug 02 07:00,Mattamy AC,18816,The Randy Savages,6,18901,Mighty Dukes,1,False,(1st Place - 5th Place),True,W
+201705,round_robin,Group A Round Robin,1C,Aug 13 09:45,Rinx 3,18816,The Randy Savages,0,18907,Bobcats,5,False,(1st Place - 3rd Place),True,L
+201705,round_robin,Semi-Final,Semi 1,Aug 20 08:30,Rinx 2,18907,Bobcats,1,18972,True North Komets,4,False,(1st Group A - 2nd Group B),False,
+201705,round_robin,Final,Final,Aug 27 07:15,Rinx 3,18972,True North Komets,4,18843,True North Admirals,2,False,,False,
+201705,round_robin,Group B Round Robin,2A,Jul 30 08:30,Ford PC 4,18843,True North Admirals,9,18918,Super Seals,4,False,(4th Place - 6th Place),False,
+201705,round_robin,Group B Round Robin,2B,Aug 02 08:15,Mattamy AC,18972,True North Komets,6,18918,Super Seals,3,False,(2nd Place - 6th Place),False,
+201705,round_robin,Group B Round Robin,2C,Aug 13 10:00,Rinx 2,18972,True North Komets,3,18843,True North Admirals,4,False,(2nd Place - 4th Place),False,
+201705,round_robin,Semi-Final,Semi 2,Aug 20 09:45,Rinx 2,18843,True North Admirals,5,18816,The Randy Savages,0,False,(1st Group B - 2nd Group A),True,L

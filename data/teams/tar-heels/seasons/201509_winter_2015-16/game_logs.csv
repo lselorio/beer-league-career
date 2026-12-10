@@ -1,0 +1,23 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+169572,201509,2015-09-17,"Thursday Sep 17, 2015",9:30PM,Spectator,Final,17694,QSDM Stars,3,17630,Tar Heels,3,False,17694,QSDM Stars,3,3,T,Mike Causi,Richard Issa,Mike Causi,,,True
+169747,201509,2015-09-24,"Thursday Sep 24, 2015",7:30PM,Blue Rink,Final,17630,Tar Heels,3,17827,Virus,2,True,17827,Virus,3,2,W,Mike Causi,Mike Causi,Scott Hakesley,50,60,True
+169941,201509,2015-10-01,"Thursday Oct 1, 2015",7:30PM,Spectator,Final,17973,Generals,8,17630,Tar Heels,3,False,17973,Generals,3,8,L,Jeff Meads,Jonathan Littler,Jeff Meads,,83,True
+170156,201509,2015-10-08,"Thursday Oct 8, 2015",10:30PM,Blue Rink,Final,17979,Poke Boys,3,17630,Tar Heels,5,False,17979,Poke Boys,5,3,W,Mike Causi,Andre Chadee,Mike Causi,,,True
+170255,201509,2015-10-15,"Thursday Oct 15, 2015",8:30PM,Spectator,Final,17614,Saints,5,17630,Tar Heels,3,False,17614,Saints,3,5,L,Jeff Meads,Andrew Cigna,Jeff Meads,,37,True
+170450,201509,2015-10-22,"Thursday Oct 22, 2015",9:30PM,Blue Rink,Final,17683,That Team,0,17630,Tar Heels,3,False,17683,That Team,3,0,W,Mike Causi,Ben Bernatchez,Mike Causi,37,,True
+170649,201509,2015-10-29,"Thursday Oct 29, 2015",10:30PM,Spectator,Final,17630,Tar Heels,5,17843,Mr. Handyman,4,True,17843,Mr. Handyman,5,4,W,Mike Causi,Mike Causi,Joseph Jaku,81,97,True
+170832,201509,2015-11-05,"Thursday Nov 5, 2015",9:45PM,Tire World - Gold,Final,17630,Tar Heels,3,17775,Pylonders,8,True,17775,Pylonders,3,8,L,Mike Causi,Mike Causi,Default Goal,,97,True
+171028,201509,2015-11-12,"Thursday Nov 12, 2015",10:30PM,Spectator,Final,17973,Generals,3,17630,Tar Heels,3,False,17973,Generals,3,3,T,Mike Causi,Jonathan Littler,Mike Causi,22,,True
+171202,201509,2015-11-19,"Thursday Nov 19, 2015",7:45PM,Red Rink,Final,17630,Tar Heels,3,17655,Tailgators,1,True,17655,Tailgators,3,1,W,Default Goal,Default Goal,Mike Whiffin,97,56,True
+171406,201509,2015-11-26,"Thursday Nov 26, 2015",8:45PM,Red Rink,Final,17614,Saints,4,17630,Tar Heels,1,False,17614,Saints,1,4,L,Mike Causi,Andrew Cigna,Mike Causi,10,49,True
+171611,201509,2015-12-03,"Thursday Dec 3, 2015",9:45PM,Tire World - Gold,Final,17843,Mr. Handyman,7,17630,Tar Heels,3,False,17843,Mr. Handyman,3,7,L,Mike Causi,Joseph Jaku,Mike Causi,,,True
+171810,201509,2015-12-10,"Thursday Dec 10, 2015",10:45PM,Tire World - Gold,Final,17709,Mid-West,6,17630,Tar Heels,2,False,17709,Mid-West,2,6,L,Mike Causi,Bernie Colvin,Mike Causi,49,83,True
+171986,201509,2015-12-17,"Thursday Dec 17, 2015",7:30PM,Blue Rink,Final,17630,Tar Heels,2,17973,Generals,3,True,17973,Generals,2,3,L,Mike Causi,Mike Causi,Jonathan Littler,80,49,True
+172408,201509,2016-01-07,"Thursday Jan 7, 2016",8:45PM,Red Rink,Final,17630,Tar Heels,3,17655,Tailgators,2,True,17655,Tailgators,3,2,W,Mike Causi,Mike Causi,Mike Whiffin,,83,True
+172617,201509,2016-01-14,"Thursday Jan 14, 2016",9:45PM,Red Rink,Final,17614,Saints,2,17630,Tar Heels,0,False,17614,Saints,0,2,L,Mike Causi,Andrew Cigna,Mike Causi,,81,True
+172814,201509,2016-01-21,"Thursday Jan 21, 2016",10:45PM,Tire World - Gold,Final,17843,Mr. Handyman,2,17630,Tar Heels,1,False,17843,Mr. Handyman,1,2,L,Mike Causi,Joseph Jaku,Mike Causi,,,True
+173000,201509,2016-01-28,"Thursday Jan 28, 2016",7:45PM,Tire World - Gold,Final,17709,Mid-West,4,17630,Tar Heels,4,False,17709,Mid-West,4,4,T,Mike Causi,Bernie Colvin,Mike Causi,22,37,True
+173203,201509,2016-02-04,"Thursday Feb 4, 2016",8:30PM,Blue Rink,Final,17630,Tar Heels,3,17973,Generals,1,True,17973,Generals,3,1,W,Mike Causi,Mike Causi,Jonathan Littler,81,,True
+173402,201509,2016-02-11,"Thursday Feb 11, 2016",9:45PM,Red Rink,Final,17655,Tailgators,0,17630,Tar Heels,0,False,17655,Tailgators,0,0,T,Mike Causi,Mike Whiffin,Mike Causi,19,56,True
+173546,201509,2016-02-18,"Thursday Feb 18, 2016",10:45PM,Red Rink,Final,17630,Tar Heels,5,17614,Saints,5,True,17614,Saints,5,5,T,Mike Causi,Mike Causi,Default Goal,97,83,True
+173725,201509,2016-02-25,"Thursday Feb 25, 2016",7:45PM,Tire World - Gold,Final,17630,Tar Heels,8,17843,Mr. Handyman,3,True,17843,Mr. Handyman,8,3,W,Jeff Meads,Jeff Meads,Joseph Jaku,,,True

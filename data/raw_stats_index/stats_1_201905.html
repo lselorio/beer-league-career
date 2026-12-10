@@ -1,0 +1,2134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/bootstrap.css">
+    <link rel="stylesheet" href="/css/TNHCstyle.css">
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>
+
+   
+    <meta name="application-name" content="This is True North Hockey Canada" />
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="http://www.truenorthhockey.com/mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="http://www.truenorthhockey.com/mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="http://www.truenorthhockey.com/mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="http://www.truenorthhockey.com/mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="http://www.truenorthhockey.com/mstile-310x310.png" />
+
+    <script>
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function () { scrollFunction() };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                document.getElementById("upBtnR").style.display = "block";
+            } else {
+                document.getElementById("upBtnR").style.display = "none";
+            }
+        }
+
+        // When the user clicks on the button, scroll to the top of the document
+        function topFunction() {
+            document.body.scrollTop = 0; // For Chrome, Safari and Opera 
+            document.documentElement.scrollTop = 0; // For IE and Firefox
+        }
+        
+        function toggleSearch() {
+            var x = document.getElementById("searchdiv");
+             var headersearch = document.getElementById("headersearch");
+             var closesearch = document.getElementById("closesearch");
+            if (x.style.display === "none") {
+                x.style.display = "block";
+                headersearch.style.display ="none";
+                closesearch.style.display = "block";
+            } 
+            else {
+                x.style.display = "none";
+                headersearch.style.display = "block";
+                closesearch.style.display = "none";
+            }
+        }
+
+        function PrintBody() {
+           
+     window.print();
+        }
+    </script>
+</head>
+
+<button onclick="topFunction()" id="upBtnR" title="Go to top">Skate to the Top</button>
+
+<body class="body">
+
+    <div class="container">
+    <div class="row">
+        <div class="col-xl-12">
+            <div class="header-banner" align="center">
+                <a href="/default.aspx">
+                    <img class="center-block img-responsive" src="/IMG/homepage/Top-Banner-W21.png" alt="Adult Hockey for the GTA"></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="row">
+        <div class="col-xl-12">
+            <nav class="navbar navbar-default">
+                <div class="header-nav-banner">
+                    <div class="navbar-header ">
+                        <a class="navbar-brand" href="/office/login.aspx" style="font-size: 14px;">Team Rep Login</a>
+
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+
+                    </div>
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav">
+
+                            <li><a href="/default.aspx">Home</a></li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Registration <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="https://registration.truenorthhockey.com/">Summer Registration Info </a></li>  
+                                    <!--<li><a href="/asp_pages/winter23_24/leagueinfo.aspx">Winter Registration Info </a></li> -->
+                                    <!-- <li><a href="/asp_pages/winter23_24/beginnerreg.aspx">Beginners Register Here </a></li> -->
+                                    <!-- <li><a href="https://registration.truenorthhockey.com/">Summer Goalies Register Here </a></li> -->
+                                    <li><a href="/asp_pages/winter23_24/goaliereg.aspx">Winter Goalies Register Here </a></li> 
+                                    <!-- <li><a href="/asp_pages/winter22/goaliereg.aspx">Winter Goalies Register Here </a></li>  -->
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Stats & Scheds <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=1">416 Winter</a></li>
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=2">905 Winter</a></li>
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=4">Beginner Division</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Resources <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/asp_pages/Admins.aspx">Administrators</a></li>
+                                    <li><a href="/asp_pages/Rules.aspx">TNHC Rules</a></li>
+                                    <li><a href="/asp_pages/Arenas.aspx">TNHC Arenas</a></li>
+                                    <li><a href="/asp_pages/GoalieServices.aspx">Goalie Services</a></li>
+                                    <li><a href="/asp_pages/EquipmentGuide.aspx">Equipment Guide</a></li>
+                                    <li><a href="/asp_pages/true north hockey.pdf" target="_blank">Member Insurance</a></li>
+                                    <li><a href="/asp_pages/TNHCCup.aspx">TNHC Cup</a></li>
+                                </ul>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About TNHC <span class="caret"></span></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="/asp_pages/ContactUs.aspx">Contact Us</a></li>
+                                        <li><a href="/asp_pages/Philosophy.aspx">Philosophy</a></li>
+                                        <li><a href="/asp_pages/Calibre.aspx">Calibre</a></li>
+                                        <li><a href="/asp_pages/BeginnerProgram.aspx">Adult Beginner Program</a></li>
+                                        <li><a href="/asp_pages/WomensLeague.aspx">Women's League</a></li>
+                                        <li><a href="/asp_pages/RookieLeague.aspx">Rookie League</a></li>
+                                        <li><a href="/asp_pages/SuperSeries.aspx">Super Series</a></li>
+                                        <li><a href="/asp_pages/Skatebiz.aspx">Skatebiz Adult Hockey Schools</a></li>
+                                    </ul>
+                                </li>
+                            </li>
+                        </ul>
+                        <form class="navbar-form navbar-right" role="search">
+                            <div class="input-group add-on">
+
+                                <div class="input-group-btn">
+                                    <button id="headersearch" class="btn btn-default" onclick="toggleSearch();" type="button">Search TNHC&nbsp;<i class="glyphicon glyphicon-search"></i></button>
+                                    <button id="closesearch" style="display: none;" class="btn btn-default" onclick="toggleSearch();" type="button">Close Search&nbsp;<i class="glyphicon glyphicon-zoom-out"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="searchdiv" style="display: none;">
+                            <form method="get" action="/asp_pages/TeamPlayer.aspx" name="Search" class="navbar-form navbar-right" role="search">
+                                <div class="input-group add-on">
+
+                                    <select class="form-control" placeholder="Season" name="season">
+                                        <option value="202309">Winter 2023-2024</option>
+                                        <option value="202305">Summer 2023</option>
+                                        <option value="202209">Winter 2022-2023</option>
+                                        <option value="202205">Summer 2022</option>
+                                    </select>
+                                    <input class="form-control" placeholder="Player Name" type="text" id="player" name="player">
+                                    <input class="form-control" placeholder="Team Name" type="text" id="team" name="team" />
+                                    <button class="btn btn-form-top-pad" type="submit">Search &nbsp;<i class="glyphicon glyphicon-search"></i></button>
+                                </div>
+                                <div class="input-group-btn">
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- /.navbar-collapse -->
+            </nav>
+        </div>
+        <!-- /.container-fluid -->
+    </div>
+</div>
+
+
+
+
+    <div class="container">
+        <!--Row with single column-->
+
+        <div class="row">
+            <div class="col-xlg-12">
+                <div class="page-content">
+                    <form method="post" action="./Stats.aspx?season_id=201905&amp;stats_id=1" id="form2">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJOTI5MzQ2NjM1D2QWAmYPZBYCAgMPZBYCAgMPZBYGAgEPDxYCHgRUZXh0BQ00MTYgRGl2aXNpb25zZGQCAg9kFgpmD2QWAmYPFgIeC18hSXRlbUNvdW50AgYWDGYPZBYCZg8VAgQzMDA5A0MtMWQCAQ9kFgJmDxUCBDMwMTADSS0xZAICD2QWAmYPFQIEMzAxMQNJLTJkAgMPZBYCZg8VAgQzMDEyA1ItMWQCBA9kFgJmDxUCBDMwMTMDUi0yZAIFD2QWAmYPFQIEMzA1MQNSLTNkAgEPZBYCZg8WAh8BAgUWCmYPZBYCZg8VAgQzMDE0A1ItMWQCAQ9kFgJmDxUCBDMwMTUDUi0yZAICD2QWAmYPFQIEMzAxNgNSLTNkAgMPZBYCZg8VAgQzMDE3A1ItNGQCBA9kFgJmDxUCBDMwMTgDUi01ZAICD2QWAmYPFgIfAQIHFg5mD2QWAmYPFQIEMzAxOQNDLTFkAgEPZBYCZg8VAgQzMDIwBEktMUFkAgIPZBYCZg8VAgQzMDIxA0ktMmQCAw9kFgJmDxUCBDMwMjIDUi0xZAIED2QWAmYPFQIEMzAyMwNSLTJkAgUPZBYCZg8VAgQzMDI0A1ItM2QCBg9kFgJmDxUCBDMwNTIESS0xQmQCAw9kFgJmDxYCHwECAxYGZg9kFgJmDxUCBDMwNDgDQy0xZAIBD2QWAmYPFQIEMzA0OQNJLTFkAgIPZBYCZg8VAgQzMDUwA1ctMWQCBA9kFgJmDxYCHwECBhYMZg9kFgJmDxUCBDMwNDIDQy0xZAIBD2QWAmYPFQIEMzA0MwNJLTFkAgIPZBYCZg8VAgQzMDQ0A1ItMWQCAw9kFgJmDxUCBDMwNDUDUi0yZAIED2QWAmYPFQIEMzA0NgNSLTNkAgUPZBYCZg8VAgQzMDQ3A1ItNGQCAw9kFgJmD2QWDgIBD2QWCmYPZBYCZg9kFgJmD2QWAgICDxYCHwECBBYIZg9kFgJmDxUDBTIwMTM4FC9UZWFtTG9nb3MvMVROSEMucG5nDUF1ZGllbmNlIFZpZXdkAgEPZBYCZg8VAwUyMDM0MBQvVGVhbUxvZ29zLzFUTkhDLnBuZwdJZ3VhbmFzZAICD2QWAmYPFQMFMjAzNTAUL1RlYW1Mb2dvcy8xVE5IQy5wbmcEVENNR2QCAw9kFgJmDxUDBTIwMTI1FC9UZWFtTG9nb3MvMVROSEMucG5nCFRyaWZvcmNlZAIBD2QWAmYPZBYCZg9kFgICAg8WAh8BAggWEGYPZBYCZg8VAwUyMDM2NBQvVGVhbUxvZ29zLzFUTkhDLnBuZxZCZWF1dGllcyBhbmQgdGhlIEJlYXN0ZAIBD2QWAmYPFQMFMjAxNTEUL1RlYW1Mb2dvcy8xVE5IQy5wbmcHQmVhdmVyc2QCAg9kFgJmDxUDBTIwMjM2FC9UZWFtTG9nb3MvMVROSEMucG5nBEJ1ZHNkAgMPZBYCZg8VAwUyMDE2NxQvVGVhbUxvZ29zLzFUTkhDLnBuZwxEb3VibGUgRGlvbnNkAgQPZBYCZg8VAwUyMDIyMBQvVGVhbUxvZ29zLzFUTkhDLnBuZwtNaWdodHkgUGlnc2QCBQ9kFgJmDxUDBTIwMjkyFC9UZWFtTG9nb3MvMVROSEMucG5nC05vcnRoIFN0YXJzZAIGD2QWAmYPFQMFMjAyMzgUL1RlYW1Mb2dvcy8xVE5IQy5wbmcRUGV0ZXIgTm9ydGggU3RhcnNkAgcPZBYCZg8VAwUyMDE3NxQvVGVhbUxvZ29zLzFUTkhDLnBuZw5Ub3JvbnRvIEJsYWRlc2QCAg9kFgJmD2QWAmYPZBYCAgIPFgIfAQIEFghmD2QWAmYPFQMFMjAxOTUUL1RlYW1Mb2dvcy8xVE5IQy5wbmcPQnJvb2tseW4gTmlnaHRzZAIBD2QWAmYPFQMFMjAyNzYUL1RlYW1Mb2dvcy8xVE5IQy5wbmcLRGlydHkgRGF3Z3pkAgIPZBYCZg8VAwUyMDE4MBQvVGVhbUxvZ29zLzFUTkhDLnBuZwZMaWdlcnNkAgMPZBYCZg8VAwUyMDI3ORQvVGVhbUxvZ29zLzFUTkhDLnBuZwhXYXJyaW9yc2QCAw9kFgJmD2QWAmYPZBYCAgIPFgIfAQIIFhBmD2QWAmYPFQMFMjAyODYUL1RlYW1Mb2dvcy8xVE5IQy5wbmcHQmFuYW5hc2QCAQ9kFgJmDxUDBTIwMjg5FC9UZWFtTG9nb3MvMVROSEMucG5nB0JvaWxlcnNkAgIPZBYCZg8VAwUyMDIwNxkvVGVhbUxvZ29zL0JyZXdCYWxsczEucG5nCkJyZXcgQmFsbHNkAgMPZBYCZg8VAwUyMDI3MxQvVGVhbUxvZ29zLzFUTkhDLnBuZwtEaXJ0eSBHb2F0c2QCBA9kFgJmDxUDBTIwMjQ5FC9UZWFtTG9nb3MvMVROSEMucG5nCUphZ3Jib21ic2QCBQ9kFgJmDxUDBTIwMzUyIi9UZWFtTG9nb3MvTG9vc2VBY3F1YWludGFuY2VzMS5wbmcTTG9vc2UgQWNxdWFpbnRhbmNlc2QCBg9kFgJmDxUDBTIwMjYwGi9UZWFtTG9nb3MvUHJvR2xpZGVyczEucG5nDlAmRyBQcm9HbGlkZXJzZAIHD2QWAmYPFQMFMjAzNDQUL1RlYW1Mb2dvcy8xVE5IQy5wbmcIUHJlRHJpbmtkAgQPZBYCZg9kFgJmD2QWAgICDxYCHwECBhYMZg9kFgJmDxUDBTIwMjE0FC9UZWFtTG9nb3MvMVROSEMucG5nDUpvbGx5IFJvZGdlcnNkAgEPZBYCZg8VAwUyMDEzNRQvVGVhbUxvZ29zLzFUTkhDLnBuZw1Mb2NoIE1vbnN0ZXJzZAICD2QWAmYPFQMFMjAxNzUUL1RlYW1Mb2dvcy8xVE5IQy5wbmcKTW9qbyBKZXVkaWQCAw9kFgJmDxUDBTIwMTk2FC9UZWFtTG9nb3MvMVROSEMucG5nB1BpZ2VvbnNkAgQPZBYCZg8VAwUyMDIxNRQvVGVhbUxvZ29zLzFUTkhDLnBuZwhSZWQgQXJteWQCBQ9kFgJmDxUDBTIwMjMzFC9UZWFtTG9nb3MvMVROSEMucG5nBldvbHZlc2QCAw9kFgpmD2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDI4NRQvVGVhbUxvZ29zLzFUTkhDLnBuZwtDaGllZnNrYXRlc2QCAQ9kFgJmDxUDBTIwMzA0FC9UZWFtTG9nb3MvMVROSEMucG5nC0ludGFuZ2libGVzZAICD2QWAmYPFQMFMjAyNDYUL1RlYW1Mb2dvcy8xVE5IQy5wbmcQU2NyZWFtaW5nIEVhZ2xlc2QCAw9kFgJmDxUDBTIwMTQzFC9UZWFtTG9nb3MvMVROSEMucG5nD1Nob290aW5nIEJsYW5rc2QCBA9kFgJmDxUDBTIwMzgzFC9UZWFtTG9nb3MvMVROSEMucG5nCFROIEJlYXN0ZAIFD2QWAmYPFQMFMjAyNjIUL1RlYW1Mb2dvcy8xVE5IQy5wbmcPVG9yb250byBCb21iZXJzZAIBD2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDI5NRQvVGVhbUxvZ29zLzFUTkhDLnBuZwZDaGllZnNkAgEPZBYCZg8VAwUyMDMzOBQvVGVhbUxvZ29zLzFUTkhDLnBuZwdEdXN0ZXJzZAICD2QWAmYPFQMFMjAxNDUUL1RlYW1Mb2dvcy8xVE5IQy5wbmcSTWlnaHR5IFRodW5kZXJjYXRzZAIDD2QWAmYPFQMFMjAyOTEUL1RlYW1Mb2dvcy8xVE5IQy5wbmcLUml2ZXJTaGFya3NkAgQPZBYCZg8VAwUyMDE4MhQvVGVhbUxvZ29zLzFUTkhDLnBuZxFUTyBSdWJiZXIgUHVja2llc2QCBQ9kFgJmDxUDBTIwMTU2FC9UZWFtTG9nb3MvMVROSEMucG5nDVRvcm9udG8gVGFua3NkAgIPZBYCZg9kFgJmD2QWAgICDxYCHwECBBYIZg9kFgJmDxUDBTIwMjg4FC9UZWFtTG9nb3MvMVROSEMucG5nEkJ1aWx0IEZvciBQbGF5b2Zmc2QCAQ9kFgJmDxUDBTIwMjkwFC9UZWFtTG9nb3MvMVROSEMucG5nCENhcHRhaW5zZAICD2QWAmYPFQMFMjAxMjgUL1RlYW1Mb2dvcy8xVE5IQy5wbmcMVHJhc2ggUGFuZGFzZAIDD2QWAmYPFQMFMjAyNjUUL1RlYW1Mb2dvcy8xVE5IQy5wbmcNV2hpc2tleSBEZWtlc2QCAw9kFgJmD2QWAmYPZBYCAgIPFgIfAQIGFgxmD2QWAmYPFQMFMjAyNTIUL1RlYW1Mb2dvcy8xVE5IQy5wbmcGQnJhdmVzZAIBD2QWAmYPFQMFMjAyOTMUL1RlYW1Mb2dvcy8xVE5IQy5wbmcPQ2FuYWRpYW4gU2hpZWxkZAICD2QWAmYPFQMFMjAzMjMbL1RlYW1Mb2dvcy9Hb2xkZW5HZWVzZTEucG5nDEdvbGRlbiBHZWVzZWQCAw9kFgJmDxUDBTIwMzI5FC9UZWFtTG9nb3MvMVROSEMucG5nBUp1ZGFzZAIED2QWAmYPFQMFMjAzNjMeL1RlYW1Mb2dvcy9MYUNhc3RpbGVMaW9uczEucG5nEExhIENhc3RpbGUgTGlvbnNkAgUPZBYCZg8VAwUyMDMxOBQvVGVhbUxvZ29zLzFUTkhDLnBuZxBSYWctVGFnIERvb2RsZXJzZAIED2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDIzNxQvVGVhbUxvZ29zLzFUTkhDLnBuZw5Cb3R0b20gRmVlZGVyc2QCAQ9kFgJmDxUDBTIwMTQyFC9UZWFtTG9nb3MvMVROSEMucG5nBEZ1cnlkAgIPZBYCZg8VAwUyMDIxMBQvVGVhbUxvZ29zLzFUTkhDLnBuZw9JbmdsZXdvb2QgSmFja3NkAgMPZBYCZg8VAwUyMDEzNBQvVGVhbUxvZ29zLzFUTkhDLnBuZwZNdXRpbnlkAgQPZBYCZg8VAwUyMDE4ORQvVGVhbUxvZ29zLzFUTkhDLnBuZw1QaW5rIFBhbnRoZXJzZAIFD2QWAmYPFQMFMjAyMDAUL1RlYW1Mb2dvcy8xVE5IQy5wbmcIUmVsb2FkZWRkAgUPZBYKZg9kFgJmD2QWAmYPZBYCAgIPFgIfAQIGFgxmD2QWAmYPFQMFMjAyMjkUL1RlYW1Mb2dvcy8xVE5IQy5wbmcENjcnc2QCAQ9kFgJmDxUDBTIwMTkxFC9UZWFtTG9nb3MvMVROSEMucG5nDUNsdXN0ZXIgUHVja3NkAgIPZBYCZg8VAwUyMDIzORQvVGVhbUxvZ29zLzFUTkhDLnBuZwRIZWF0ZAIDD2QWAmYPFQMFMjAzNzYUL1RlYW1Mb2dvcy8xVE5IQy5wbmcOTWFza2VkIE1pbmlvbnNkAgQPZBYCZg8VAwUyMDEzMxQvVGVhbUxvZ29zLzFUTkhDLnBuZwRNb2pvZAIFD2QWAmYPFQMFMjAyNTcUL1RlYW1Mb2dvcy8xVE5IQy5wbmcJU25vd2JpcmRzZAIBD2QWAmYPZBYCZg9kFgICAg8WAh8BAggWEGYPZBYCZg8VAwUyMDI4MxQvVGVhbUxvZ29zLzFUTkhDLnBuZw1DYXRmaXNoIFRhcGFzZAIBD2QWAmYPFQMFMjAzMTkaL1RlYW1Mb2dvcy9EZWFkSG9yc2VzMS5wbmcZRGVhZCBIb3JzZXMgb2YgTm9ydGggWW9ya2QCAg9kFgJmDxUDBTIwMzMyFi9UZWFtTG9nb3MvSEl0bWVuMS5wbmcGSGl0bWVuZAIDD2QWAmYPFQMFMjAxNjQUL1RlYW1Mb2dvcy8xVE5IQy5wbmcMSmFja2llIENoYW5zZAIED2QWAmYPFQMFMjAxMjkUL1RlYW1Mb2dvcy8xVE5IQy5wbmcIUGhhbnRvbXNkAgUPZBYCZg8VAwUyMDM0MRQvVGVhbUxvZ29zLzFUTkhDLnBuZxBUb3JvbnRvIEljZSBEb2dzZAIGD2QWAmYPFQMFMjAyNTQUL1RlYW1Mb2dvcy8xVE5IQy5wbmcIVnVsdHVyZXNkAgcPZBYCZg8VAwUyMDE3MxQvVGVhbUxvZ29zLzFUTkhDLnBuZwdXaGFsZXJzZAICD2QWAmYPZBYCZg9kFgICAg8WAh8BAgQWCGYPZBYCZg8VAwUyMDE0ORQvVGVhbUxvZ29zLzFUTkhDLnBuZwNCJldkAgEPZBYCZg8VAwUyMDI2ORcvVGVhbUxvZ29zL0RyYWdvbnMyLnBuZwdEcmFnb25zZAICD2QWAmYPFQMFMjAzMjIXL1RlYW1Mb2dvcy9JY2Vib3RzMS5wbmcHSWNlYm90c2QCAw9kFgJmDxUDBTIwMjgyFC9UZWFtTG9nb3MvMVROSEMucG5nCVN0LiBQaW50c2QCAw9kFgJmD2QWAmYPZBYCAgIPFgIfAQIEFghmD2QWAmYPFQMFMjAyNDIUL1RlYW1Mb2dvcy8xVE5IQy5wbmcETHlueGQCAQ9kFgJmDxUDBTIwMzU1FC9UZWFtTG9nb3MvMVROSEMucG5nBk55bG9uc2QCAg9kFgJmDxUDBTIwMzUxFC9UZWFtTG9nb3MvMVROSEMucG5nGlN0cmFpZ2h0IE91dHRhIFNjYXJib3JvdWdoZAIDD2QWAmYPFQMFMjAzNjEUL1RlYW1Mb2dvcy8xVE5IQy5wbmcMU3VtbWVyIEZsaW5nZAIED2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDE2NRQvVGVhbUxvZ29zLzFUTkhDLnBuZxNDb2JhbHQgU2lsdmVyIEtpbmdzZAIBD2QWAmYPFQMFMjAyMzQaL1RlYW1Mb2dvcy9EaXJld29sdmVzMS5wbmcKRGlyZXdvbHZlc2QCAg9kFgJmDxUDBTIwMjk5FC9UZWFtTG9nb3MvMVROSEMucG5nDUludGFuZ2libGVzIDJkAgMPZBYCZg8VAwUyMDI0MBQvVGVhbUxvZ29zLzFUTkhDLnBuZxBTcXVpcnJlbCBNdXJwaHlzZAIED2QWAmYPFQMFMjAxMjMaL1RlYW1Mb2dvcy9UaGVQaW5rVHJhcC5wbmcNVGhlIFBpbmsgVHJhcGQCBQ9kFgJmDxUDBTIwMjk2FC9UZWFtTG9nb3MvMVROSEMucG5nDlZhbiBCdXJlbiBCb3lzZAIHD2QWCmYPZBYCZg9kFgJmD2QWAgICDxYCHwECBhYMZg9kFgJmDxUDBTIwMzMzFC9UZWFtTG9nb3MvMVROSEMucG5nB0JsYXplcnNkAgEPZBYCZg8VAwUyMDEzMRQvVGVhbUxvZ29zLzFUTkhDLnBuZw9GbHlpbmcgSGVsbGZpc2hkAgIPZBYCZg8VAwUyMDMwMxQvVGVhbUxvZ29zLzFUTkhDLnBuZwxQb3N0IEJ1c3RlcnNkAgMPZBYCZg8VAwUyMDM1MxQvVGVhbUxvZ29zLzFUTkhDLnBuZwxUaWdlciBTaGFya3NkAgQPZBYCZg8VAwUyMDEzOSIvVGVhbUxvZ29zL1Rvcm9udG9Sb2FkUnVubmVyczEucG5nE1Rvcm9udG8gUm9hZFJ1bm5lcnNkAgUPZBYCZg8VAwUyMDE4NRQvVGVhbUxvZ29zLzFUTkhDLnBuZwdaWiBQdWNrZAIBD2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDE0MCAvVGVhbUxvZ29zL0JhcmJlY3VlZElndWFuYXMxLnBuZxFCYXJiZWN1ZWQgSWd1YW5hc2QCAQ9kFgJmDxUDBTIwMjE4FC9UZWFtTG9nb3MvMVROSEMucG5nBkljZW1lbmQCAg9kFgJmDxUDBTIwMTI2Hi9UZWFtTG9nb3MvUCZHVGlkZUljZVBvZHMxLnBuZxFQJkcgVGlkZSBJY2UgUG9kc2QCAw9kFgJmDxUDBTIwMTUyFC9UZWFtTG9nb3MvMVROSEMucG5nCFBhbnRoZXJzZAIED2QWAmYPFQMFMjAxMzAUL1RlYW1Mb2dvcy8xVE5IQy5wbmcRVG9yb250byBNYXJhdWRlcnNkAgUPZBYCZg8VAwUyMDEzNxsvVGVhbUxvZ29zL1Rvcm9udG9SYWdlMS5wbmcMVG9yb250byBSYWdlZAICD2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDE2NhQvVGVhbUxvZ29zLzFUTkhDLnBuZwpCcmlja3dvcmtzZAIBD2QWAmYPFQMFMjAxMjcUL1RlYW1Mb2dvcy8xVE5IQy5wbmcDSFNBZAICD2QWAmYPFQMFMjAyNjQUL1RlYW1Mb2dvcy8xVE5IQy5wbmcPTm90IEEgQmlnIERlYWxzZAIDD2QWAmYPFQMFMjAxOTQYL1RlYW1Mb2dvcy9PbGRlR3VuczEucG5nCU9sZGUgR3Vuc2QCBA9kFgJmDxUDBTIwMzY2FC9UZWFtTG9nb3MvMVROSEMucG5nDVF1YWNrIEFkZGljdHNkAgUPZBYCZg8VAwUyMDI3NxgvVGVhbUxvZ29zL1JhbWJsZXJzMS5wbmcIUmFtYmxlcnNkAgMPZBYCZg9kFgJmD2QWAgICDxYCHwFmZAIED2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDI4MRQvVGVhbUxvZ29zLzFUTkhDLnBuZxJBcHBDZW50cmljYSBQeWxvbnNkAgEPZBYCZg8VAwUyMDE5OBUvVGVhbUxvZ29zL0ZsaXBwMS5wbmcFRmxpcHBkAgIPZBYCZg8VAwUyMDE1NBQvVGVhbUxvZ29zLzFUTkhDLnBuZxFIZWFsdGh5IFNjcmF0Y2hlc2QCAw9kFgJmDxUDBTIwMTcyFC9UZWFtTG9nb3MvMVROSEMucG5nCU9kZWxheSBIQ2QCBA9kFgJmDxUDBTIwMzA5GC9UZWFtTG9nb3MvUm9hZGtpbGwxLnBuZwhSb2Fka2lsbGQCBQ9kFgJmDxUDBTIwMjA5FC9UZWFtTG9nb3MvMVROSEMucG5nB1Ryb3BpY3NkAgkPZBYKZg9kFgJmD2QWAmYPZBYCAgIPFgIfAQIGFgxmD2QWAmYPFQMFMjAyMTMXL1RlYW1Mb2dvcy9Cb2JjYXRzMS5wbmcHQm9iY2F0c2QCAQ9kFgJmDxUDBTIwMjIzFC9UZWFtTG9nb3MvMVROSEMucG5nBlNoYXJrc2QCAg9kFgJmDxUDBTIwMTkyFC9UZWFtTG9nb3MvMVROSEMucG5nCFNwb2lsZXJzZAIDD2QWAmYPFQMFMjAzMzkfL1RlYW1Mb2dvcy9UaGVSYW5keVNhdmFnZXMxLnBuZxFUaGUgUmFuZHkgU2F2YWdlc2QCBA9kFgJmDxUDBTIwMzg1FC9UZWFtTG9nb3MvMVROSEMucG5nCVROIFNhYnJlc2QCBQ9kFgJmDxUDBTIwMTc0FC9UZWFtTG9nb3MvMVROSEMucG5nDlVnbHkgUHVja2xpbmdzZAIBD2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDMzNxQvVGVhbUxvZ29zLzFUTkhDLnBuZwlCcmV3c3RhcnNkAgEPZBYCZg8VAwUyMDE1MxQvVGVhbUxvZ29zLzFUTkhDLnBuZwhDeWNsb25lc2QCAg9kFgJmDxUDBTIwMzYwFC9UZWFtTG9nb3MvMVROSEMucG5nC0RpcnR5IFB1Y2tzZAIDD2QWAmYPFQMFMjAxNTcUL1RlYW1Mb2dvcy8xVE5IQy5wbmcHR3Jycm93bGQCBA9kFgJmDxUDBTIwMzI3FC9UZWFtTG9nb3MvMVROSEMucG5nDk1pZ2h0eSBQaXJhdGVzZAIFD2QWAmYPFQMFMjAyNzAUL1RlYW1Mb2dvcy8xVE5IQy5wbmcPTW9uZ29saWFuIEhvcmRlZAICD2QWAmYPZBYCZg9kFgICAg8WAh8BAggWEGYPZBYCZg8VAwUyMDE5NxQvVGVhbUxvZ29zLzFUTkhDLnBuZwhBTEwgQ0FQU2QCAQ9kFgJmDxUDBTIwMTg4FC9UZWFtTG9nb3MvMVROSEMucG5nBkFycm93c2QCAg9kFgJmDxUDBTIwMjA0FC9UZWFtTG9nb3MvMVROSEMucG5nDkNhbmFkaWFuIFRpcmVkZAIDD2QWAmYPFQMFMjAyNjcdL1RlYW1Mb2dvcy9DZXJlYnJhbEN6YXJzMS5wbmcOQ2VyZWJyYWwgQ3phcnNkAgQPZBYCZg8VAwUyMDIyMhQvVGVhbUxvZ29zLzFUTkhDLnBuZw5HcmVlbiBMYW50ZXJuc2QCBQ9kFgJmDxUDBTIwMTc5FC9UZWFtTG9nb3MvMVROSEMucG5nDU1ldGV4IEJvaWxlcnNkAgYPZBYCZg8VAwUyMDE0OBQvVGVhbUxvZ29zLzFUTkhDLnBuZw9Ub3JvbnRvIFJhaWRlcnNkAgcPZBYCZg8VAwUyMDE3MBQvVGVhbUxvZ29zLzFUTkhDLnBuZxBUb3JvbnRvIFdvbGZwYWNrZAIDD2QWAmYPZBYCZg9kFgICAg8WAh8BZmQCBA9kFgJmD2QWAmYPZBYCAgIPFgIfAQIGFgxmD2QWAmYPFQMFMjAzMTQUL1RlYW1Mb2dvcy8xVE5IQy5wbmcRQ2xvY2t3b3JrIFN3YWdnZXJkAgEPZBYCZg8VAwUyMDI2MRQvVGVhbUxvZ29zLzFUTkhDLnBuZxRFYXN0IENvbXB0b24gQ2xvdmVyc2QCAg9kFgJmDxUDBTIwMjAxFC9UZWFtTG9nb3MvMVROSEMucG5nD0ZyaWVuZGx5IEdpYW50c2QCAw9kFgJmDxUDBTIwMjQ1FC9UZWFtTG9nb3MvMVROSEMucG5nEkhpZ2ggUGFyayBEYW5nbGVyc2QCBA9kFgJmDxUDBTIwMTYzIS9UZWFtTG9nb3MvVG9yb250b0dvb2RmZWxsYXMxLnBuZxJUb3JvbnRvIEdvb2RmZWxsYXNkAgUPZBYCZg8VAwUyMDIzNRcvVGVhbUxvZ29zL1Zpa2luZ3MxLnBuZwdWaWtpbmdzZAILD2QWCmYPZBYCZg9kFgJmD2QWAgICDxYCHwECBhYMZg9kFgJmDxUDBTIwMTcxHy9UZWFtTG9nb3MvRGF0ZU5pZ2h0SG9ja2V5MS5wbmcRRGF0ZSBOaWdodCBIb2NrZXlkAgEPZBYCZg8VAwUyMDE4NBQvVGVhbUxvZ29zLzFUTkhDLnBuZwhJY2VoYXdrc2QCAg9kFgJmDxUDBTIwMzQ3FC9UZWFtTG9nb3MvMVROSEMucG5nDE1pZ2h0eSBEdWtlc2QCAw9kFgJmDxUDBTIwMzgyFC9UZWFtTG9nb3MvMVROSEMucG5nC1ROIEFkbWlyYWxzZAIED2QWAmYPFQMFMjAzMzUUL1RlYW1Mb2dvcy8xVE5IQy5wbmcOVG9yb250byBIaXRtZW5kAgUPZBYCZg8VAwUyMDIyNhQvVGVhbUxvZ29zLzFUTkhDLnBuZxFUb3JvbnRvIFJlbmVnYWRlc2QCAQ9kFgJmD2QWAmYPZBYCAgIPFgIfAWZkAgIPZBYCZg9kFgJmD2QWAgICDxYCHwECCBYQZg9kFgJmDxUDBTIwMTkwFC9UZWFtTG9nb3MvMVROSEMucG5nDEljZSBQYW50aGVyc2QCAQ9kFgJmDxUDBTIwMTMyFC9UZWFtTG9nb3MvMVROSEMucG5nCk1vam8gTWFyZGlkAgIPZBYCZg8VAwUyMDE2MBgvVGVhbUxvZ29zL1Blbmd1aW5zMS5wbmcIUGVuZ3VpbnNkAgMPZBYCZg8VAwUyMDIxNhQvVGVhbUxvZ29zLzFUTkhDLnBuZwtSb2FkcnVubmVyc2QCBA9kFgJmDxUDBTIwMjQxFC9UZWFtTG9nb3MvMVROSEMucG5nCFNlbmF0b3JzZAIFD2QWAmYPFQMFMjAyMDMUL1RlYW1Mb2dvcy8xVE5IQy5wbmcOVGh1bmRlcmNhdHMgSENkAgYPZBYCZg8VAwUyMDMwNRQvVGVhbUxvZ29zLzFUTkhDLnBuZwZUb3F1ZXNkAgcPZBYCZg8VAwUyMDE1NRQvVGVhbUxvZ29zLzFUTkhDLnBuZwlYWFggU3RhcnNkAgMPZBYCZg9kFgJmD2QWAgICDxYCHwFmZAIED2QWAmYPZBYCZg9kFgICAg8WAh8BAgYWDGYPZBYCZg8VAwUyMDI1ORQvVGVhbUxvZ29zLzFUTkhDLnBuZw1Ccm9rZW4gU3RpY2tzZAIBD2QWAmYPFQMFMjAzNzgUL1RlYW1Mb2dvcy8xVE5IQy5wbmcLQ2hlYXBza2F0ZXNkAgIPZBYCZg8VAwUyMDMwMBQvVGVhbUxvZ29zLzFUTkhDLnBuZxFMb2NhbCBTcG9ydHMgVGVhbWQCAw9kFgJmDxUDBTIwMTc2FC9UZWFtTG9nb3MvMVROSEMucG5nCkxvZ2phbW1lcnNkAgQPZBYCZg8VAwUyMDM0NhQvVGVhbUxvZ29zLzFUTkhDLnBuZwxPcmFuZ2UgQ3J1c2hkAgUPZBYCZg8VAwUyMDM4OBQvVGVhbUxvZ29zLzFUTkhDLnBuZwtUTiBXaWxkY2F0c2QCDQ9kFgpmD2QWAmYPZBYCZg9kFgICAg8WAh8BZmQCAQ9kFgJmD2QWAmYPZBYCAgIPFgIfAWZkAgIPZBYCZg9kFgJmD2QWAgICDxYCHwECBhYMZg9kFgJmDxUDBTIwMTI0IC9UZWFtTG9nb3MvQW5ncnlIb2NrZXlTb2NrczEucG5nEkFuZ3J5IEhvY2tleSBTb2Nrc2QCAQ9kFgJmDxUDBTIwMTgzFC9UZWFtTG9nb3MvMVROSEMucG5nCUJyZXdzdGVyc2QCAg9kFgJmDxUDBTIwMjQzFC9UZWFtTG9nb3MvMVROSEMucG5nC0V4cGVuZGFibGVzZAIDD2QWAmYPFQMFMjAxNTAUL1RlYW1Mb2dvcy8xVE5IQy5wbmcMSGlnaGVzdCBQdWNrZAIED2QWAmYPFQMFMjAxNDYUL1RlYW1Mb2dvcy8xVE5IQy5wbmcPS2lsbGVyIFBlbmd1aW5zZAIFD2QWAmYPFQMFMjAzMzYUL1RlYW1Mb2dvcy8xVE5IQy5wbmcdTm9ydGhlcm4gTWF2ZXJpY2sgQnJld2luZyBDby5kAgMPZBYCZg9kFgJmD2QWAgICDxYCHwFmZAIED2QWAmYPZBYCZg9kFgICAg8WAh8BZmRkmoqjRvPTP3YE8lcZ7W20bXY/g40fj40SatI2X1SZd70=" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="6903011D" />
+</div>
+                        
+
+
+                        
+<title>DIVISIONS</title>
+
+  
+
+  <div id="standings">
+    <center>
+      <h4>
+        <span id="ContentPlaceHolder2_LabelSeason">Summer 2019 </span>
+      </h4>
+      <h3>
+        <span id="ContentPlaceHolder2_lblStatsName">416 Divisions</span>
+      </h3>
+      
+
+
+	<div class="dropdown">
+        <button class="dropbtn">Sunday </button>
+        <div class="dropdown-content">
+		
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3009">C-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3010">I-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3011">I-2</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3012">R-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3013">R-2</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3051">R-3</a>
+			
+          
+        </div>
+      </div>										
+
+
+	<div class="dropdown">
+        <button class="dropbtn">Monday </button>
+        <div class="dropdown-content">
+		
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3014">R-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3015">R-2</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3016">R-3</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3017">R-4</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3018">R-5</a>
+			
+          
+        </div>
+      </div>										
+
+
+	<div class="dropdown">
+        <button class="dropbtn">Tuesday </button>
+        <div class="dropdown-content">
+		
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3019">C-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3020">I-1A</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3021">I-2</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3022">R-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3023">R-2</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3024">R-3</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3052">I-1B</a>
+			
+          
+        </div>
+      </div>										
+
+
+	<div class="dropdown">
+        <button class="dropbtn">Wednesday </button>
+        <div class="dropdown-content">
+		
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3048">C-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3049">I-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3050">W-1</a>
+			
+          
+        </div>
+      </div>										
+
+
+	<div class="dropdown">
+        <button class="dropbtn">Thursday </button>
+        <div class="dropdown-content">
+		
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3042">C-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3043">I-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3044">R-1</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3045">R-2</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3046">R-3</a>
+			
+			<!-- <a href="#">leagueName </a> -->
+			<a href="#3047">R-4</a>
+			
+          
+        </div>
+      </div>										
+      <br /><br /><p>Email Logos to: <a href="mailto:Info@TrueNorthHockey.com">Info@TrueNorthHockey.com</a></p>
+      <div class="table-responsive">
+        <div style="margin-bottom: 10px;">
+          <div class="collapse navbar-collapse" id="a">
+
+            <!-- a href="StatsFameHall.aspx?stats_id=1&season_id=201905"
+              title="Scoring Leaders">
+              <button id="a" class="btn btn-default navbar-left" type="button">Hall of Fame</button> </a>
+
+            <a href="StatsShameHall.aspx?&stats_id=1&season_id=201905"
+              title="Players With The Most Penalty Minutes">
+              <button id="a" class="btn btn-default" style="float:right;" type="button">Hall of Shame</button> </a -->
+
+          </div>
+        </div>
+
+        <table style="width:100%;border-collapse:collapse;">
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+	<tr class="divtitle">
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl14_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3009 >
+															<span id="ContentPlaceHolder2_ctl14_LabelDivisionName">C-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3009#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3009#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3009#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl14_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3009" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20138"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Audience View</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20340"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Iguanas</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20350"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;TCMG</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20125"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Triforce</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl16_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3014 >
+															<span id="ContentPlaceHolder2_ctl16_LabelDivisionName">R-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3014#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3014#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3014#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl16_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3014" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20364"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Beauties and the Beast</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20151"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Beavers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20236"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Buds</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20167"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Double Dions</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20220"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mighty Pigs</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20292"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;North Stars</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20238"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Peter North Stars</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20177"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Blades</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl18_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3019 >
+															<span id="ContentPlaceHolder2_ctl18_LabelDivisionName">C-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3019#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3019#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3019#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl18_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3019" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20195"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Brooklyn Nights</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20276"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Dirty Dawgz</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20180"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Ligers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20279"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Warriors</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl20_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3048 >
+															<span id="ContentPlaceHolder2_ctl20_LabelDivisionName">C-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3048#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3048#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3048#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl20_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3048" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20286"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Bananas</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20289"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Boilers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20207"><img src="/TeamLogos/BrewBalls1.png" width="30" height="30" alt="">&nbsp;Brew Balls</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20273"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Dirty Goats</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20249"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Jagrbombs</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20352"><img src="/TeamLogos/LooseAcquaintances1.png" width="30" height="30" alt="">&nbsp;Loose Acquaintances</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20260"><img src="/TeamLogos/ProGliders1.png" width="30" height="30" alt="">&nbsp;P&G ProGliders</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20344"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;PreDrink</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl22_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3042 >
+															<span id="ContentPlaceHolder2_ctl22_LabelDivisionName">C-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3042#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3042#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3042#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl22_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3042" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20214"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Jolly Rodgers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20135"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Loch Monsters</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20175"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mojo Jeudi</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20196"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Pigeons</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20215"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Red Army</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20233"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Wolves</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+	</tr>
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+	<tr class="divtitle">
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl31_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3010 >
+															<span id="ContentPlaceHolder2_ctl31_LabelDivisionName">I-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3010#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3010#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3010#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl31_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3010" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20285"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Chiefskates</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20304"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Intangibles</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20246"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Screaming Eagles</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20143"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Shooting Blanks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20383"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;TN Beast</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20262"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Bombers</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl33_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3015 >
+															<span id="ContentPlaceHolder2_ctl33_LabelDivisionName">R-2</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3015#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3015#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3015#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl33_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3015" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20295"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Chiefs</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20338"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Dusters</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20145"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mighty Thundercats</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20291"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;RiverSharks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20182"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;TO Rubber Puckies</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20156"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Tanks</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl35_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3020 >
+															<span id="ContentPlaceHolder2_ctl35_LabelDivisionName">I-1A</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3020#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3020#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3020#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl35_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3020" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20288"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Built For Playoffs</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20290"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Captains</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20128"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Trash Pandas</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20265"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Whiskey Dekes</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl37_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3049 >
+															<span id="ContentPlaceHolder2_ctl37_LabelDivisionName">I-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3049#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3049#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3049#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl37_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3049" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20252"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Braves</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20293"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Canadian Shield</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20323"><img src="/TeamLogos/GoldenGeese1.png" width="30" height="30" alt="">&nbsp;Golden Geese</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20329"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Judas</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20363"><img src="/TeamLogos/LaCastileLions1.png" width="30" height="30" alt="">&nbsp;La Castile Lions</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20318"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Rag-Tag Doodlers</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl39_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3043 >
+															<span id="ContentPlaceHolder2_ctl39_LabelDivisionName">I-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3043#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3043#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3043#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl39_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3043" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20237"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Bottom Feeders</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20142"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Fury</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20210"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Inglewood Jacks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20134"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mutiny</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20189"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Pink Panthers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20200"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Reloaded</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+	</tr>
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+	<tr class="divtitle">
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl48_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3011 >
+															<span id="ContentPlaceHolder2_ctl48_LabelDivisionName">I-2</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3011#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3011#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3011#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl48_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3011" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20229"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;67's</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20191"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Cluster Pucks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20239"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Heat</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20376"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Masked Minions</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20133"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mojo</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20257"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Snowbirds</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl50_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3016 >
+															<span id="ContentPlaceHolder2_ctl50_LabelDivisionName">R-3</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3016#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3016#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3016#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl50_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3016" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20283"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Catfish Tapas</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20319"><img src="/TeamLogos/DeadHorses1.png" width="30" height="30" alt="">&nbsp;Dead Horses of North York</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20332"><img src="/TeamLogos/HItmen1.png" width="30" height="30" alt="">&nbsp;Hitmen</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20164"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Jackie Chans</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20129"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Phantoms</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20341"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Ice Dogs</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20254"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Vultures</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20173"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Whalers</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl52_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3052 >
+															<span id="ContentPlaceHolder2_ctl52_LabelDivisionName">I-1B</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3052#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3052#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3052#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl52_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3052" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20149"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;B&W</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20269"><img src="/TeamLogos/Dragons2.png" width="30" height="30" alt="">&nbsp;Dragons</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20322"><img src="/TeamLogos/Icebots1.png" width="30" height="30" alt="">&nbsp;Icebots</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20282"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;St. Pints</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl54_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3050 >
+															<span id="ContentPlaceHolder2_ctl54_LabelDivisionName">W-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3050#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3050#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3050#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl54_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3050" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20242"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Lynx</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20355"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Nylons</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20351"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Straight Outta Scarborough</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20361"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Summer Fling</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl56_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3044 >
+															<span id="ContentPlaceHolder2_ctl56_LabelDivisionName">R-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3044#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3044#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3044#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl56_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3044" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20165"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Cobalt Silver Kings</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20234"><img src="/TeamLogos/Direwolves1.png" width="30" height="30" alt="">&nbsp;Direwolves</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20299"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Intangibles 2</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20240"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Squirrel Murphys</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20123"><img src="/TeamLogos/ThePinkTrap.png" width="30" height="30" alt="">&nbsp;The Pink Trap</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20296"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Van Buren Boys</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+	</tr>
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+	<tr class="divtitle">
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl65_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3012 >
+															<span id="ContentPlaceHolder2_ctl65_LabelDivisionName">R-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3012#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3012#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3012#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl65_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3012" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20333"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Blazers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20131"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Flying Hellfish</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20303"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Post Busters</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20353"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Tiger Sharks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20139"><img src="/TeamLogos/TorontoRoadRunners1.png" width="30" height="30" alt="">&nbsp;Toronto RoadRunners</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20185"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;ZZ Puck</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl67_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3017 >
+															<span id="ContentPlaceHolder2_ctl67_LabelDivisionName">R-4</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3017#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3017#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3017#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl67_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3017" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20140"><img src="/TeamLogos/BarbecuedIguanas1.png" width="30" height="30" alt="">&nbsp;Barbecued Iguanas</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20218"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Icemen</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20126"><img src="/TeamLogos/P&GTideIcePods1.png" width="30" height="30" alt="">&nbsp;P&G Tide Ice Pods</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20152"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Panthers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20130"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Marauders</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20137"><img src="/TeamLogos/TorontoRage1.png" width="30" height="30" alt="">&nbsp;Toronto Rage</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl69_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3021 >
+															<span id="ContentPlaceHolder2_ctl69_LabelDivisionName">I-2</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3021#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3021#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3021#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl69_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3021" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20166"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Brickworks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20127"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;HSA</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20264"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Not A Big Deals</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20194"><img src="/TeamLogos/OldeGuns1.png" width="30" height="30" alt="">&nbsp;Olde Guns</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20366"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Quack Addicts</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20277"><img src="/TeamLogos/Ramblers1.png" width="30" height="30" alt="">&nbsp;Ramblers</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl73_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3045 >
+															<span id="ContentPlaceHolder2_ctl73_LabelDivisionName">R-2</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3045#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3045#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3045#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl73_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3045" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20281"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;AppCentrica Pylons</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20198"><img src="/TeamLogos/Flipp1.png" width="30" height="30" alt="">&nbsp;Flipp</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20154"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Healthy Scratches</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20172"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Odelay HC</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20309"><img src="/TeamLogos/Roadkill1.png" width="30" height="30" alt="">&nbsp;Roadkill</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20209"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Tropics</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+	</tr>
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+	<tr class="divtitle">
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl82_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3013 >
+															<span id="ContentPlaceHolder2_ctl82_LabelDivisionName">R-2</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3013#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3013#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3013#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl82_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3013" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20213"><img src="/TeamLogos/Bobcats1.png" width="30" height="30" alt="">&nbsp;Bobcats</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20223"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Sharks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20192"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Spoilers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20339"><img src="/TeamLogos/TheRandySavages1.png" width="30" height="30" alt="">&nbsp;The Randy Savages</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20385"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;TN Sabres</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20174"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Ugly Pucklings</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl84_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3018 >
+															<span id="ContentPlaceHolder2_ctl84_LabelDivisionName">R-5</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3018#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3018#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3018#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl84_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3018" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20337"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Brewstars</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20153"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Cyclones</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20360"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Dirty Pucks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20157"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Grrrowl</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20327"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mighty Pirates</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20270"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mongolian Horde</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl86_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3022 >
+															<span id="ContentPlaceHolder2_ctl86_LabelDivisionName">R-1</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3022#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3022#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3022#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl86_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3022" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20197"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;ALL CAPS</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20188"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Arrows</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20204"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Canadian Tired</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20267"><img src="/TeamLogos/CerebralCzars1.png" width="30" height="30" alt="">&nbsp;Cerebral Czars</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20222"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Green Lanterns</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20179"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Metex Boilers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20148"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Raiders</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20170"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Wolfpack</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl90_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3046 >
+															<span id="ContentPlaceHolder2_ctl90_LabelDivisionName">R-3</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3046#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3046#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3046#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl90_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3046" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20314"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Clockwork Swagger</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20261"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;East Compton Clovers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20201"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Friendly Giants</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20245"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;High Park Danglers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20163"><img src="/TeamLogos/TorontoGoodfellas1.png" width="30" height="30" alt="">&nbsp;Toronto Goodfellas</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20235"><img src="/TeamLogos/Vikings1.png" width="30" height="30" alt="">&nbsp;Vikings</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+	</tr>
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+	<tr class="divtitle">
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl99_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3051 >
+															<span id="ContentPlaceHolder2_ctl99_LabelDivisionName">R-3</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3051#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3051#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3051#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl99_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3051" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20171"><img src="/TeamLogos/DateNightHockey1.png" width="30" height="30" alt="">&nbsp;Date Night Hockey</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20184"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Icehawks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20347"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mighty Dukes</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20382"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;TN Admirals</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20335"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Hitmen</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20226"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toronto Renegades</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl103_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3023 >
+															<span id="ContentPlaceHolder2_ctl103_LabelDivisionName">R-2</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3023#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3023#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3023#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl103_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffLose2.aspx?division_id=3023" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20190"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Ice Panthers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20132"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Mojo Mardi</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20160"><img src="/TeamLogos/Penguins1.png" width="30" height="30" alt="">&nbsp;Penguins</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20216"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Roadrunners</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20241"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Senators</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20203"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Thundercats HC</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20305"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Toques</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20155"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;XXX Stars</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl107_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3047 >
+															<span id="ContentPlaceHolder2_ctl107_LabelDivisionName">R-4</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3047#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3047#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3047#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl107_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3047" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20259"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Broken Sticks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20378"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Cheapskates</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20300"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Local Sports Team</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20176"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Logjammers</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20346"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Orange Crush</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20388"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;TN Wildcats</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+	</tr>
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+	<tr class="divtitle">
+		<td></td>
+		<td></td>
+		<td valign="top" class="divsiontable"><div id="ContentPlaceHolder2_ctl120_PanelMain">
+			
+
+														<p>
+															<a class="btn disabled" name=3024 >
+															<span id="ContentPlaceHolder2_ctl120_LabelDivisionName">R-3</span>
+															</a>
+														</p>
+														<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+															<tbody>
+																<tr>
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3024#Standings" title="STANDINGS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3024#ScheduleScores" title="SCHED &amp; SCORES" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Scheds2.gif" width="30" height="30" alt="Scheds &amp; Scores"></a>
+																</td>
+																
+																<td>
+																<a href="/asp_pages/Division.aspx?division_id=3024#StatsLeaders" title="STATS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Stats2.gif" width="30" height="30" alt="Stats"></a>
+																</td>
+																<div id="ContentPlaceHolder2_ctl120_PanelPlayoff">
+				
+																	<td>
+																	<a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=3024" title="PLAYOFFS" data-toggle="popover" data-trigger="hover"><img src="/IMG/Icons/Icon_Playoffs2.gif" width="30" height="30" alt="Playoffs"></a>
+																	</td>
+																
+			</div>
+																
+																
+																</tr>
+															</tbody>
+														</table>
+													
+											<hr>
+											<table width="100%" border="0" cellspacing="0" cellpadding="0">
+												<tbody>
+													<tr>
+													<td class="row-teams">
+													
+																	<a href="/asp_pages/Team.aspx?team_id=20124"><img src="/TeamLogos/AngryHockeySocks1.png" width="30" height="30" alt="">&nbsp;Angry Hockey Socks</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20183"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Brewsters</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20243"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Expendables</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20150"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Highest Puck</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20146"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Killer Penguins</a><br>
+																			
+																	<a href="/asp_pages/Team.aspx?team_id=20336"><img src="/TeamLogos/1TNHC.png" width="30" height="30" alt="">&nbsp;Northern Maverick Brewing Co.</a><br>
+																			
+													</tr>
+												</tbody>
+											</table>
+										
+											
+											</td>
+											
+		</div></td>
+		<td></td>
+		<td></td>
+	</tr>
+	<tr class="divrowheader">
+		<th class="pos" scope="col">Sunday</th>
+		<th class="pos" scope="col">Monday</th>
+		<th class="pos" scope="col">Tuesday</th>
+		<th class="pos" scope="col">Wednesday</th>
+		<th class="pos" scope="col">Thursday</th>
+	</tr>
+</table>
+
+
+      </div>
+  </div>
+
+
+
+                    </form>
+                    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>THIS IS TRUE NORTH HOCKEY CANADA</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <link href="../css/TNHCstyle.css" rel="stylesheet" type="text/css">
+</head>
+<body class="body">
+
+
+
+    <div class="row">
+        <div class="col-xlg-12">
+
+            <div class="footer-banner">
+                <hr class="style7">
+                &copy; 2024 True North Hockey Canada Inc.<br>
+                </hr>
+            </div>
+        </div>
+    </div>
+
+    </div>
+</body>
+</html>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>

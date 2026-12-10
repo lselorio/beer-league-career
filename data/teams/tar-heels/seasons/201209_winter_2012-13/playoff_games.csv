@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201209,round_robin,Group A Round Robin,1A,Feb 28 08:45,Blue Rink,15467,Hockey Socks,6,15637,SEW Eurodrive,2,False,(3rd Place - 5th Place),False,
+201209,round_robin,Group A Round Robin,1B,Mar 07 09:45,Blue Rink,15827,Tar Heels,3,15637,SEW Eurodrive,1,False,(1st Place - 5th Place),True,W
+201209,round_robin,Group A Round Robin,1C,Mar 14 07:45,Blue Rink,15827,Tar Heels,3,15467,Hockey Socks,5,False,(1st Place - 3rd Place),True,L
+201209,round_robin,Semi-Final,Semi 1,Mar 21 10:15,Tire World - Gold,15467,Hockey Socks,4,15732,Finnsoft Fury,1,False,(1st Group A - 2nd Group B),False,
+201209,round_robin,Final,Final,Mar 28 10:00,Red Rink,15467,Hockey Socks,3,15827,Tar Heels,6,False,,True,W
+201209,round_robin,Group B Round Robin,2A,Feb 28 09:00,Red Rink,15634,Isotopes,5,15791,Virus,3,False,(4th Place - 6th Place),False,
+201209,round_robin,Group B Round Robin,2B,Mar 07 09:00,Spectator,15732,Finnsoft Fury,3,15791,Virus,0,False,(2nd Place - 6th Place),False,
+201209,round_robin,Group B Round Robin,2C,Mar 14 07:00,Spectator,15732,Finnsoft Fury,3,15634,Isotopes,7,False,(2nd Place - 4th Place),False,
+201209,round_robin,Semi-Final,Semi 2,Mar 21 08:45,Blue Rink,15634,Isotopes,3,15827,Tar Heels,4,False,(1st Group B - 2nd Group A),True,W

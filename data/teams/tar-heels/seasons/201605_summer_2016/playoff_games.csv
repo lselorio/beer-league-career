@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201605,lose2,A Division - Round 1,Game 1,Aug 04 06:15,Red Rink,18181,D12,8,18255,Generals,4,False,(1st Place ) vs (4th Place ),False,
+201605,lose2,A Division - Round 1,Game 2,Aug 04 11:15,Red Rink,18082,Goapproval HC,2,18030,Tar Heels,3,False,(2nd Place ) vs (3rd Place ),True,W
+201605,lose2,A Division - Round 2,Game 3,Aug 11 09:15,Red Rink,18181,D12,8,18030,Tar Heels,3,False,(Winner 1) vs (Winner 2),True,L
+201605,lose2,A Division - Round 2,Game 4,Aug 11 10:15,Red Rink,18255,Generals,2,18082,Goapproval HC,5,False,(Loser 1) vs (Loser 2),False,
+201605,lose2,A Division - Round 3,Game 5,Aug 18 07:00,Tire World - Gold,18030,Tar Heels,3,18082,Goapproval HC,1,False,(Loser 3) vs (Winner 4),True,W
+201605,lose2,A Division - Round 4,Game 6,Aug 25 07:00,Blue Rink,18181,D12,2,18030,Tar Heels,5,False,(Winner 3) vs (Winner 5),True,W
+201605,lose2,A Division - Round 5 (if needed),Game 7,Sep 01 10:00,Tire World - Gold,18181,D12,2,18030,Tar Heels,3,False,(Loser 6 if 1st loss) vs Winner,True,W
+201605,lose2,B Division - Round 1,Game 1,Aug 04 11:00,Tire World - Gold,18264,Cleveland Steamers,5,18279,B-Town Capitals,2,False,(5th Place ) vs (8th Place ),False,
+201605,lose2,B Division - Round 1,Game 2,Aug 04 11:00,Blue Rink,18012,Hellfish,2,18164,Chicago Eye-Talians,7,False,(6th Place ) vs (7th Place ),False,
+201605,lose2,B Division - Round 2,Game 3,Aug 11 07:15,Red Rink,18264,Cleveland Steamers,2,18164,Chicago Eye-Talians,3,False,(Winner 1) vs (Winner 2),False,
+201605,lose2,B Division - Round 2,Game 4,Aug 11 08:15,Red Rink,18279,B-Town Capitals,4,18012,Hellfish,9,False,(Loser 1) vs (Loser 2),False,
+201605,lose2,B Division - Round 3,Game 5,Aug 18 07:15,Red Rink,18264,Cleveland Steamers,3,18012,Hellfish,4,False,(Loser 3) vs (Winner 4),False,
+201605,lose2,B Division - Round 4,Game 6,Aug 25 08:00,Blue Rink,18164,Chicago Eye-Talians,5,18012,Hellfish,4,False,(Winner 3) vs (Winner 5),False,
+201605,lose2,B Division - Round 5 (if needed),Game 7,Sep 01 10:15,Red Rink,,,,18164,Chicago Eye-Talians,,False,(Loser 6 if 1st loss) vs Winner,False,

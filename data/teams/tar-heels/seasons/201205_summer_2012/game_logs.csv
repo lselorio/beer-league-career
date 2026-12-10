@@ -1,0 +1,15 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+149268,201205,2012-05-03,"Thursday May 3, 2012",11:00PM,Tire World - Gold,Final,15279,Tar Heels,2,15387,Spartans,5,True,15387,Spartans,2,5,L,Mike Causi,Mike Causi,tony sebastiano,,,True
+149392,201205,2012-05-10,"Thursday May 10, 2012",6:00PM,Blue Rink,Final,15279,Tar Heels,6,15301,Brampton Bullets,1,True,15301,Brampton Bullets,6,1,W,Mike Causi,Mike Causi,Marc Mercier,83,85,True
+,201205,2012-05-24,May 24,12:01 AM,Bye Week,Bye Week,15254,That Team,,15279,Tar Heels,,False,15254,That Team,,,BYE,,,,,,False
+149748,201205,2012-05-31,"Thursday May 31, 2012",8:15PM,Red Rink,Final,15270,Finnsoft Fury,4,15279,Tar Heels,6,False,15270,Finnsoft Fury,6,4,W,Mike Causi,Derek Keoughan,Mike Causi,43,,True
+149892,201205,2012-06-07,"Thursday Jun 7, 2012",9:15PM,Red Rink,Final,15254,That Team,5,15279,Tar Heels,3,False,15254,That Team,3,5,L,Mike Causi,Pierre BERNARD,Mike Causi,,,True
+150022,201205,2012-06-14,"Thursday Jun 14, 2012",10:00PM,Tire World - Gold,Final,15279,Tar Heels,1,15320,Old Average Joes,5,True,15320,Old Average Joes,1,5,L,Mike Causi,Mike Causi,Mark Reich,,49,True
+150172,201205,2012-06-21,"Thursday Jun 21, 2012",11:00PM,Tire World - Gold,Final,15202,Hockey Socks,5,15279,Tar Heels,3,False,15202,Hockey Socks,3,5,L,Mike Causi,Paul Webster,Mike Causi,10,43,True
+150269,201205,2012-06-28,"Thursday Jun 28, 2012",6:00PM,Tire World - Gold,Final,15279,Tar Heels,2,15400,Iceholes,2,True,15400,Iceholes,2,2,T,Mike Causi,Mike Causi,David Sisson,60,43,True
+150386,201205,2012-07-05,"Thursday Jul 5, 2012",8:00PM,Tire World - Gold,Final,15387,Spartans,2,15279,Tar Heels,2,False,15387,Spartans,2,2,T,Mike Causi,tony sebastiano,Mike Causi,,49,True
+150526,201205,2012-07-12,"Thursday Jul 12, 2012",8:00PM,Blue Rink,Final,15301,Brampton Bullets,9,15279,Tar Heels,4,False,15301,Brampton Bullets,4,9,L,Mike Causi,Marc Mercier,Mike Causi,17,,True
+150636,201205,2012-07-19,"Thursday Jul 19, 2012",6:00PM,Tire World - Gold,Final,15279,Tar Heels,4,15254,That Team,3,True,15254,That Team,4,3,W,Mike Causi,Mike Causi,Pierre BERNARD,24,,True
+150815,201205,2012-07-26,"Thursday Jul 26, 2012",10:15PM,Red Rink,Final,15279,Tar Heels,5,15270,Finnsoft Fury,1,True,15270,Finnsoft Fury,5,1,W,Jeff Meads,Jeff Meads,Derek Keoughan,17,,True
+150914,201205,2012-08-02,"Thursday Aug 2, 2012",8:00PM,Tire World - Gold,Final,15320,Old Average Joes,3,15279,Tar Heels,1,False,15320,Old Average Joes,1,3,L,Mike Causi,Mark Reich,Mike Causi,32,21,True
+150956,201205,2012-08-09,"Thursday Aug 9, 2012",8:00PM,Tire World - Gold,Final,15279,Tar Heels,2,15202,Hockey Socks,4,True,15202,Hockey Socks,2,4,L,Mike Causi,Mike Causi,Default Goal,,24,True

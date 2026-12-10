@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201205,lose2,A Division - Round 1,Game 1,Aug 16 07:15,Red Rink,15387,Spartans,6,15254,That Team,4,False,(1st Place ) vs (4th Place ),False,
+201205,lose2,A Division - Round 1,Game 2,Aug 16 08:15,Red Rink,15320,Old Average Joes,5,15202,Hockey Socks,2,False,(2nd Place ) vs (3rd Place ),False,
+201205,lose2,A Division - Round 2,Game 3,Aug 23 09:15,Red Rink,15387,Spartans,8,15320,Old Average Joes,4,False,(Winner 1) vs (Winner 2),False,
+201205,lose2,A Division - Round 2,Game 4,Aug 23 10:15,Red Rink,15254,That Team,4,15202,Hockey Socks,1,False,(Loser 1) vs (Loser 2),False,
+201205,lose2,A Division - Round 3,Game 5,Aug 30 09:15,Red Rink,15320,Old Average Joes,3,15254,That Team,2,False,(Loser 3) vs (Winner 4),False,
+201205,lose2,A Division - Round 4,Game 6,Sep 04 10:15,Red Rink,15387,Spartans,1,15320,Old Average Joes,2,False,(Winner 3) vs (Winner 5),False,
+201205,lose2,A Division - Round 5 (if needed),Game 7,Sep 06 09:15,Red Rink,15387,Spartans,1,15320,Old Average Joes,4,False,(Loser 6 if 1st loss) vs Winner,False,
+201205,lose2,B Division - Round 1,Game 1,Aug 16 09:15,Red Rink,15400,Iceholes,2,15270,Finnsoft Fury,5,False,(5th Place ) vs (8th Place ),False,
+201205,lose2,B Division - Round 1,Game 2,Aug 16 10:15,Red Rink,15279,Tar Heels,0,15301,Brampton Bullets,2,False,(6th Place ) vs (7th Place ),True,L
+201205,lose2,B Division - Round 2,Game 3,Aug 23 07:15,Red Rink,15270,Finnsoft Fury,3,15301,Brampton Bullets,2,False,(Winner 1) vs (Winner 2),False,
+201205,lose2,B Division - Round 2,Game 4,Aug 23 08:15,Red Rink,15400,Iceholes,1,15279,Tar Heels,3,False,(Loser 1) vs (Loser 2),True,W
+201205,lose2,B Division - Round 3,Game 5,Aug 30 10:15,Red Rink,15301,Brampton Bullets,3,15279,Tar Heels,4,False,(Loser 3) vs (Winner 4),True,W
+201205,lose2,B Division - Round 4,Game 6,Sep 04 09:15,Red Rink,15270,Finnsoft Fury,1,15279,Tar Heels,4,False,(Winner 3) vs (Winner 5),True,W
+201205,lose2,B Division - Round 5 (if needed),Game 7,Sep 06 10:00,Tire World - Gold,15270,Finnsoft Fury,3,15279,Tar Heels,2,False,(Loser 6 if 1st loss) vs Winner,True,L

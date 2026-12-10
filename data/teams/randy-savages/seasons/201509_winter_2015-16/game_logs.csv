@@ -1,0 +1,25 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+169626,201509,2015-09-20,"Sunday Sep 20, 2015",5:15PM,Rinx 2,Final,17729,The Randy Savages,2,17992,Toro's,1,True,17992,Toro's,2,1,W,MaRk BiShOp,MaRk BiShOp,Default Goal,50,72,True
+169810,201509,2015-09-27,"Sunday Sep 27, 2015",10:15PM,Rinx 2,Final,17609,Tim Tam Slams,4,17729,The Randy Savages,2,False,17609,Tim Tam Slams,2,4,L,MaRk BiShOp,Barry Shelvey,MaRk BiShOp,82,14,True
+169974,201509,2015-10-04,"Sunday Oct 4, 2015",12:00PM,Rinx 3,Final,17703,Raging Canucks,4,17729,The Randy Savages,7,False,17703,Raging Canucks,7,4,W,MaRk BiShOp,david landry,MaRk BiShOp,24,,True
+170301,201509,2015-10-18,"Sunday Oct 18, 2015",6:30PM,Rinx 1,Final,17729,The Randy Savages,3,17621,Bobcats,5,True,17621,Bobcats,3,5,L,MaRk BiShOp,MaRk BiShOp,Christian Hernandez,14,,True
+170471,201509,2015-10-25,"Sunday Oct 25, 2015",3:45PM,Ford PC 3,Final,17729,The Randy Savages,7,17995,Puck Norris,5,True,17995,Puck Norris,7,5,W,MaRk BiShOp,MaRk BiShOp,Edward Chung,,,True
+170686,201509,2015-11-01,"Sunday Nov 1, 2015",7:45PM,Rinx 1,Final,17729,The Randy Savages,8,17992,Toro's,3,True,17992,Toro's,8,3,W,MaRk BiShOp,MaRk BiShOp,Farzad Kohantorabi,14,,True
+170852,201509,2015-11-08,"Sunday Nov 8, 2015",2:30PM,Rinx 3,Final,17899,TN Predators,5,17729,The Randy Savages,0,False,17899,TN Predators,0,5,L,MaRk BiShOp,Pardeep Chahal,MaRk BiShOp,,,True
+171069,201509,2015-11-15,"Sunday Nov 15, 2015",8:45PM,Rinx 3,Final,17703,Raging Canucks,5,17729,The Randy Savages,2,False,17703,Raging Canucks,2,5,L,MaRk BiShOp,david landry,MaRk BiShOp,,,True
+,201509,2015-11-22,Nov 22,12:01 AM,Bye Week,Bye Week,17729,The Randy Savages,,17729,The Randy Savages,,True,17729,The Randy Savages,,,BYE,,,,,,False
+171477,201509,2015-11-29,"Sunday Nov 29, 2015",10:15PM,Rinx 2,Final,17628,Ugly Pucklings,2,17729,The Randy Savages,6,False,17628,Ugly Pucklings,6,2,W,Default Goal,Lawson Hamer,Default Goal,,81,True
+171625,201509,2015-12-06,"Sunday Dec 6, 2015",12:00PM,Rinx 3,Final,17729,The Randy Savages,2,17863,Toronto Knights,4,True,17863,Toronto Knights,2,4,L,MaRk BiShOp,MaRk BiShOp,Daniel Preto,,86,True
+171841,201509,2015-12-13,"Sunday Dec 13, 2015",6:30PM,Rinx 1,Final,17729,The Randy Savages,5,17995,Puck Norris,2,True,17995,Puck Norris,5,2,W,MaRk BiShOp,MaRk BiShOp,Edward Chung,14,58,True
+172021,201509,2015-12-20,"Sunday Dec 20, 2015",2:00PM,Ford PC 3,Final,17729,The Randy Savages,6,17992,Toro's,2,True,17992,Toro's,6,2,W,MaRk BiShOp,MaRk BiShOp,Farzad Kohantorabi,21,59,True
+172178,201509,2015-12-27,"Sunday Dec 27, 2015",6:00PM,Rinx 3,Final,17899,TN Predators,5,17729,The Randy Savages,2,False,17899,TN Predators,2,5,L,MaRk BiShOp,Pardeep Chahal,MaRk BiShOp,,82,True
+172293,201509,2016-01-03,"Sunday Jan 3, 2016",10:30PM,Ford PC 1,Final,17703,Raging Canucks,6,17729,The Randy Savages,1,False,17703,Raging Canucks,1,6,L,MaRk BiShOp,david landry,MaRk BiShOp,38,48,True
+,201509,2016-01-10,Jan 10,12:01 AM,Bye Week,Bye Week,17729,The Randy Savages,,17729,The Randy Savages,,True,17729,The Randy Savages,,,BYE,,,,,,False
+172671,201509,2016-01-17,"Sunday Jan 17, 2016",9:00PM,Rinx 1,Final,17628,Ugly Pucklings,1,17729,The Randy Savages,2,False,17628,Ugly Pucklings,2,1,W,MaRk BiShOp,Lawson Hamer,MaRk BiShOp,31,,True
+172839,201509,2016-01-24,"Sunday Jan 24, 2016",5:00PM,Rinx 3,Final,17729,The Randy Savages,1,17863,Toronto Knights,3,True,17863,Toronto Knights,1,3,L,MaRk BiShOp,MaRk BiShOp,Herman Pun,,86,True
+173081,201509,2016-01-31,"Sunday Jan 31, 2016",11:00PM,Rinx 2,Final,17729,The Randy Savages,5,17995,Puck Norris,0,True,17995,Puck Norris,5,0,W,MaRk BiShOp,MaRk BiShOp,Edward Chung,14,,True
+173230,201509,2016-02-07,"Sunday Feb 7, 2016",12:45PM,Ford PC 3,Final,17729,The Randy Savages,4,17992,Toro's,0,True,17992,Toro's,4,0,W,MaRk BiShOp,MaRk BiShOp,Farzad Kohantorabi,36,97,True
+173413,201509,2016-02-14,"Sunday Feb 14, 2016",6:00PM,Rinx 3,Final,17899,TN Predators,4,17729,The Randy Savages,4,False,17899,TN Predators,4,4,T,MaRk BiShOp,Pardeep Chahal,MaRk BiShOp,31,,True
+173585,201509,2016-02-21,"Sunday Feb 21, 2016",8:30PM,Rinx 2,Final,17703,Raging Canucks,3,17729,The Randy Savages,3,False,17703,Raging Canucks,3,3,T,MaRk BiShOp,Default Goal,MaRk BiShOp,,,True
+,201509,2016-02-28,Feb 28,12:01 AM,Bye Week,Bye Week,17729,The Randy Savages,,17729,The Randy Savages,,True,17729,The Randy Savages,,,BYE,,,,,,False
+173931,201509,2016-03-03,"Thursday Mar 3, 2016",8:30PM,Spectator,Final,17729,The Randy Savages,1,17628,Ugly Pucklings,6,True,17628,Ugly Pucklings,1,6,L,MaRk BiShOp,MaRk BiShOp,Default Goal,50,81,True

@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201309,round_robin,Group A Round Robin,1A,Mar 06 08:00,Red Rink,16216,QSDM Stars,3,16269,Dragons Hockey,0,False,(3rd Place - 5th Place),False,
+201309,round_robin,Group A Round Robin,1B,Mar 13 09:45,Blue Rink,16382,Finnsoft Fury,5,16269,Dragons Hockey,0,False,(1st Place - 5th Place),False,
+201309,round_robin,Group A Round Robin,1C,Mar 20 08:00,Spectator,16382,Finnsoft Fury,0,16216,QSDM Stars,2,False,(1st Place - 3rd Place),False,
+201309,round_robin,Semi-Final,Semi 1,Mar 27 08:45,Blue Rink,16216,QSDM Stars,2,16512,Tar Heels,3,False,(1st Group A - 2nd Group B),True,W
+201309,round_robin,Final,Final,Apr 03 08:00,Red Rink,16512,Tar Heels,2,16382,Finnsoft Fury,0,False,,True,W
+201309,round_robin,Group B Round Robin,2A,Mar 06 09:00,Red Rink,16348,Shamrocks,1,16339,Brampton Bullets,2,True,(4th Place - 6th Place),False,
+201309,round_robin,Group B Round Robin,2B,Mar 13 10:00,Red Rink,16512,Tar Heels,2,16339,Brampton Bullets,3,False,(2nd Place - 6th Place),True,L
+201309,round_robin,Group B Round Robin,2C,Mar 20 09:00,Spectator,16512,Tar Heels,5,16348,Shamrocks,2,False,(2nd Place - 4th Place),True,W
+201309,round_robin,Semi-Final,Semi 2,Mar 27 09:45,Blue Rink,16339,Brampton Bullets,1,16382,Finnsoft Fury,2,False,(1st Group B - 2nd Group A),False,

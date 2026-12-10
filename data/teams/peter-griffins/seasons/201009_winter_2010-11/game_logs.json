@@ -1,0 +1,7652 @@
+[
+  {
+    "game_id": 138986,
+    "season_id": "201009",
+    "date_iso": "2010-09-19",
+    "date_raw": "Sunday Sep 19, 2010",
+    "time_raw": "10:15PM",
+    "rink": "Ford PC 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Mahovlich",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14248,
+    "home_team": "Toques",
+    "home_score": 6,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 4,
+    "is_blue_devils_home": false,
+    "opponent_id": 14248,
+    "opponent_name": "Toques",
+    "bd_score": 4,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Eric Hammer",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Eric Hammer",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Mark Scatozza",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Nick Cacciacarro",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "Kevin Chiu",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Robert Tang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Jonathan Leong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Richard Pell",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Jeff Wachsmann",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "48",
+        "player_name": "James Hebbard",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 2
+      },
+      {
+        "jersey": "69",
+        "player_name": "Harry Fong",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "73",
+        "player_name": "Paul Kilback",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "97",
+        "player_name": "Jack Tannerya",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "48",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "James Hebbard",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kevin Chiu",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Paul Kilback",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "48",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "James Hebbard",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "69",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Harry Fong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "73",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Paul Kilback",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Marcus Kwong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kenneth Yue",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "5",
+        "player_name": "Nick Cacciacarro",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "73",
+        "player_name": "Paul Kilback",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "7",
+        "player_name": "Kevin Chiu",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "48",
+        "player_name": "James Hebbard",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Gordon Duncan",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ]
+  },
+  {
+    "game_id": 139186,
+    "season_id": "201009",
+    "date_iso": "2010-09-26",
+    "date_raw": "Sunday Sep 26, 2010",
+    "time_raw": "7:35PM",
+    "rink": "Rinx 1",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 1,
+    "away_team_id": 14247,
+    "away_team": "Toronto Renegades",
+    "away_score": 1,
+    "is_blue_devils_home": true,
+    "opponent_id": 14247,
+    "opponent_name": "Toronto Renegades",
+    "bd_score": 1,
+    "opp_score": 1,
+    "result": "T",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Richard Lebkowski",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Richard Lebkowski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Armand DeKemp",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Jonathan Speevak",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Jamie Dewsnap",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Kevin Cauley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Jeff McQuillan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Mike Nasho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Bill Rumanek",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Ryan Connolly",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Ken Jeung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Sandro Banerjee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "85",
+        "player_name": "George Papazov",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Richard Barbuto",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "27",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sandro Banerjee",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 139407,
+    "season_id": "201009",
+    "date_iso": "2010-10-03",
+    "date_raw": "Sunday Oct 3, 2010",
+    "time_raw": "6:30PM",
+    "rink": "Ford PC 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Keon",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14252,
+    "home_team": "Angry Pirates",
+    "home_score": 5,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 0,
+    "is_blue_devils_home": false,
+    "opponent_id": 14252,
+    "opponent_name": "Angry Pirates",
+    "bd_score": 0,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Grant Stevens",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "David Reilly",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "4",
+        "player_name": "Domenic Monteleone",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Jeff Long",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Tony Heslington",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Hardeep Mithra",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Leo Dell'Anno",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Jeff Baines",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Shaan Parekh",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Daryl Hills",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "31G",
+        "player_name": "Grant Stevens",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "64",
+        "player_name": "John Cummings",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Rolando Mabalay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 6
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jeff Baines",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Leo Dell'Anno",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "64",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Cummings",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "64",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Cummings",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Tony Heslington",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": null,
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "Sandy Keung",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "9",
+        "player_name": "Kenny Wu",
+        "pim": 2,
+        "infraction": "Holding"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "G",
+        "player_name": "Nelson Lim",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "Sandy Keung",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "Sandy Keung",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "9",
+        "player_name": "Kenny Wu",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 139649,
+    "season_id": "201009",
+    "date_iso": "2010-10-17",
+    "date_raw": "Sunday Oct 17, 2010",
+    "time_raw": "1:25PM",
+    "rink": "Rinx 2",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "13",
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 1,
+    "away_team_id": 14458,
+    "away_team": "Chief Skates",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14458,
+    "opponent_name": "Chief Skates",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Orlando Belo",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Kevin Yoo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Orlando Belo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Andrew Kelly",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Dave Hermans",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Matt Petras",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Roberto Voce",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Marc Kimpel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Loren Grebanier",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kevin Wagar",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Marty Lyn",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Sean Cassidy",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Arek Kowalewski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "mark holmes",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Ryan Howson",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kenneth Yue",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "93",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ryan Howson",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "25",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sean Cassidy",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "25",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sean Cassidy",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Matt Petras",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kevin Wagar",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "43",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "mark holmes",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 139857,
+    "season_id": "201009",
+    "date_iso": "2010-10-24",
+    "date_raw": "Sunday Oct 24, 2010",
+    "time_raw": "5:00PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "10",
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 1,
+    "away_team_id": 14242,
+    "away_team": "Thrashers",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14242,
+    "opponent_name": "Thrashers",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Teeder Bialy",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Johnny Kang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Teeder Bialy",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Bhuvan Jani",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Nidhan Grewal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Chris Robinson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Tom grant",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Anooj Patel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jason Pratt",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Brad Edey",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Simon Francis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Sean Greene",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "42",
+        "player_name": "Mark Bishop",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "60",
+        "player_name": "Douglas Jasper",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "69",
+        "player_name": "Jason \"JaYcE\" Cerveira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Mat Barbetta",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Kirk McPherson",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Julie Gannon",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Pratt",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brad Edey",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Pratt",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kirk McPherson",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "91",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Julie Gannon",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "16",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Pratt",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 140067,
+    "season_id": "201009",
+    "date_iso": "2010-10-31",
+    "date_raw": "Sunday Oct 31, 2010",
+    "time_raw": "6:15PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "75",
+    "ref2": null,
+    "home_team_id": 14245,
+    "home_team": "Toronto Ice Dogs",
+    "home_score": 4,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 4,
+    "is_blue_devils_home": false,
+    "opponent_id": 14245,
+    "opponent_name": "Toronto Ice Dogs",
+    "bd_score": 4,
+    "opp_score": 4,
+    "result": "T",
+    "home_goalie": "Mike Hua",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Hua",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6a",
+        "player_name": "Jimmy Chau",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "6b",
+        "player_name": "David Wong",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jefferson Tea",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Derek Harpell",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Ham Ansah",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Samijlo",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Dan Sooley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Carlos Asuncion",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gordon Davies",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Kevin Yoo",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Samijlo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "0",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": null,
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Samijlo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "0",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": null,
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gordon Duncan",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Too Many Men"
+      }
+    ]
+  },
+  {
+    "game_id": 140307,
+    "season_id": "201009",
+    "date_iso": "2010-11-07",
+    "date_raw": "Sunday Nov 7, 2010",
+    "time_raw": "2:45PM",
+    "rink": "Ford PC 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 1,
+    "away_team_id": 14462,
+    "away_team": "Old Lucky Pucks",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 14462,
+    "opponent_name": "Old Lucky Pucks",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Hoang Nguyen",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Kelvin Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "7",
+        "player_name": "Chris Knox",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Elliott Yu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Peter Kielo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Philip Liew",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Chris McDonald",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Alex Lai",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Zak Beharie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Richard Lee",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Kiang Tang",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Peter McGuigan",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "36",
+        "player_name": "Mike Hibbits",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "55",
+        "player_name": "blair higashi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "74",
+        "player_name": "Hoang Nguyen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "82",
+        "player_name": "Dennis Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "83",
+        "player_name": "John Alarcon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "94",
+        "player_name": "Jon Ho",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "2",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brian Chan",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Peter McGuigan",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "24",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kiang Tang",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Peter McGuigan",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "24",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kiang Tang",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "14",
+        "player_name": "Steve Wong",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "36",
+        "player_name": "Mike Hibbits",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "33",
+        "player_name": "Peter McGuigan",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 140447,
+    "season_id": "201009",
+    "date_iso": "2010-11-14",
+    "date_raw": "Sunday Nov 14, 2010",
+    "time_raw": "10:05PM",
+    "rink": "Rinx 1",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "29",
+    "ref2": null,
+    "home_team_id": 14463,
+    "home_team": "Noobs",
+    "home_score": 3,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 3,
+    "is_blue_devils_home": false,
+    "opponent_id": 14463,
+    "opponent_name": "Noobs",
+    "bd_score": 3,
+    "opp_score": 3,
+    "result": "T",
+    "home_goalie": "Aaron Gascoyne",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Jonathan Pollack",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Kyle Jack",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Aldo Ivanich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Jan Hill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Claude Lafontaine",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Mark Thibideau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Charles Pendleton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marlon Moskal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Victoria Bevilacqua",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Eyal cohen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "44",
+        "player_name": "Simon Leung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "55",
+        "player_name": "Benson Cowan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Anthony Lamanna",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Michael Lamanna",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Simon Ellinger",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Kelvin Chan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "25",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Victoria Bevilacqua",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Claude Lafontaine",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "61",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Lamanna",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kenneth Yue",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "44",
+        "player_name": "Simon Leung",
+        "pim": 2,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "26",
+        "player_name": "Eyal cohen",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "21",
+        "player_name": "Lowell Selorio",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  },
+  {
+    "game_id": 140626,
+    "season_id": "201009",
+    "date_iso": "2010-11-21",
+    "date_raw": "Sunday Nov 21, 2010",
+    "time_raw": "7:40PM",
+    "rink": "Rinx 2",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "36",
+    "ref2": "47",
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 1,
+    "away_team_id": 14240,
+    "away_team": "Demon Hawks",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 14240,
+    "opponent_name": "Demon Hawks",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Default Goal",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Farhad Esmail",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Rory MacGregor",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Duncan Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Dennis Liu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "Paul Leung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Raymond Lem",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Robert Yu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Chris Young",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "WeiDong Guan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Fred Ipwanshek",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Chris Wing",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Alvin Pugao",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "Elmer Velasco",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Wing",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "43",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Elmer Velasco",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Wing",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Wing",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "14",
+        "player_name": "Steve Wong",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "8",
+        "player_name": "Dennis Liu",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ]
+  },
+  {
+    "game_id": 140873,
+    "season_id": "201009",
+    "date_iso": "2010-11-28",
+    "date_raw": "Sunday Nov 28, 2010",
+    "time_raw": "10:15PM",
+    "rink": "Ford PC 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14226,
+    "home_team": "Longhorns",
+    "home_score": 1,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 4,
+    "is_blue_devils_home": false,
+    "opponent_id": 14226,
+    "opponent_name": "Longhorns",
+    "bd_score": 4,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "John Baia",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "John Baia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Bobby Bosotas",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jay Scovill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Fahim Ali",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ari Huber",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Madhan Bala",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Todd Graham",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "14",
+        "player_name": "Robert Young",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Scott Williams",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Tom Tsetsos",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "33",
+        "player_name": "Sanjiv Samant",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "67",
+        "player_name": "Slava Kostrubin",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Ashley Russouw",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sanjiv Samant",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kenneth Yue",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "22",
+        "player_name": "Tom Tsetsos",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "10",
+        "player_name": "Todd Graham",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "14",
+        "player_name": "Steve Wong",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ]
+  },
+  {
+    "game_id": 141109,
+    "season_id": "201009",
+    "date_iso": "2010-12-05",
+    "date_raw": "Sunday Dec 5, 2010",
+    "time_raw": "9:00PM",
+    "rink": "Ford PC 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14245,
+    "home_team": "Toronto Ice Dogs",
+    "home_score": 7,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 6,
+    "is_blue_devils_home": false,
+    "opponent_id": 14245,
+    "opponent_name": "Toronto Ice Dogs",
+    "bd_score": 6,
+    "opp_score": 7,
+    "result": "L",
+    "home_goalie": "Mike Hua",
+    "away_goalie": "Default Goal",
+    "bd_goalie": "Default Goal",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Hua",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Hazhir Ranjram",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6a",
+        "player_name": "Jimmy Chau",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Andrew Li",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Vu Kiet Tran",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Richard Lopez",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jefferson Tea",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Derek Harpell",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Samijlo",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Jason Chang",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Jonathane Ricci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Preston Davies",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gordon Davies",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Henry Chung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Cliff DeWolf",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6a",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jimmy Chau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "14",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Chang",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Samijlo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jefferson Tea",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Richard Lopez",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Samijlo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Derek Harpell",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kevin MacKenzie",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 141262,
+    "season_id": "201009",
+    "date_iso": "2010-12-12",
+    "date_raw": "Sunday Dec 12, 2010",
+    "time_raw": "2:45PM",
+    "rink": "Ford PC 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "72",
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 1,
+    "away_team_id": 14462,
+    "away_team": "Old Lucky Pucks",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 14462,
+    "opponent_name": "Old Lucky Pucks",
+    "bd_score": 1,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Hoang Nguyen",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "10",
+        "player_name": "Peter Kielo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Philip Liew",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Chris McDonald",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Alex Lai",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Kiang Tang",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "31",
+        "player_name": "James Januszkiewicz",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Peter McGuigan",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "36",
+        "player_name": "Mike Hibbits",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "blair higashi",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "74",
+        "player_name": "Hoang Nguyen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "82",
+        "player_name": "Dennis Chan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "94",
+        "player_name": "Jon Ho",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Peter McGuigan",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "94",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jon Ho",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "82",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dennis Chan",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "31",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "James Januszkiewicz",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "31",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "James Januszkiewicz",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Philip Liew",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "74",
+        "player_name": "Hoang Nguyen",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 141408,
+    "season_id": "201009",
+    "date_iso": "2010-12-19",
+    "date_raw": "Sunday Dec 19, 2010",
+    "time_raw": "10:05PM",
+    "rink": "Rinx 1",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": null,
+    "ref2": "82",
+    "home_team_id": 14463,
+    "home_team": "Noobs",
+    "home_score": 2,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 7,
+    "is_blue_devils_home": false,
+    "opponent_id": 14463,
+    "opponent_name": "Noobs",
+    "bd_score": 7,
+    "opp_score": 2,
+    "result": "W",
+    "home_goalie": "Dale Norton",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Dale Norton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "richard fejedelem",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Kyle Jack",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Aldo Ivanich",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Jan Hill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Albert Ngan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Claude Lafontaine",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Charles Pendleton",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marlon Moskal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Victoria Bevilacqua",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Eyal cohen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Simon Leung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Benson Cowan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Anthony Lamanna",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "88",
+        "player_name": "Michael Lamanna",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 5,
+        "a": 0,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 4,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "88",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Michael Lamanna",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kyle Jack",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "61",
+        "player_name": "Anthony Lamanna",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "33",
+        "player_name": "Darwin Wong",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 141740,
+    "season_id": "201009",
+    "date_iso": "2011-01-02",
+    "date_raw": "Sunday Jan 2, 2011",
+    "time_raw": "9:40PM",
+    "rink": "Rinx 2",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "14",
+    "ref2": "61",
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 4,
+    "away_team_id": 14240,
+    "away_team": "Demon Hawks",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 14240,
+    "opponent_name": "Demon Hawks",
+    "bd_score": 4,
+    "opp_score": 4,
+    "result": "T",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Gerald Saliba",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "3",
+        "player_name": "Rory MacGregor",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Duncan Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Dennis Liu",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Paul Leung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Dismawan Nio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Raymond Lem",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Robert Yu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "19",
+        "player_name": "Chris Young",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "WeiDong Guan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Chris Wing",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Alvin Pugao",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "38",
+        "player_name": "Oliver Ipwanshek",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "Elmer Velasco",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Gerald Saliba",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kenneth Yue",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gordon Duncan",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Wing",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Wing",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rory MacGregor",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rory MacGregor",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "5",
+        "player_name": "Andrew Chung",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "Robert Yu",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 141846,
+    "season_id": "201009",
+    "date_iso": "2011-01-09",
+    "date_raw": "Sunday Jan 9, 2011",
+    "time_raw": "12:00PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "24",
+    "ref2": "13",
+    "home_team_id": 14226,
+    "home_team": "Longhorns",
+    "home_score": 1,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 6,
+    "is_blue_devils_home": false,
+    "opponent_id": 14226,
+    "opponent_name": "Longhorns",
+    "bd_score": 6,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "Default Goal",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Bobby Bosotas",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jay Scovill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Gordon Young",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Fahim Ali",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ari Huber",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Madhan Bala",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Todd Graham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Robert Young",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Carlos Pimentel",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Naushaad Suliman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Scott Williams",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "67",
+        "player_name": "Slava Kostrubin",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Ashley Russouw",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "67",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Slava Kostrubin",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sandy Keung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sandy Keung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Too Many Men"
+      }
+    ]
+  },
+  {
+    "game_id": 142052,
+    "season_id": "201009",
+    "date_iso": "2011-01-16",
+    "date_raw": "Sunday Jan 16, 2011",
+    "time_raw": "7:30PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "61",
+    "ref2": null,
+    "home_team_id": 14245,
+    "home_team": "Toronto Ice Dogs",
+    "home_score": 8,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 14245,
+    "opponent_name": "Toronto Ice Dogs",
+    "bd_score": 5,
+    "opp_score": 8,
+    "result": "L",
+    "home_goalie": "Mike Hua",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Hua",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Hazhir Ranjram",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Richard Lopez",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jefferson Tea",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Derek Harpell",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Samijlo",
+        "g": 1,
+        "a": 3,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Jason Chang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Dan Sooley",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Carlos Asuncion",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Jonathane Ricci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Stratis Vomvas",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "20",
+        "player_name": "Preston Davies",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 2
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gordon Davies",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Shant Sethian",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Henry Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Cliff DeWolf",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Shant Sethian",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "11",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Derek Harpell",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Samijlo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jefferson Tea",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Preston Davies",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jefferson Tea",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Preston Davies",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Richard Lopez",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "23",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Scott MacKenzie",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "20",
+        "player_name": "Preston Davies",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Gordon Duncan",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ]
+  },
+  {
+    "game_id": 142218,
+    "season_id": "201009",
+    "date_iso": "2011-01-23",
+    "date_raw": "Sunday Jan 23, 2011",
+    "time_raw": "1:15PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "13",
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 1,
+    "away_team_id": 14244,
+    "away_team": "Toronto MIghty Pigs",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 14244,
+    "opponent_name": "Toronto MIghty Pigs",
+    "bd_score": 1,
+    "opp_score": 4,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Kevin Pettigrew",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Kevin Yoo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Evan Verburg",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Neal Webster",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Chris Stewart",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Joe Gignac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Angela Bromley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kham ly pung",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Julia Corcoran",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Chris Fernando",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Robert Miranda",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Morton Ng",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "David Andrews",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Fabio Nardo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27G",
+        "player_name": "Kevin Pettigrew",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "36",
+        "player_name": "Travis St Denis",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Kurt Knudsen",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "9",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kenny Wu",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "36",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Travis St Denis",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "55",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kurt Knudsen",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kham ly pung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "2",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Evan Verburg",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 142569,
+    "season_id": "201009",
+    "date_iso": "2011-01-30",
+    "date_raw": "Sunday Jan 30, 2011",
+    "time_raw": "10:05PM",
+    "rink": "Rinx 1",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14463,
+    "home_team": "Noobs",
+    "home_score": 6,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 2,
+    "is_blue_devils_home": false,
+    "opponent_id": 14463,
+    "opponent_name": "Noobs",
+    "bd_score": 2,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Dale Norton",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "Sub",
+        "player_name": "Jonathan Marquette",
+        "g": 3,
+        "a": 2,
+        "pts": 5,
+        "pim": 2
+      },
+      {
+        "jersey": "G",
+        "player_name": "Dale Norton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Jonathan Pollack",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "richard fejedelem",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Alexandra Harden",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Aldo Ivanich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Claude Lafontaine",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17b",
+        "player_name": "Takeshi Miyazaki",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marlon Moskal",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "25",
+        "player_name": "Victoria Bevilacqua",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Eyal cohen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Simon Leung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Benson Cowan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Simon Ellinger",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "sub",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jonathan Marquette",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17b",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Takeshi Miyazaki",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "sub",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jonathan Marquette",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "17b",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Takeshi Miyazaki",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Marlon Moskal",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "sub",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jonathan Marquette",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "Sub",
+        "player_name": "Jonathan Marquette",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 142617,
+    "season_id": "201009",
+    "date_iso": "2011-02-06",
+    "date_raw": "Sunday Feb 6, 2011",
+    "time_raw": "3:45PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 6,
+    "away_team_id": 14240,
+    "away_team": "Demon Hawks",
+    "away_score": 7,
+    "is_blue_devils_home": true,
+    "opponent_id": 14240,
+    "opponent_name": "Demon Hawks",
+    "bd_score": 6,
+    "opp_score": 7,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Gerald Saliba",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Farhad Esmail",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Rory MacGregor",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Duncan Lau",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Dennis Liu",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Paul Leung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Dismawan Nio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Raymond Lem",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Robert Yu",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Chris Young",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "WeiDong Guan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Fred Ipwanshek",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Chris Wing",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "28",
+        "player_name": "Alvin Pugao",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "43",
+        "player_name": "Elmer Velasco",
+        "g": 4,
+        "a": 0,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Gerald Saliba",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sandy Keung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sandy Keung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "43",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Elmer Velasco",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "43",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Elmer Velasco",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Wing",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "23",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Fred Ipwanshek",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rory MacGregor",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "43",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Elmer Velasco",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "26",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Chris Wing",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "13",
+        "player_name": "Sandy Keung",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "10",
+        "player_name": "Paul Leung",
+        "pim": 2,
+        "infraction": "High Sticking"
+      }
+    ]
+  },
+  {
+    "game_id": 142826,
+    "season_id": "201009",
+    "date_iso": "2011-02-13",
+    "date_raw": "Sunday Feb 13, 2011",
+    "time_raw": "7:30PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "21",
+    "ref2": "61",
+    "home_team_id": 14226,
+    "home_team": "Longhorns",
+    "home_score": 6,
+    "away_team_id": 14267,
+    "away_team": "Peter Griffins",
+    "away_score": 4,
+    "is_blue_devils_home": false,
+    "opponent_id": 14226,
+    "opponent_name": "Longhorns",
+    "bd_score": 4,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "John Baia",
+    "away_goalie": "Nelson Lim",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "John Baia",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Bobby Bosotas",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jay Scovill",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "5",
+        "player_name": "Gordon Young",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ari Huber",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Madhan Bala",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Todd Graham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Robert Young",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Carlos Pimentel",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Naushaad Suliman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Scott Williams",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Tom Tsetsos",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Sanjiv Samant",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "67",
+        "player_name": "Slava Kostrubin",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "96",
+        "player_name": "Ashley Russouw",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Brian Chan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Marcus Kwong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Scott MacKenzie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Darwin Wong",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sanjiv Samant",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ari Huber",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "7",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ari Huber",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Gordon Young",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Tom Tsetsos",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "96",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Ashley Russouw",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "1",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Mark DiGiandomenico",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Darwin Wong",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jason Lau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "8",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Kenneth Yue",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "33",
+        "player_name": "Sanjiv Samant",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "3",
+        "player_name": "Jay Scovill",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": []
+  },
+  {
+    "game_id": 142999,
+    "season_id": "201009",
+    "date_iso": "2011-02-20",
+    "date_raw": "Sunday Feb 20, 2011",
+    "time_raw": "12:00PM",
+    "rink": "Rinx 3",
+    "status": "Final",
+    "league_banner": "Winter 2010/11 - 416 - Sunday - Nesterenko",
+    "ref1": "58",
+    "ref2": null,
+    "home_team_id": 14267,
+    "home_team": "Peter Griffins",
+    "home_score": 4,
+    "away_team_id": 14245,
+    "away_team": "Toronto Ice Dogs",
+    "away_score": 8,
+    "is_blue_devils_home": true,
+    "opponent_id": 14245,
+    "opponent_name": "Toronto Ice Dogs",
+    "bd_score": 4,
+    "opp_score": 8,
+    "result": "L",
+    "home_goalie": "Nelson Lim",
+    "away_goalie": "Mike Hua",
+    "bd_goalie": "Nelson Lim",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Nelson Lim",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "1",
+        "player_name": "Mark DiGiandomenico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jason Lau",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Andrew Chung",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Jason Fisico",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kenneth Yue",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Kenny Wu",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Kevin MacKenzie",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Gordon Duncan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "13",
+        "player_name": "Sandy Keung",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Steve Wong",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Hua",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6a",
+        "player_name": "Jimmy Chau",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Andrew Li",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Richard Lopez",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Jefferson Tea",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Ham Ansah",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "John Samijlo",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Jason Chang",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Dan Sooley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Jonathane Ricci",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "20",
+        "player_name": "Preston Davies",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "21",
+        "player_name": "Gordon Davies",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "22",
+        "player_name": "Shant Sethian",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "24",
+        "player_name": "Henry Chung",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Cliff DeWolf",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sandy Keung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "21",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Andrew Chung",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Sandy Keung",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Samijlo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Preston Davies",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "22",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Shant Sethian",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "13",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "John Samijlo",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "20",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Preston Davies",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jefferson Tea",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "6a",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Jimmy Chau",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "scorer_jersey": "33",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Cliff DeWolf",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "12",
+        "player_name": "Gordon Duncan",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "Jonathane Ricci",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "21",
+        "player_name": "Gordon Davies",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "",
+        "time_remaining": "",
+        "player_jersey": "18",
+        "player_name": "Jonathane Ricci",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ]
+  }
+]

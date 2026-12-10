@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peter Griffins — Historical Stats Hub (2010–2013)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../team-app/styles.css?v=20261210" />
+  <style>
+    :root {
+      --blue: #16a34a;
+      --blue-bright: #22c55e;
+      --cyan: #eab308;
+      --bg-glow: #0d2b1c;
+      --accent-rgb: 22, 163, 74;
+    }
+  </style>
+  <script>
+    window.TEAM_CONFIG = {
+      slug: 'peter-griffins',
+      displayName: 'Peter Griffins',
+      shortName: 'Peter Griffins',
+      eraLabel: 'Winter 2010-11 & Winter 2012-13',
+      isGrouped: false,
+      subTeams: [],
+      dataBase: 'data',
+      theme: { primary: '#16a34a', primaryBright: '#22c55e', secondary: '#eab308' }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="../team-app/app.js?v=20261210" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand" id="brand-home" role="button" tabindex="0">
+        <div class="brand-monogram" aria-hidden="true">PG</div>
+        <div>
+          <h1 class="brand-title">PETER GRIFFINS <span class="accent">STATS HUB</span></h1>
+          <p class="brand-sub">Toronto True North Hockey • 416 Sunday • Winter 2010-11 &amp; Winter 2012-13</p>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end">
+        <a id="back-hub-link" class="back-hub-link hidden" href="../">&larr; Career Hub</a>
+        <div class="header-meta" id="header-meta"></div>
+      </div>
+    </div>
+    <div id="team-filter-bar" class="team-filter-bar hidden"></div>
+    <nav class="nav-bar" aria-label="Dashboard sections">
+      <div class="container nav-inner">
+        <button class="nav-btn active" data-tab="overview">Overview</button>
+        <button class="nav-btn" data-tab="playoffs">Regular vs. Playoffs</button>
+        <button class="nav-btn" data-tab="leaderboards">Leaderboards</button>
+        <button class="nav-btn" data-tab="goaltending">Goaltending</button>
+        <button class="nav-btn" data-tab="bestgames">Best Games</button>
+        <button class="nav-btn" data-tab="mercy">Mercy Rule</button>
+        <button class="nav-btn" data-tab="penalties">Sin Bin</button>
+        <button class="nav-btn" data-tab="season">Season Explorer</button>
+        <button class="nav-btn" data-tab="rivalries">Rivalries &amp; Opponents</button>
+        <button class="nav-btn" data-tab="splits">Rink, Time &amp; Home/Away</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div id="loading-state" class="loading-box">
+      <div class="spinner"></div>
+      <p>Loading Peter Griffins archive...</p>
+    </div>
+
+    <section id="tab-overview" class="tab-panel hidden"></section>
+    <section id="tab-playoffs" class="tab-panel hidden"></section>
+    <section id="tab-leaderboards" class="tab-panel hidden"></section>
+    <section id="tab-goaltending" class="tab-panel hidden"></section>
+    <section id="tab-bestgames" class="tab-panel hidden"></section>
+    <section id="tab-mercy" class="tab-panel hidden"></section>
+    <section id="tab-penalties" class="tab-panel hidden"></section>
+    <section id="tab-season" class="tab-panel hidden"></section>
+    <section id="tab-rivalries" class="tab-panel hidden"></section>
+    <section id="tab-splits" class="tab-panel hidden"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Peter Griffins Historical Archive (Winter 2010-11 &amp; Winter 2012-13)</span>
+      <span id="footer-updated"></span>
+    </div>
+  </footer>
+
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <div id="modal-title-wrap"></div>
+        <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+</body>
+</html>

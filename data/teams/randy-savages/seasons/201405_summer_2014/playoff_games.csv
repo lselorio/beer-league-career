@@ -1,0 +1,15 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201405,lose2,A Division - Round 1,Game 1,Jul 27 06:30,Rinx 1,16769,Toronto Renegades,2,16804,Toronto Masked Minions,7,False,(1st Place ) vs (4th Place ),False,
+201405,lose2,A Division - Round 1,Game 2,Jul 27 07:45,Rinx 1,16845,Cluster Pucks,5,16624,True North Wild,6,False,(2nd Place ) vs (3rd Place ),False,
+201405,lose2,A Division - Round 2,Game 3,Aug 10 09:00,Rinx 1,16804,Toronto Masked Minions,3,16624,True North Wild,6,False,(Winner 1) vs (Winner 2),False,
+201405,lose2,A Division - Round 2,Game 4,Aug 10 10:15,Rinx 1,16769,Toronto Renegades,4,16845,Cluster Pucks,9,False,(Loser 1) vs (Loser 2),False,
+201405,lose2,A Division - Round 3,Game 5,Aug 17 08:00,Rinx 3,16804,Toronto Masked Minions,2,16845,Cluster Pucks,3,False,(Loser 3) vs (Winner 4),False,
+201405,lose2,A Division - Round 4,Game 6,Aug 24 05:45,Rinx 2,16624,True North Wild,2,16845,Cluster Pucks,5,False,(Winner 3) vs (Winner 5),False,
+201405,lose2,A Division - Round 5 (if needed),Game 7,Sep 07 07:30,Rinx 2,16624,True North Wild,1,16845,Cluster Pucks,6,False,(Loser 6 if 1st loss) vs Winner,False,
+201405,lose2,B Division - Round 1,Game 1,Jul 27 09:00,Rinx 1,16820,Ice Hawks,3,16612,Randy Savages,2,False,(5th Place ) vs (8th Place ),True,L
+201405,lose2,B Division - Round 1,Game 2,Jul 27 10:15,Rinx 1,16808,Spoilers,4,16672,Snowbirds,1,False,(6th Place ) vs (7th Place ),False,
+201405,lose2,B Division - Round 2,Game 3,Aug 10 06:30,Rinx 1,16820,Ice Hawks,1,16808,Spoilers,6,False,(Winner 1) vs (Winner 2),False,
+201405,lose2,B Division - Round 2,Game 4,Aug 10 07:45,Rinx 1,16612,Randy Savages,3,16672,Snowbirds,4,False,(Loser 1) vs (Loser 2),True,L
+201405,lose2,B Division - Round 3,Game 5,Aug 17 08:15,Rinx 2,16820,Ice Hawks,2,16672,Snowbirds,4,False,(Loser 3) vs (Winner 4),False,
+201405,lose2,B Division - Round 4,Game 6,Aug 24 05:30,Rinx 3,16808,Spoilers,2,16672,Snowbirds,1,False,(Winner 3) vs (Winner 5),False,
+201405,lose2,B Division - Round 5 (if needed),Game 7,Sep 07 10:45,Rinx 2,0,,,16808,Spoilers,,False,(Loser 6 if 1st loss) vs Winner,False,

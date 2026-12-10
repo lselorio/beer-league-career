@@ -1,0 +1,18 @@
+game_id,season_id,date_iso,date_raw,time_raw,rink,status,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_blue_devils_home,opponent_id,opponent_name,bd_score,opp_score,result,bd_goalie,home_goalie,away_goalie,ref1,ref2,has_gamesheet
+,200909,2009-12-07,Dec 07,08:00 PM,Blue Rink,Unplayed/Cancelled,13815,Brampton Ice Dogs,,13818,Colts,,True,13818,Colts,,,UNPLAYED,,,,,,False
+,200909,2009-12-14,Dec 14,07:00 PM,Blue Rink,Unplayed/Cancelled,13817,Pats,,13815,Brampton Ice Dogs,,False,13817,Pats,,,UNPLAYED,,,,,,False
+,200909,2009-12-21,Dec 21,07:00 PM,Blue Rink,Unplayed/Cancelled,13816,Ice Rangers,,13815,Brampton Ice Dogs,,False,13816,Ice Rangers,,,UNPLAYED,,,,,,False
+,200909,2010-01-04,Jan 04,07:00 PM,Blue Rink,Unplayed/Cancelled,13818,Colts,,13815,Brampton Ice Dogs,,False,13818,Colts,,,UNPLAYED,,,,,,False
+,200909,2010-01-11,Jan 11,08:00 PM,Blue Rink,Unplayed/Cancelled,13815,Brampton Ice Dogs,,13817,Pats,,True,13817,Pats,,,UNPLAYED,,,,,,False
+,200909,2010-01-18,Jan 18,08:00 PM,Blue Rink,Unplayed/Cancelled,13815,Brampton Ice Dogs,,13816,Ice Rangers,,True,13816,Ice Rangers,,,UNPLAYED,,,,,,False
+,200909,2010-01-25,Jan 25,08:00 PM,Blue Rink,Unplayed/Cancelled,13815,Brampton Ice Dogs,,13818,Colts,,True,13818,Colts,,,UNPLAYED,,,,,,False
+,200909,2010-02-01,Feb 01,07:00 PM,Blue Rink,Unplayed/Cancelled,13817,Pats,,13815,Brampton Ice Dogs,,False,13817,Pats,,,UNPLAYED,,,,,,False
+,200909,2010-02-08,Feb 08,07:00 PM,Blue Rink,Unplayed/Cancelled,13816,Ice Rangers,,13815,Brampton Ice Dogs,,False,13816,Ice Rangers,,,UNPLAYED,,,,,,False
+,200909,2010-02-15,Feb 15,07:00 PM,Blue Rink,Unplayed/Cancelled,13818,Colts,,13815,Brampton Ice Dogs,,False,13818,Colts,,,UNPLAYED,,,,,,False
+136959,200909,2010-02-22,"Monday Feb 22, 2010",8:00PM,Blue Rink,Final,13815,Brampton Ice Dogs,0,13817,Pats,5,True,13817,Pats,0,5,L,Chad Pettitt,Chad Pettitt,Sam Bruce,82,,True
+137184,200909,2010-03-01,"Monday Mar 1, 2010",8:00PM,Blue Rink,Final,13815,Brampton Ice Dogs,1,13816,Ice Rangers,6,True,13816,Ice Rangers,1,6,L,Chad Pettitt,Chad Pettitt,Marcello Tecca,,,True
+137291,200909,2010-03-08,"Monday Mar 8, 2010",8:00PM,Blue Rink,Final,13815,Brampton Ice Dogs,1,13818,Colts,6,True,13818,Colts,1,6,L,Chad Pettitt,Chad Pettitt,Rent-a-Goalie,10,13,True
+137312,200909,2010-03-15,"Monday Mar 15, 2010",7:00PM,Blue Rink,Final,13817,Pats,5,13815,Brampton Ice Dogs,0,False,13817,Pats,0,5,L,Chad Pettitt,Steve Mendoza,Chad Pettitt,29,,True
+137317,200909,2010-03-22,"Monday Mar 22, 2010",7:00PM,Blue Rink,Final,13816,Ice Rangers,6,13815,Brampton Ice Dogs,1,False,13816,Ice Rangers,1,6,L,Chad Pettitt,Marcello Tecca,Chad Pettitt,10,24,True
+137323,200909,2010-03-29,"Monday Mar 29, 2010",7:00PM,Blue Rink,Final,13818,Colts,5,13815,Brampton Ice Dogs,2,False,13818,Colts,2,5,L,Chad Pettitt,Tim Ip,Chad Pettitt,,,True
+137326,200909,2010-04-05,"Monday Apr 5, 2010",8:00PM,Blue Rink,Final,13815,Brampton Ice Dogs,1,13817,Pats,6,True,13817,Pats,1,6,L,Chad Pettitt,Chad Pettitt,Sam Bruce,13,24,True

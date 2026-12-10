@@ -1,0 +1,4879 @@
+[
+  {
+    "game_id": 155468,
+    "season_id": "201305",
+    "date_iso": "2013-05-09",
+    "date_raw": "Thursday May 9, 2013",
+    "time_raw": "10:00PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "23",
+    "ref2": "19",
+    "home_team_id": 15904,
+    "home_team": "Hockey Socks",
+    "home_score": 2,
+    "away_team_id": 15989,
+    "away_team": "Tar Heels",
+    "away_score": 1,
+    "is_blue_devils_home": false,
+    "opponent_id": 15904,
+    "opponent_name": "Hockey Socks",
+    "bd_score": 1,
+    "opp_score": 2,
+    "result": "L",
+    "home_goalie": "Jana Emond",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Jana Emond",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "01",
+        "player_name": "Mitchell Dell'Anno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Andrew Capling",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Gary Hogan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "4",
+        "player_name": "Leo Dell'Anno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Blair Mahaney",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Andrew Peers",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scott Green",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Casey Witham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "David Brown",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "80",
+        "player_name": "Stipe Antolos",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Kevin Wright",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "Trevor Watson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Joe Ammaturo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "01:19",
+        "scorer_jersey": "19",
+        "assist1_jersey": "3",
+        "assist2_jersey": null,
+        "scorer_name": "David Brown",
+        "assist1_name": "Gary Hogan",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:54",
+        "scorer_jersey": "80",
+        "assist1_jersey": "19",
+        "assist2_jersey": null,
+        "scorer_name": "Stipe Antolos",
+        "assist1_name": "David Brown",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "02:08",
+        "scorer_jersey": "26",
+        "assist1_jersey": "91",
+        "assist2_jersey": null,
+        "scorer_name": "Michael Zathureczky",
+        "assist1_name": "Mike Terlecky",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "06:29",
+        "player_jersey": "3",
+        "player_name": "Gary Hogan",
+        "pim": 4,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "2",
+        "time_remaining": "06:29",
+        "player_jersey": "3",
+        "player_name": "Gary Hogan",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "01:19",
+        "player_jersey": "18",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "High Sticking"
+      }
+    ]
+  },
+  {
+    "game_id": 155625,
+    "season_id": "201305",
+    "date_iso": "2013-05-16",
+    "date_raw": "Thursday May 16, 2013",
+    "time_raw": "11:00PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "19",
+    "ref2": "67",
+    "home_team_id": 15989,
+    "home_team": "Tar Heels",
+    "home_score": 6,
+    "away_team_id": 15920,
+    "away_team": "Nighthawks",
+    "away_score": 4,
+    "is_blue_devils_home": true,
+    "opponent_id": 15920,
+    "opponent_name": "Nighthawks",
+    "bd_score": 6,
+    "opp_score": 4,
+    "result": "W",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Evgenio Marinucci",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Dave Terceira",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Craig Rhodes",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 3,
+        "a": 0,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "Goal",
+        "player_name": "Evgenio Marinucci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "00",
+        "player_name": "Stan Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "David Seeley",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Todd Newman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Tom Hillier",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kevin Bungay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "57",
+        "player_name": "Mike Ota",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Dan Bartholomew",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 2
+      },
+      {
+        "jersey": "71",
+        "player_name": "Cristos Kalangis",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "93",
+        "player_name": "Nyckolas Burton",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:32",
+        "scorer_jersey": "12",
+        "assist1_jersey": "18",
+        "assist2_jersey": "93",
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "William Rees",
+        "assist2_name": "Carlo Iaccino"
+      },
+      {
+        "period": "1",
+        "time_remaining": "07:20",
+        "scorer_jersey": "61",
+        "assist1_jersey": "3",
+        "assist2_jersey": null,
+        "scorer_name": "Steve Causi",
+        "assist1_name": "Dave Terceira",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:45",
+        "scorer_jersey": "3",
+        "assist1_jersey": "61",
+        "assist2_jersey": null,
+        "scorer_name": "Dave Terceira",
+        "assist1_name": "Steve Causi",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:11",
+        "scorer_jersey": "12",
+        "assist1_jersey": "93",
+        "assist2_jersey": "61",
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Carlo Iaccino",
+        "assist2_name": "Steve Causi"
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:29",
+        "scorer_jersey": "12",
+        "assist1_jersey": "3",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Dave Terceira",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:23",
+        "scorer_jersey": "18",
+        "assist1_jersey": "4",
+        "assist2_jersey": "27",
+        "scorer_name": "William Rees",
+        "assist1_name": "Craig Rhodes",
+        "assist2_name": "Brad Houle"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:02",
+        "scorer_jersey": "71",
+        "assist1_jersey": "66",
+        "assist2_jersey": "93",
+        "scorer_name": "Cristos Kalangis",
+        "assist1_name": "Dan Bartholomew",
+        "assist2_name": "Nyckolas Burton"
+      },
+      {
+        "period": "2",
+        "time_remaining": "09:32",
+        "scorer_jersey": "3",
+        "assist1_jersey": "71",
+        "assist2_jersey": "66",
+        "scorer_name": "David Seeley",
+        "assist1_name": "Cristos Kalangis",
+        "assist2_name": "Dan Bartholomew"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:14",
+        "scorer_jersey": "7",
+        "assist1_jersey": "3",
+        "assist2_jersey": null,
+        "scorer_name": "Tom Hillier",
+        "assist1_name": "David Seeley",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:07",
+        "scorer_jersey": "66",
+        "assist1_jersey": "93",
+        "assist2_jersey": null,
+        "scorer_name": "Dan Bartholomew",
+        "assist1_name": "Nyckolas Burton",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "03:07",
+        "player_jersey": "18",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "08:50",
+        "player_jersey": "71",
+        "player_name": "Cristos Kalangis",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:22",
+        "player_jersey": "66",
+        "player_name": "Dan Bartholomew",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ]
+  },
+  {
+    "game_id": 155701,
+    "season_id": "201305",
+    "date_iso": "2013-05-23",
+    "date_raw": "Thursday May 23, 2013",
+    "time_raw": "6:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "19",
+    "ref2": "49",
+    "home_team_id": 16013,
+    "home_team": "Old Average Joes",
+    "home_score": 5,
+    "away_team_id": 15989,
+    "away_team": "Tar Heels",
+    "away_score": 4,
+    "is_blue_devils_home": false,
+    "opponent_id": 16013,
+    "opponent_name": "Old Average Joes",
+    "bd_score": 4,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Mark Reich",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Alex Pinkerton",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Brad Schott",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Harry Rodrigues",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Don MacRae",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Michael Reich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "13",
+        "player_name": "Rich McMahon",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Colin Pinkerton",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Greg Paleolog",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Mark Reich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Marco Campagna",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "67",
+        "player_name": "Jamie Attard",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "Kyle Pinkerton",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Craig Currie",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "wally bieniawski",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marco Calabrese",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "78",
+        "player_name": "Bryan Cook",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:04",
+        "scorer_jersey": "67",
+        "assist1_jersey": "13",
+        "assist2_jersey": "91",
+        "scorer_name": "Jamie Attard",
+        "assist1_name": "Rich McMahon",
+        "assist2_name": "wally bieniawski"
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:49",
+        "scorer_jersey": "19",
+        "assist1_jersey": "9",
+        "assist2_jersey": "5",
+        "scorer_name": "Colin Pinkerton",
+        "assist1_name": "Don MacRae",
+        "assist2_name": "Brad Schott"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:41",
+        "scorer_jersey": "67",
+        "assist1_jersey": "19",
+        "assist2_jersey": "72",
+        "scorer_name": "Jamie Attard",
+        "assist1_name": "Colin Pinkerton",
+        "assist2_name": "Kyle Pinkerton"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:24",
+        "scorer_jersey": "9",
+        "assist1_jersey": "77",
+        "assist2_jersey": "00",
+        "scorer_name": "Don MacRae",
+        "assist1_name": "Craig Currie",
+        "assist2_name": "Alex Pinkerton"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:08",
+        "scorer_jersey": "9",
+        "assist1_jersey": "00",
+        "assist2_jersey": "77",
+        "scorer_name": "Don MacRae",
+        "assist1_name": "Alex Pinkerton",
+        "assist2_name": "Craig Currie"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:45",
+        "scorer_jersey": "12",
+        "assist1_jersey": "62",
+        "assist2_jersey": "78",
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "David Causi",
+        "assist2_name": "Bryan Cook"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:10",
+        "scorer_jersey": "11",
+        "assist1_jersey": "91",
+        "assist2_jersey": "93",
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": "Mike Terlecky",
+        "assist2_name": "Carlo Iaccino"
+      },
+      {
+        "period": "2",
+        "time_remaining": "00:42",
+        "scorer_jersey": "12",
+        "assist1_jersey": "19",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Marco Calabrese",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:14",
+        "scorer_jersey": "18",
+        "assist1_jersey": "19",
+        "assist2_jersey": "93",
+        "scorer_name": "William Rees",
+        "assist1_name": "Marco Calabrese",
+        "assist2_name": "Carlo Iaccino"
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "02:50",
+        "player_jersey": "10",
+        "player_name": "Michael Reich",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:50",
+        "player_jersey": "10",
+        "player_name": "Michael Reich",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "3",
+        "time_remaining": "05:38",
+        "player_jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:51",
+        "player_jersey": "78",
+        "player_name": "Bryan Cook",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 155834,
+    "season_id": "201305",
+    "date_iso": "2013-05-30",
+    "date_raw": "Thursday May 30, 2013",
+    "time_raw": "7:00PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "19",
+    "home_team_id": 15989,
+    "home_team": "Tar Heels",
+    "home_score": 5,
+    "away_team_id": 16010,
+    "away_team": "Undrafted",
+    "away_score": 1,
+    "is_blue_devils_home": true,
+    "opponent_id": 16010,
+    "opponent_name": "Undrafted",
+    "bd_score": 5,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Richard Persaud",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Dave Terceira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marco Calabrese",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "78",
+        "player_name": "Bryan Cook",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "2",
+        "player_name": "Michael Leslie",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Jim Masse",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "James Burley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Richard Cowper",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ryan Burley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Trevor Eaton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Jeff Mock",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Eric Burley",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Joseph Nguyen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Shane Brown",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "15",
+        "player_name": "Rob Nunziato",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Patrick D'Angelo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Rachel Ross",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27-G",
+        "player_name": "Richard Persaud",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Robyn Masse",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "David Ashby",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "06:41",
+        "scorer_jersey": "19",
+        "assist1_jersey": "12",
+        "assist2_jersey": "62",
+        "scorer_name": "Marco Calabrese",
+        "assist1_name": "Daniel Miele",
+        "assist2_name": "David Causi"
+      },
+      {
+        "period": "1",
+        "time_remaining": "01:42",
+        "scorer_jersey": "91",
+        "assist1_jersey": "12",
+        "assist2_jersey": "26",
+        "scorer_name": "Mike Terlecky",
+        "assist1_name": "Daniel Miele",
+        "assist2_name": "Michael Zathureczky"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:46",
+        "scorer_jersey": "61",
+        "assist1_jersey": "93",
+        "assist2_jersey": null,
+        "scorer_name": "Steve Causi",
+        "assist1_name": "Carlo Iaccino",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "10:26",
+        "scorer_jersey": "93",
+        "assist1_jersey": "91",
+        "assist2_jersey": "11",
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": "Mike Terlecky",
+        "assist2_name": "Anthony Di Battista"
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:25",
+        "scorer_jersey": "18",
+        "assist1_jersey": "27",
+        "assist2_jersey": "26",
+        "scorer_name": "William Rees",
+        "assist1_name": "Brad Houle",
+        "assist2_name": "Michael Zathureczky"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "02:22",
+        "scorer_jersey": "15",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rob Nunziato",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 155976,
+    "season_id": "201305",
+    "date_iso": "2013-06-06",
+    "date_raw": "Thursday Jun 6, 2013",
+    "time_raw": "8:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "24",
+    "ref2": null,
+    "home_team_id": 16121,
+    "home_team": "Spartans",
+    "home_score": 3,
+    "away_team_id": 15989,
+    "away_team": "Tar Heels",
+    "away_score": 3,
+    "is_blue_devils_home": false,
+    "opponent_id": 16121,
+    "opponent_name": "Spartans",
+    "bd_score": 3,
+    "opp_score": 3,
+    "result": "T",
+    "home_goalie": "Lee Wiseman",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Chris Wiseman",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "Goal",
+        "player_name": "Lee Wiseman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Jean Cabral",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Andrew Holt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "David Szybalski",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Paul Holt",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kaylie Dankevy",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chester Yen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Nien Tran",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Donald Tin",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Rami Sidawi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "46",
+        "player_name": "Jesse Sagoo",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Muataz Junaid",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Dave Terceira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "Charles Edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jeff Meads",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marco Calabrese",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "78",
+        "player_name": "Bryan Cook",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "06:26",
+        "scorer_jersey": "17",
+        "assist1_jersey": "10",
+        "assist2_jersey": null,
+        "scorer_name": "Nien Tran",
+        "assist1_name": "David Szybalski",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:52",
+        "scorer_jersey": "10",
+        "assist1_jersey": "00",
+        "assist2_jersey": null,
+        "scorer_name": "David Szybalski",
+        "assist1_name": "Chris Wiseman",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "04:57",
+        "scorer_jersey": "10",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Szybalski",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:04",
+        "scorer_jersey": "9",
+        "assist1_jersey": "26",
+        "assist2_jersey": null,
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": "Michael Zathureczky",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:39",
+        "scorer_jersey": "19",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Marco Calabrese",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:15",
+        "scorer_jersey": "93",
+        "assist1_jersey": "61",
+        "assist2_jersey": null,
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": "Steve Causi",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "09:16",
+        "player_jersey": "7",
+        "player_name": "Andrew Holt",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:02",
+        "player_jersey": "997",
+        "player_name": "Default Penalties",
+        "pim": 2,
+        "infraction": "Leaving Penalty Gate Open"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "08:51",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "2",
+        "time_remaining": "01:19",
+        "player_jersey": "7",
+        "player_name": "Charles Edwards",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ]
+  },
+  {
+    "game_id": 156110,
+    "season_id": "201305",
+    "date_iso": "2013-06-13",
+    "date_raw": "Thursday Jun 13, 2013",
+    "time_raw": "9:00PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "21",
+    "ref2": null,
+    "home_team_id": 15989,
+    "home_team": "Tar Heels",
+    "home_score": 6,
+    "away_team_id": 15904,
+    "away_team": "Hockey Socks",
+    "away_score": 1,
+    "is_blue_devils_home": true,
+    "opponent_id": 15904,
+    "opponent_name": "Hockey Socks",
+    "bd_score": 6,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Jana Emond",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "8",
+        "player_name": "Derek Diette",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Jana Emond",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "01",
+        "player_name": "Mitchell Dell'Anno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Andrew Capling",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Leo Dell'Anno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Andrew Peers",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scott Green",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "James McBride",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "15",
+        "player_name": "Casey Witham",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "David Brown",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "80",
+        "player_name": "Stipe Antolos",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Kevin Wright",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "88",
+        "player_name": "Trevor Watson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "89",
+        "player_name": "Joe Ammaturo",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:30",
+        "scorer_jersey": "62",
+        "assist1_jersey": "12",
+        "assist2_jersey": "26",
+        "scorer_name": "David Causi",
+        "assist1_name": "Daniel Miele",
+        "assist2_name": "Michael Zathureczky"
+      },
+      {
+        "period": "1",
+        "time_remaining": "08:40",
+        "scorer_jersey": "18",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:20",
+        "scorer_jersey": "93",
+        "assist1_jersey": "61",
+        "assist2_jersey": "18",
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": "Steve Causi",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "1",
+        "time_remaining": "01:30",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "08:21",
+        "scorer_jersey": "62",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "David Causi",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:13",
+        "scorer_jersey": "9",
+        "assist1_jersey": "11",
+        "assist2_jersey": null,
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": "Anthony Di Battista",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "3",
+        "time_remaining": "04:45",
+        "scorer_jersey": "89",
+        "assist1_jersey": "88",
+        "assist2_jersey": "81",
+        "scorer_name": "Joe Ammaturo",
+        "assist1_name": "Trevor Watson",
+        "assist2_name": "Kevin Wright"
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "07:54",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Holding Stick"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:21",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:21",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Slashing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "07:54",
+        "player_jersey": "81",
+        "player_name": "Kevin Wright",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "1",
+        "time_remaining": "07:10",
+        "player_jersey": "11",
+        "player_name": "James McBride",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:21",
+        "player_jersey": "6",
+        "player_name": "Andrew Peers",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:21",
+        "player_jersey": "6",
+        "player_name": "Andrew Peers",
+        "pim": 2,
+        "infraction": "Goaltender Interference"
+      }
+    ]
+  },
+  {
+    "game_id": 156255,
+    "season_id": "201305",
+    "date_iso": "2013-06-20",
+    "date_raw": "Thursday Jun 20, 2013",
+    "time_raw": "10:00PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15920,
+    "home_team": "Nighthawks",
+    "home_score": 4,
+    "away_team_id": 15989,
+    "away_team": "Tar Heels",
+    "away_score": 7,
+    "is_blue_devils_home": false,
+    "opponent_id": 15920,
+    "opponent_name": "Nighthawks",
+    "bd_score": 7,
+    "opp_score": 4,
+    "result": "W",
+    "home_goalie": "Evgenio Marinucci",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Stan Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "Goal",
+        "player_name": "Evgenio Marinucci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Todd Newman",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "7",
+        "player_name": "Tom Hillier",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kevin Bungay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "11",
+        "player_name": "Ron Blechner",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "13",
+        "player_name": "tuan tran",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "66",
+        "player_name": "Dan Bartholomew",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "71",
+        "player_name": "Cristos Kalangis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "93",
+        "player_name": "Nyckolas Burton",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marco Calabrese",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 4
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:11",
+        "scorer_jersey": "4",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Todd Newman",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:53",
+        "scorer_jersey": "11",
+        "assist1_jersey": "93",
+        "assist2_jersey": null,
+        "scorer_name": "Ron Blechner",
+        "assist1_name": "Nyckolas Burton",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:23",
+        "scorer_jersey": "66",
+        "assist1_jersey": "7",
+        "assist2_jersey": null,
+        "scorer_name": "Dan Bartholomew",
+        "assist1_name": "Tom Hillier",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:22",
+        "scorer_jersey": "4",
+        "assist1_jersey": "66",
+        "assist2_jersey": null,
+        "scorer_name": "Todd Newman",
+        "assist1_name": "Dan Bartholomew",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:38",
+        "scorer_jersey": "12",
+        "assist1_jersey": "62",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "David Causi",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "08:57",
+        "scorer_jersey": "18",
+        "assist1_jersey": "62",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "David Causi",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "05:57",
+        "scorer_jersey": "19",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "Marco Calabrese",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "03:58",
+        "scorer_jersey": "91",
+        "assist1_jersey": "12",
+        "assist2_jersey": "18",
+        "scorer_name": "Mike Terlecky",
+        "assist1_name": "Daniel Miele",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:30",
+        "scorer_jersey": "93",
+        "assist1_jersey": "61",
+        "assist2_jersey": null,
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": "Steve Causi",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:42",
+        "scorer_jersey": "9",
+        "assist1_jersey": "6",
+        "assist2_jersey": "19",
+        "scorer_name": "Lowell Selorio",
+        "assist1_name": "Rob King",
+        "assist2_name": "Marco Calabrese"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:42",
+        "scorer_jersey": "93",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "06:59",
+        "player_jersey": "66",
+        "player_name": "Dan Bartholomew",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:40",
+        "player_jersey": "71",
+        "player_name": "Cristos Kalangis",
+        "pim": 2,
+        "infraction": "High Sticking"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:14",
+        "player_jersey": "11",
+        "player_name": "Ron Blechner",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:03",
+        "player_jersey": "4",
+        "player_name": "Todd Newman",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:33",
+        "player_jersey": "11",
+        "player_name": "Ron Blechner",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:45",
+        "player_jersey": "8",
+        "player_name": "Kevin Bungay",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "06:46",
+        "player_jersey": "62",
+        "player_name": "David Causi",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:22",
+        "player_jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "pim": 2,
+        "infraction": "Holding"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:14",
+        "player_jersey": "19",
+        "player_name": "Marco Calabrese",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:57",
+        "player_jersey": "91",
+        "player_name": "Mike Terlecky",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:33",
+        "player_jersey": "12",
+        "player_name": "Daniel Miele",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:33",
+        "player_jersey": "19",
+        "player_name": "Marco Calabrese",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:26",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:20",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  },
+  {
+    "game_id": 156393,
+    "season_id": "201305",
+    "date_iso": "2013-06-27",
+    "date_raw": "Thursday Jun 27, 2013",
+    "time_raw": "11:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15989,
+    "home_team": "Tar Heels",
+    "home_score": 2,
+    "away_team_id": 16013,
+    "away_team": "Old Average Joes",
+    "away_score": 5,
+    "is_blue_devils_home": true,
+    "opponent_id": 16013,
+    "opponent_name": "Old Average Joes",
+    "bd_score": 2,
+    "opp_score": 5,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Mark Reich",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marco Calabrese",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Alex Pinkerton",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Paul Wilson",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Brad Schott",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Harry Rodrigues",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Don MacRae",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Michael Reich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Greg Paleolog",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "33",
+        "player_name": "Mark Reich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "50",
+        "player_name": "Don Scott",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Marco Campagna",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "56",
+        "player_name": "Jon Morris",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "67",
+        "player_name": "Jamie Attard",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "Kyle Pinkerton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "74",
+        "player_name": "Brad Morris",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Craig Currie",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "09:09",
+        "scorer_jersey": "11",
+        "assist1_jersey": "5",
+        "assist2_jersey": null,
+        "scorer_name": "Anthony Di Battista",
+        "assist1_name": "Aleks Uzelac",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:15",
+        "scorer_jersey": "6",
+        "assist1_jersey": "27",
+        "assist2_jersey": "93",
+        "scorer_name": "Rob King",
+        "assist1_name": "Brad Houle",
+        "assist2_name": "Carlo Iaccino"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "03:11",
+        "scorer_jersey": "77",
+        "assist1_jersey": "00",
+        "assist2_jersey": "4",
+        "scorer_name": "Craig Currie",
+        "assist1_name": "Alex Pinkerton",
+        "assist2_name": "Paul Wilson"
+      },
+      {
+        "period": "2",
+        "time_remaining": "00:39",
+        "scorer_jersey": "50",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Don Scott",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:16",
+        "scorer_jersey": "9",
+        "assist1_jersey": "67",
+        "assist2_jersey": null,
+        "scorer_name": "Don MacRae",
+        "assist1_name": "Jamie Attard",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:21",
+        "scorer_jersey": "22",
+        "assist1_jersey": "7",
+        "assist2_jersey": "55",
+        "scorer_name": "Greg Paleolog",
+        "assist1_name": "Harry Rodrigues",
+        "assist2_name": "Marco Campagna"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:54",
+        "scorer_jersey": "56",
+        "assist1_jersey": "9",
+        "assist2_jersey": "67",
+        "scorer_name": "Jon Morris",
+        "assist1_name": "Don MacRae",
+        "assist2_name": "Jamie Attard"
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "01:29",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Body Contact"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "09:45",
+        "player_jersey": "22",
+        "player_name": "Greg Paleolog",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ]
+  },
+  {
+    "game_id": 156466,
+    "season_id": "201305",
+    "date_iso": "2013-07-04",
+    "date_raw": "Thursday Jul 4, 2013",
+    "time_raw": "6:00PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "19",
+    "ref2": null,
+    "home_team_id": 15966,
+    "home_team": "That Team",
+    "home_score": 3,
+    "away_team_id": 15989,
+    "away_team": "Tar Heels",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 15966,
+    "opponent_name": "That Team",
+    "bd_score": 5,
+    "opp_score": 3,
+    "result": "W",
+    "home_goalie": "Default Goal",
+    "away_goalie": "Default Goal",
+    "bd_goalie": "Default Goal",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "6",
+        "player_name": "Joey Paradis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Ron Shouldice",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Matthew McLennan",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Rick Gennaro",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "23",
+        "player_name": "Bilal Rabah",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Steve Mendoza",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "41",
+        "player_name": "Mark Lambe",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Nicholas Antonucci",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Patrick Antonucci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "Victor Szasz",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "88",
+        "player_name": "kevin Esdale",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "92",
+        "player_name": "Bryan Carreira",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Charles Edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Derek Diette",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jeff Meads",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marco Calabrese",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "78",
+        "player_name": "Bryan Cook",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "998",
+        "player_name": "Default Goal",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "06:32",
+        "scorer_jersey": "88",
+        "assist1_jersey": "16",
+        "assist2_jersey": "23",
+        "scorer_name": "kevin Esdale",
+        "assist1_name": "Rick Gennaro",
+        "assist2_name": "Bilal Rabah"
+      },
+      {
+        "period": "1",
+        "time_remaining": "03:30",
+        "scorer_jersey": "44",
+        "assist1_jersey": "16",
+        "assist2_jersey": "23",
+        "scorer_name": "Nicholas Antonucci",
+        "assist1_name": "Rick Gennaro",
+        "assist2_name": "Bilal Rabah"
+      },
+      {
+        "period": "1",
+        "time_remaining": "01:49",
+        "scorer_jersey": "92",
+        "assist1_jersey": "72",
+        "assist2_jersey": "41",
+        "scorer_name": "Bryan Carreira",
+        "assist1_name": "Victor Szasz",
+        "assist2_name": "Mark Lambe"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:14",
+        "scorer_jersey": "93",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "06:12",
+        "scorer_jersey": "12",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:36",
+        "scorer_jersey": "12",
+        "assist1_jersey": "18",
+        "assist2_jersey": "91",
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "William Rees",
+        "assist2_name": "Mike Terlecky"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:24",
+        "scorer_jersey": "18",
+        "assist1_jersey": "91",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "Mike Terlecky",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:07",
+        "scorer_jersey": "93",
+        "assist1_jersey": "11",
+        "assist2_jersey": null,
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": "Anthony Di Battista",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "09:08",
+        "player_jersey": "11",
+        "player_name": "Matthew McLennan",
+        "pim": 2,
+        "infraction": "Hooking"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "07:01",
+        "player_jersey": "12",
+        "player_name": "Daniel Miele",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "2",
+        "time_remaining": "06:12",
+        "player_jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "pim": 2,
+        "infraction": "Interference"
+      }
+    ]
+  },
+  {
+    "game_id": 156596,
+    "season_id": "201305",
+    "date_iso": "2013-07-11",
+    "date_raw": "Thursday Jul 11, 2013",
+    "time_raw": "7:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "60",
+    "ref2": null,
+    "home_team_id": 15989,
+    "home_team": "Tar Heels",
+    "home_score": 3,
+    "away_team_id": 16121,
+    "away_team": "Spartans",
+    "away_score": 6,
+    "is_blue_devils_home": true,
+    "opponent_id": 16121,
+    "opponent_name": "Spartans",
+    "bd_score": 3,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Lee Wiseman",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jeff Meads",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "78",
+        "player_name": "Bryan Cook",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Chris Wiseman",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "Goal",
+        "player_name": "Lee Wiseman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Andrew Holt",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Paul Holt",
+        "g": 2,
+        "a": 3,
+        "pts": 5,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Kaylie Dankevy",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "14",
+        "player_name": "Chester Yen",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "17",
+        "player_name": "Nien Tran",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "Donald Tin",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Rami Sidawi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "22",
+        "player_name": "Emma Dahlgren",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "46",
+        "player_name": "Jesse Sagoo",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Muataz Junaid",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:19",
+        "scorer_jersey": "27",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Brad Houle",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "09:06",
+        "scorer_jersey": "12",
+        "assist1_jersey": "91",
+        "assist2_jersey": "6",
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Mike Terlecky",
+        "assist2_name": "Rob King"
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:14",
+        "scorer_jersey": "12",
+        "assist1_jersey": "6",
+        "assist2_jersey": "91",
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Rob King",
+        "assist2_name": "Mike Terlecky"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:52",
+        "scorer_jersey": "12",
+        "assist1_jersey": "46",
+        "assist2_jersey": null,
+        "scorer_name": "Paul Holt",
+        "assist1_name": "Jesse Sagoo",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:27",
+        "scorer_jersey": "00",
+        "assist1_jersey": "7",
+        "assist2_jersey": "13",
+        "scorer_name": "Chris Wiseman",
+        "assist1_name": "Andrew Holt",
+        "assist2_name": "Kaylie Dankevy"
+      },
+      {
+        "period": "1",
+        "time_remaining": "00:58",
+        "scorer_jersey": "19",
+        "assist1_jersey": "00",
+        "assist2_jersey": "12",
+        "scorer_name": "Rami Sidawi",
+        "assist1_name": "Chris Wiseman",
+        "assist2_name": "Paul Holt"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:12",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Paul Holt",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "07:35",
+        "scorer_jersey": "00",
+        "assist1_jersey": "12",
+        "assist2_jersey": "93",
+        "scorer_name": "Chris Wiseman",
+        "assist1_name": "Paul Holt",
+        "assist2_name": "Muataz Junaid"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:38",
+        "scorer_jersey": "93",
+        "assist1_jersey": "12",
+        "assist2_jersey": "7",
+        "scorer_name": "Muataz Junaid",
+        "assist1_name": "Paul Holt",
+        "assist2_name": "Andrew Holt"
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": []
+  },
+  {
+    "game_id": 156741,
+    "season_id": "201305",
+    "date_iso": "2013-07-18",
+    "date_raw": "Thursday Jul 18, 2013",
+    "time_raw": "8:00PM",
+    "rink": "Tire World - Gold",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": "37",
+    "home_team_id": 15904,
+    "home_team": "Hockey Socks",
+    "home_score": 6,
+    "away_team_id": 15989,
+    "away_team": "Tar Heels",
+    "away_score": 5,
+    "is_blue_devils_home": false,
+    "opponent_id": 15904,
+    "opponent_name": "Hockey Socks",
+    "bd_score": 5,
+    "opp_score": 6,
+    "result": "L",
+    "home_goalie": "Jana Emond",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "G",
+        "player_name": "Jana Emond",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "01",
+        "player_name": "Mitchell Dell'Anno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "2",
+        "player_name": "Andrew Capling",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Gary Hogan",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 6
+      },
+      {
+        "jersey": "4",
+        "player_name": "Leo Dell'Anno",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Blair Mahaney",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 2
+      },
+      {
+        "jersey": "6",
+        "player_name": "Andrew Peers",
+        "g": 1,
+        "a": 2,
+        "pts": 3,
+        "pim": 2
+      },
+      {
+        "jersey": "10",
+        "player_name": "Scott Green",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "James McBride",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "19",
+        "player_name": "David Brown",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "44",
+        "player_name": "Gareth Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "81",
+        "player_name": "Kevin Wright",
+        "g": 4,
+        "a": 0,
+        "pts": 4,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Dave Terceira",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 6
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 3,
+        "a": 1,
+        "pts": 4,
+        "pim": 4
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jeff Meads",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Marco Calabrese",
+        "g": 0,
+        "a": 2,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "07:37",
+        "scorer_jersey": "5",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Blair Mahaney",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:12",
+        "scorer_jersey": "81",
+        "assist1_jersey": "2",
+        "assist2_jersey": "3",
+        "scorer_name": "Kevin Wright",
+        "assist1_name": "Andrew Capling",
+        "assist2_name": "Gary Hogan"
+      },
+      {
+        "period": "2",
+        "time_remaining": "06:57",
+        "scorer_jersey": "81",
+        "assist1_jersey": "19",
+        "assist2_jersey": null,
+        "scorer_name": "Kevin Wright",
+        "assist1_name": "David Brown",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:59",
+        "scorer_jersey": "81",
+        "assist1_jersey": "6",
+        "assist2_jersey": "5",
+        "scorer_name": "Kevin Wright",
+        "assist1_name": "Andrew Peers",
+        "assist2_name": "Blair Mahaney"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:14",
+        "scorer_jersey": "81",
+        "assist1_jersey": "19",
+        "assist2_jersey": "6",
+        "scorer_name": "Kevin Wright",
+        "assist1_name": "David Brown",
+        "assist2_name": "Andrew Peers"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:48",
+        "scorer_jersey": "6",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Andrew Peers",
+        "assist1_name": null,
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "09:54",
+        "scorer_jersey": "12",
+        "assist1_jersey": "19",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Marco Calabrese",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "04:45",
+        "scorer_jersey": "3",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Dave Terceira",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "01:14",
+        "scorer_jersey": "12",
+        "assist1_jersey": "18",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "William Rees",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:41",
+        "scorer_jersey": "16",
+        "assist1_jersey": "12",
+        "assist2_jersey": "18",
+        "scorer_name": "Jeff Meads",
+        "assist1_name": "Daniel Miele",
+        "assist2_name": "William Rees"
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:08",
+        "scorer_jersey": "12",
+        "assist1_jersey": "19",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Marco Calabrese",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "06:09",
+        "player_jersey": "6",
+        "player_name": "Andrew Peers",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "1",
+        "time_remaining": "01:30",
+        "player_jersey": "11",
+        "player_name": "James McBride",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:34",
+        "player_jersey": "3",
+        "player_name": "Gary Hogan",
+        "pim": 2,
+        "infraction": "Cross Checking"
+      },
+      {
+        "period": "2",
+        "time_remaining": "04:34",
+        "player_jersey": "3",
+        "player_name": "Gary Hogan",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "2",
+        "time_remaining": "02:39",
+        "player_jersey": "G",
+        "player_name": "Jana Emond",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "10:34",
+        "player_jersey": "5",
+        "player_name": "Blair Mahaney",
+        "pim": 2,
+        "infraction": "Hooking"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:14",
+        "player_jersey": "3",
+        "player_name": "Gary Hogan",
+        "pim": 2,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:14",
+        "player_jersey": "3",
+        "player_name": "Gary Hogan",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "08:22",
+        "player_jersey": "61",
+        "player_name": "Steve Causi",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "1",
+        "time_remaining": "06:09",
+        "player_jersey": "12",
+        "player_name": "Daniel Miele",
+        "pim": 2,
+        "infraction": "Unsportsmanlike Conduct"
+      },
+      {
+        "period": "2",
+        "time_remaining": "07:32",
+        "player_jersey": "12",
+        "player_name": "Daniel Miele",
+        "pim": 2,
+        "infraction": "Interference"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:49",
+        "player_jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "3",
+        "time_remaining": "10:46",
+        "player_jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "pim": 2,
+        "infraction": "Body Contact"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:14",
+        "player_jersey": "3",
+        "player_name": "Dave Terceira",
+        "pim": 6,
+        "infraction": "Roughing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "03:14",
+        "player_jersey": "3",
+        "player_name": "Dave Terceira",
+        "pim": 0,
+        "infraction": "Game Ejection"
+      }
+    ]
+  },
+  {
+    "game_id": 156892,
+    "season_id": "201305",
+    "date_iso": "2013-07-25",
+    "date_raw": "Thursday Jul 25, 2013",
+    "time_raw": "9:00PM",
+    "rink": "Blue Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": null,
+    "ref2": null,
+    "home_team_id": 15989,
+    "home_team": "Tar Heels",
+    "home_score": 5,
+    "away_team_id": 15920,
+    "away_team": "Nighthawks",
+    "away_score": 1,
+    "is_blue_devils_home": true,
+    "opponent_id": 15920,
+    "opponent_name": "Nighthawks",
+    "bd_score": 5,
+    "opp_score": 1,
+    "result": "W",
+    "home_goalie": "Mike Causi",
+    "away_goalie": "Evgenio Marinucci",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Dave Terceira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 4
+      },
+      {
+        "jersey": "7",
+        "player_name": "Charles Edwards",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Derek Diette",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 2,
+        "a": 2,
+        "pts": 4,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jeff Meads",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "26",
+        "player_name": "Michael Zathureczky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "78",
+        "player_name": "Bryan Cook",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Stan Taylor",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "Goal",
+        "player_name": "Evgenio Marinucci",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "David Seeley",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Todd Newman",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "6",
+        "player_name": "Jason Hanna",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 2
+      },
+      {
+        "jersey": "8",
+        "player_name": "Kevin Bungay",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Ron Blechner",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "tuan tran",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Bob Deadman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "57",
+        "player_name": "Mike Ota",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 4
+      },
+      {
+        "jersey": "64",
+        "player_name": "James Deadman",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "71",
+        "player_name": "Cristos Kalangis",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "997",
+        "player_name": "Default Penalties",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "07:13",
+        "scorer_jersey": "93",
+        "assist1_jersey": "9",
+        "assist2_jersey": "12",
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": "Lowell Selorio",
+        "assist2_name": "Daniel Miele"
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:15",
+        "scorer_jersey": "18",
+        "assist1_jersey": "12",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "Daniel Miele",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:33",
+        "scorer_jersey": "12",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "02:13",
+        "scorer_jersey": "93",
+        "assist1_jersey": "7",
+        "assist2_jersey": null,
+        "scorer_name": "Carlo Iaccino",
+        "assist1_name": "Charles Edwards",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "00:42",
+        "scorer_jersey": "12",
+        "assist1_jersey": "6",
+        "assist2_jersey": null,
+        "scorer_name": "Daniel Miele",
+        "assist1_name": "Rob King",
+        "assist2_name": null
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "3",
+        "time_remaining": "04:49",
+        "scorer_jersey": "11",
+        "assist1_jersey": "4",
+        "assist2_jersey": "3",
+        "scorer_name": "Ron Blechner",
+        "assist1_name": "Todd Newman",
+        "assist2_name": "David Seeley"
+      }
+    ],
+    "home_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "05:19",
+        "player_jersey": "18",
+        "player_name": "William Rees",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:06",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Holding"
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:06",
+        "player_jersey": "6",
+        "player_name": "Rob King",
+        "pim": 2,
+        "infraction": "Roughing"
+      }
+    ],
+    "away_penalties": [
+      {
+        "period": "1",
+        "time_remaining": "06:57",
+        "player_jersey": "4",
+        "player_name": "Todd Newman",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "11:15",
+        "player_jersey": "57",
+        "player_name": "Mike Ota",
+        "pim": 2,
+        "infraction": "Slashing"
+      },
+      {
+        "period": "3",
+        "time_remaining": "09:03",
+        "player_jersey": "6",
+        "player_name": "Jason Hanna",
+        "pim": 2,
+        "infraction": "Tripping"
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:16",
+        "player_jersey": "57",
+        "player_name": "Mike Ota",
+        "pim": 2,
+        "infraction": "Holding"
+      }
+    ]
+  },
+  {
+    "game_id": 157023,
+    "season_id": "201305",
+    "date_iso": "2013-08-01",
+    "date_raw": "Thursday Aug 1, 2013",
+    "time_raw": "10:15PM",
+    "rink": "Red Rink",
+    "status": "Final",
+    "league_banner": "Summer 2013 - 905 - Thursday - Ellis",
+    "ref1": "49",
+    "ref2": "17",
+    "home_team_id": 16013,
+    "home_team": "Old Average Joes",
+    "home_score": 4,
+    "away_team_id": 15989,
+    "away_team": "Tar Heels",
+    "away_score": 4,
+    "is_blue_devils_home": false,
+    "opponent_id": 16013,
+    "opponent_name": "Old Average Joes",
+    "bd_score": 4,
+    "opp_score": 4,
+    "result": "T",
+    "home_goalie": "Mark Reich",
+    "away_goalie": "Mike Causi",
+    "bd_goalie": "Mike Causi",
+    "has_gamesheet": true,
+    "home_roster": [
+      {
+        "jersey": "00",
+        "player_name": "Alex Pinkerton",
+        "g": 2,
+        "a": 1,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "4",
+        "player_name": "Paul Wilson",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Brad Schott",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Harry Rodrigues",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "10",
+        "player_name": "Michael Reich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "13",
+        "player_name": "Rich McMahon",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "19",
+        "player_name": "Colin Pinkerton",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "andrew teichert",
+        "g": 0,
+        "a": 3,
+        "pts": 3,
+        "pim": 0
+      },
+      {
+        "jersey": "33",
+        "player_name": "Mark Reich",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "55",
+        "player_name": "Marco Campagna",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "67",
+        "player_name": "Jamie Attard",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "72",
+        "player_name": "Kyle Pinkerton",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "77",
+        "player_name": "Craig Currie",
+        "g": 1,
+        "a": 1,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "wally bieniawski",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "away_roster": [
+      {
+        "jersey": "1",
+        "player_name": "Mike Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "3",
+        "player_name": "Dave Terceira",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "5",
+        "player_name": "Aleks Uzelac",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "6",
+        "player_name": "Rob King",
+        "g": 2,
+        "a": 0,
+        "pts": 2,
+        "pim": 0
+      },
+      {
+        "jersey": "7",
+        "player_name": "Charles Edwards",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "8",
+        "player_name": "Derek Diette",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "9",
+        "player_name": "Lowell Selorio",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "11",
+        "player_name": "Anthony Di Battista",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "12",
+        "player_name": "Daniel Miele",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "16",
+        "player_name": "Jeff Meads",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "18",
+        "player_name": "William Rees",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "27",
+        "player_name": "Brad Houle",
+        "g": 0,
+        "a": 1,
+        "pts": 1,
+        "pim": 0
+      },
+      {
+        "jersey": "61",
+        "player_name": "Steve Causi",
+        "g": 1,
+        "a": 0,
+        "pts": 1,
+        "pim": 2
+      },
+      {
+        "jersey": "62",
+        "player_name": "David Causi",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "78",
+        "player_name": "Bryan Cook",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "91",
+        "player_name": "Mike Terlecky",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      },
+      {
+        "jersey": "93",
+        "player_name": "Carlo Iaccino",
+        "g": 0,
+        "a": 0,
+        "pts": 0,
+        "pim": 0
+      }
+    ],
+    "home_scoring": [
+      {
+        "period": "1",
+        "time_remaining": "03:33",
+        "scorer_jersey": "00",
+        "assist1_jersey": "27",
+        "assist2_jersey": null,
+        "scorer_name": "Alex Pinkerton",
+        "assist1_name": "andrew teichert",
+        "assist2_name": null
+      },
+      {
+        "period": "1",
+        "time_remaining": "02:41",
+        "scorer_jersey": "00",
+        "assist1_jersey": "27",
+        "assist2_jersey": "77",
+        "scorer_name": "Alex Pinkerton",
+        "assist1_name": "andrew teichert",
+        "assist2_name": "Craig Currie"
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:50",
+        "scorer_jersey": "67",
+        "assist1_jersey": "27",
+        "assist2_jersey": null,
+        "scorer_name": "Jamie Attard",
+        "assist1_name": "andrew teichert",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "06:17",
+        "scorer_jersey": "77",
+        "assist1_jersey": "72",
+        "assist2_jersey": "00",
+        "scorer_name": "Craig Currie",
+        "assist1_name": "Kyle Pinkerton",
+        "assist2_name": "Alex Pinkerton"
+      }
+    ],
+    "away_scoring": [
+      {
+        "period": "2",
+        "time_remaining": "07:09",
+        "scorer_jersey": "18",
+        "assist1_jersey": "12",
+        "assist2_jersey": null,
+        "scorer_name": "William Rees",
+        "assist1_name": "Daniel Miele",
+        "assist2_name": null
+      },
+      {
+        "period": "2",
+        "time_remaining": "05:56",
+        "scorer_jersey": "6",
+        "assist1_jersey": null,
+        "assist2_jersey": null,
+        "scorer_name": "Rob King",
+        "assist1_name": null,
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "08:35",
+        "scorer_jersey": "6",
+        "assist1_jersey": "5",
+        "assist2_jersey": null,
+        "scorer_name": "Rob King",
+        "assist1_name": "Aleks Uzelac",
+        "assist2_name": null
+      },
+      {
+        "period": "3",
+        "time_remaining": "05:03",
+        "scorer_jersey": "61",
+        "assist1_jersey": "27",
+        "assist2_jersey": null,
+        "scorer_name": "Steve Causi",
+        "assist1_name": "Brad Houle",
+        "assist2_name": null
+      }
+    ],
+    "home_penalties": [],
+    "away_penalties": [
+      {
+        "period": "2",
+        "time_remaining": "03:10",
+        "player_jersey": "61",
+        "player_name": "Steve Causi",
+        "pim": 2,
+        "infraction": "Tripping"
+      }
+    ]
+  }
+]

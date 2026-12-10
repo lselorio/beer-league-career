@@ -1,0 +1,10 @@
+season_id,playoff_format,bracket_or_stage,game_slot,date_raw,rink,home_team_id,home_team,home_score,away_team_id,away_team,away_score,is_ot,matchup_label,involves_blue_devils,bd_result
+201609,round_robin,Group A Round Robin,1A,Mar 02 10:45,Tire World - Gold,18506,Tar Heels,4,18343,Mid-West,5,True,(3rd Place - 5th Place),True,OTL
+201609,round_robin,Group A Round Robin,1B,Mar 09 08:45,Red Rink,18643,Pinnacle Panthers,3,18343,Mid-West,0,False,(1st Place - 5th Place),False,
+201609,round_robin,Group A Round Robin,1C,Mar 16 09:45,Tire World - Gold,18643,Pinnacle Panthers,7,18506,Tar Heels,2,False,(1st Place - 3rd Place),True,L
+201609,round_robin,Semi-Final,Semi 1,Mar 23 06:45,Tire World - Gold,18643,Pinnacle Panthers,3,18662,Storm Troopers,2,False,(1st Group A - 2nd Group B),False,
+201609,round_robin,Final,Final,Mar 30 08:45,Tire World - Gold,18643,Pinnacle Panthers,1,18404,Saints,0,False,,False,
+201609,round_robin,Group B Round Robin,2A,Mar 02 10:45,Red Rink,18615,Iceholes,2,18662,Storm Troopers,7,False,(4th Place - 6th Place),False,
+201609,round_robin,Group B Round Robin,2B,Mar 09 08:30,Blue Rink,18404,Saints,2,18662,Storm Troopers,0,False,(2nd Place - 6th Place),False,
+201609,round_robin,Group B Round Robin,2C,Mar 16 09:45,Red Rink,18404,Saints,7,18615,Iceholes,2,False,(2nd Place - 4th Place),False,
+201609,round_robin,Semi-Final,Semi 2,Mar 23 07:45,Tire World - Gold,18404,Saints,4,18343,Mid-West,1,False,(1st Group B - 2nd Group A),False,
