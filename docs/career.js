@@ -8,8 +8,8 @@
     activeTab: 'overview',
     // Filter & sort states (all default to Regular Season for apples-to-apples across 2008–2027)
     ovChartMetric: 'pts',       // 'pts' | 'gp'
-    tlView: 'by_team',          // 'by_team' | 'combined'
     tlTeam: 'all',
+    tlExpanded: new Set(),      // expanded multi-team season_ids
     tlSort: { col: 'season_id', dir: 'desc' },
     splitsMode: 'regular',      // 'regular' | 'playoffs' | 'all'
     splitsTimeMode: 'slot',     // 'slot' | 'hour'
@@ -484,11 +484,12 @@
   }
 
   // =========================================================================
-  // TAB 2: SEASON-BY-SEASON TIMELINE
+  // TAB 2: SEASON-BY-SEASON TIMELINE (EXPANDABLE MULTI-TEAM AGGREGATION)
   // =========================================================================
   function renderTimeline() {
     const el = document.getElementById('tab-timeline');
-    const isCombined = state.tlView === 'combined';
+    const filterTeam = state.tlTeam;
+    const isFiltered = filterTeam !== 'all';
 
     const tripleCount = new Set(state.data.seasons.filter((s) => s.simultaneous_teams >= 3).map((s) => s.season_id)).size;
     const doubleCount = new Set(state.data.seasons.filter((s) => s.simultaneous_teams === 2).map((s) => s.season_id)).size;
@@ -501,120 +502,174 @@
       return `<th class="${cls}" data-tl-sort="${key}">${label}</th>`;
     };
 
-    let tableHtml = '';
-    if (isCombined) {
-      // Group multi-team simultaneous seasons into a single combined row per season_id
-      const bySid = new Map();
-      state.data.seasons.forEach((s) => {
-        if (!bySid.has(s.season_id)) {
-          bySid.set(s.season_id, {
-            season_id: s.season_id,
-            label: s.label,
-            teams: [],
-            teams_count: 0,
-            gp: 0, g: 0, a: 0, pts: 0, pim: 0,
-            po_gp: 0, po_g: 0, po_a: 0, po_pts: 0,
-            has_live: false,
-            finishes: [],
-          });
-        }
-        const agg = bySid.get(s.season_id);
-        agg.teams.push(s);
-        agg.teams_count += 1;
-        agg.gp += s.gp || 0;
-        agg.g += s.g || 0;
-        agg.a += s.a || 0;
-        agg.pts += s.pts || 0;
-        agg.pim += s.pim || 0;
-        agg.po_gp += s.po_gp || 0;
-        agg.po_g += s.po_g || 0;
-        agg.po_a += s.po_a || 0;
-        agg.po_pts += s.po_pts || 0;
-        if (s.status === 'in_progress') agg.has_live = true;
-        if (s.playoff_finish && (s.playoff_finish.includes('Champs') || s.playoff_finish === 'Champions' || s.playoff_finish.includes('Finalist'))) {
-          agg.finishes.push({ team: s.team_name, finish: s.playoff_finish });
-        }
-      });
+    // Group seasons by season_id when viewing all teams (single-team seasons render flat; multi-team aggregate & expand on click)
+    const filteredSeasons = state.data.seasons.filter((s) => !isFiltered || s.team_slug === filterTeam);
+    const bySid = new Map();
+    filteredSeasons.forEach((s) => {
+      if (!bySid.has(s.season_id)) {
+        bySid.set(s.season_id, {
+          season_id: s.season_id,
+          label: s.label,
+          teams: [],
+          teams_count: 0,
+          gp: 0, g: 0, a: 0, pts: 0, pim: 0,
+          po_gp: 0, po_g: 0, po_a: 0, po_pts: 0,
+          has_live: false,
+          finishes: [],
+        });
+      }
+      const agg = bySid.get(s.season_id);
+      agg.teams.push(s);
+      agg.teams_count += 1;
+      agg.gp += s.gp || 0;
+      agg.g += s.g || 0;
+      agg.a += s.a || 0;
+      agg.pts += s.pts || 0;
+      agg.pim += s.pim || 0;
+      agg.po_gp += s.po_gp || 0;
+      agg.po_g += s.po_g || 0;
+      agg.po_a += s.po_a || 0;
+      agg.po_pts += s.po_pts || 0;
+      if (s.status === 'in_progress') agg.has_live = true;
+      if (s.playoff_finish && (s.playoff_finish.includes('Champs') || s.playoff_finish === 'Champions' || s.playoff_finish.includes('Finalist'))) {
+        agg.finishes.push({ team: s.team_name, finish: s.playoff_finish });
+      }
+    });
 
-      const rows = Array.from(bySid.values()).map((r) => ({
-        ...r,
-        ppg: r.gp ? +(r.pts / r.gp).toFixed(2) : 0,
-      }));
-      rows.sort((a, b) => {
-        const va = a[col] ?? 0;
-        const vb = b[col] ?? 0;
-        if (typeof va === 'string') return va.localeCompare(vb) * dir;
-        return (va - vb) * dir;
-      });
+    const seasonAge = (sid) => {
+      const yr = parseInt(String(sid).slice(0, 4), 10);
+      return String(sid).endsWith('05') ? (yr - 1980) : (yr - 1979);
+    };
 
-      tableHtml = `
-        <div class="table-wrap">
-          <table class="data-table">
-            <thead>
-              <tr>
-                ${th('season_id', 'Season', false)}
-                ${th('teams_count', 'Teams')}
-                <th>Franchises Played (click to open)</th>
-                ${th('gp', 'Reg GP')}
-                ${th('g', 'G')}
-                ${th('a', 'A')}
-                ${th('pts', 'Pts')}
-                ${th('ppg', 'PPG')}
-                ${th('pim', 'PIM')}
-                <th class="num">PO Box (24+)</th>
-                <th>Titles / Finals</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${rows.map((r) => {
-                const simul = r.teams_count >= 3
-                  ? `<span class="simul-badge triple" title="Played on 3 teams simultaneously">3x</span>`
-                  : r.teams_count === 2
-                    ? `<span class="simul-badge" title="Played on 2 teams simultaneously">2x</span>`
-                    : '';
-                return `<tr class="${r.has_live ? 'highlight-row' : ''}">
-                  <td style="white-space:nowrap"><strong>${esc(r.label)}</strong>${simul}</td>
-                  <td class="num">${r.teams_count}</td>
-                  <td>
-                    <div class="team-pills-wrap">
-                      ${r.teams.map((s) => {
-                        const url = hubTeamUrl(s.dashboard_url, s.is_external, `#season/${s.season_id}`);
-                        return `<a class="mini-team-pill" style="text-decoration:none" href="${esc(url)}" ${s.is_external ? 'target="_blank" rel="noopener noreferrer"' : ''} title="${esc(s.team_name)}: ${s.gp} GP, ${s.g}G ${s.a}A ${s.pts}P">
-                          <span class="team-dot" style="background:${esc(s.badge_color || '#38bdf8')}"></span>${esc(s.team_name)} (${s.gp}GP)
-                        </a>`;
-                      }).join('')}
-                    </div>
-                  </td>
-                  <td class="num"><strong>${r.gp}</strong></td>
-                  <td class="num">${r.g}</td>
-                  <td class="num">${r.a}</td>
-                  <td class="num"><strong style="color:var(--cyan)">${r.pts}</strong></td>
-                  <td class="num">${r.gp ? r.ppg.toFixed(2) : '—'}</td>
-                  <td class="num">${r.pim}</td>
-                  <td class="num" style="font-size:12px;color:var(--text-muted)">${r.po_gp ? `<strong style="color:var(--gold)">${r.po_gp}GP</strong> ${r.po_g}G-${r.po_a}A (${r.po_pts}P)` : '—'}</td>
-                  <td>${r.finishes.length ? r.finishes.map((f) => `<span style="margin-right:4px">${finishBadge(`${f.team.split(' ').slice(-1)[0]}: ${f.finish}`)}</span>`).join('') : (r.has_live ? '<span class="badge badge-w">Live</span>' : '<span style="color:var(--text-dim)">—</span>')}</td>
-                </tr>`;
-              }).join('')}
-            </tbody>
-          </table>
-        </div>
+    const groups = Array.from(bySid.values()).map((r) => ({
+      ...r,
+      age: seasonAge(r.season_id),
+      team_name: r.teams_count === 1 ? r.teams[0].team_name : `${r.teams_count} Teams`,
+      ppg: r.gp ? +(r.pts / r.gp).toFixed(2) : 0,
+    }));
+
+    groups.sort((a, b) => {
+      const va = a[col] ?? '';
+      const vb = b[col] ?? '';
+      if (typeof va === 'string') return va.localeCompare(vb) * dir;
+      return (va - vb) * dir;
+    });
+
+    const multiSids = groups.filter((g) => g.teams_count > 1).map((g) => g.season_id);
+    const allExpanded = multiSids.length > 0 && multiSids.every((sid) => state.tlExpanded.has(sid));
+
+    const bodyHtml = groups.map((r) => {
+      if (r.teams_count === 1) {
+        const s = r.teams[0];
+        const seasonUrl = hubTeamUrl(s.dashboard_url, s.is_external, `#season/${s.season_id}`);
+        return `<tr class="${s.status === 'in_progress' ? 'highlight-row' : ''}">
+          <td style="white-space:nowrap">
+            <a class="link-btn" style="text-decoration:none" href="${esc(seasonUrl)}" ${s.is_external ? 'target="_blank" rel="noopener noreferrer"' : ''}>${esc(s.label)}</a>
+          </td>
+          <td class="num" style="color:var(--text-muted)">${r.age}</td>
+          <td>${teamBadge(s.team_name, s.badge_color)}</td>
+          <td style="font-size:12px;color:var(--text-muted)">${esc(s.division_name || '—')}</td>
+          <td style="color:var(--text-muted)">${esc(s.jersey || '—')}</td>
+          <td class="num">${s.gp_tracked ? s.gp : '<span style="color:var(--text-dim)">—*</span>'}</td>
+          <td class="num">${s.g}</td>
+          <td class="num">${s.a}</td>
+          <td class="num"><strong>${s.pts}</strong></td>
+          <td class="num">${s.gp ? s.ppg.toFixed(2) : '—'}</td>
+          <td class="num">${s.pim}</td>
+          <td class="num" style="font-size:12px;color:var(--text-muted)">${s.po_gp ? `<strong style="color:var(--gold)">${s.po_gp}GP</strong> ${s.po_g}G-${s.po_a}A (${s.po_pts}P)` : '—'}</td>
+          <td style="white-space:nowrap;font-size:12px">${s.team_w != null ? `${s.team_w}-${s.team_l}-${s.team_t}` : '—'}</td>
+          <td>${finishBadge(s.playoff_finish)}</td>
+        </tr>`;
+      }
+
+      const isExp = state.tlExpanded.has(r.season_id);
+      const simul = r.teams_count >= 3
+        ? `<span class="simul-badge triple" title="Played on 3 teams simultaneously — click to expand">3x</span>`
+        : `<span class="simul-badge" title="Played on 2 teams simultaneously — click to expand">2x</span>`;
+
+      const parentRow = `
+        <tr class="clickable tl-parent-row ${isExp ? 'is-expanded' : ''} ${r.has_live ? 'highlight-row' : ''}" data-toggle-sid="${esc(r.season_id)}">
+          <td style="white-space:nowrap">
+            <span class="tl-chevron">${isExp ? '▾' : '▸'}</span><strong>${esc(r.label)}</strong>${simul}
+          </td>
+          <td class="num" style="color:var(--text-muted)">${r.age}</td>
+          <td>
+            <div class="team-pills-wrap">
+              ${r.teams.map((s) => `<span class="mini-team-pill"><span class="team-dot" style="background:${esc(s.badge_color || '#38bdf8')}"></span>${esc(s.team_name.replace(/^The /, ''))}</span>`).join('')}
+            </div>
+          </td>
+          <td style="font-size:12px;color:var(--text-dim)">${isExp ? 'Click to collapse' : 'Click to expand'}</td>
+          <td style="color:var(--text-dim)">—</td>
+          <td class="num"><strong>${r.gp}</strong></td>
+          <td class="num"><strong>${r.g}</strong></td>
+          <td class="num"><strong>${r.a}</strong></td>
+          <td class="num"><strong style="color:var(--cyan)">${r.pts}</strong></td>
+          <td class="num">${r.gp ? r.ppg.toFixed(2) : '—'}</td>
+          <td class="num">${r.pim}</td>
+          <td class="num" style="font-size:12px;color:var(--text-muted)">${r.po_gp ? `<strong style="color:var(--gold)">${r.po_gp}GP</strong> ${r.po_g}G-${r.po_a}A (${r.po_pts}P)` : '—'}</td>
+          <td style="font-size:12px;color:var(--text-dim)">Combined</td>
+          <td>${r.finishes.length ? r.finishes.map((f) => `<span style="margin-right:4px">${finishBadge(`${f.team.split(' ').slice(-1)[0]}: ${f.finish}`)}</span>`).join('') : '<span style="color:var(--text-dim)">—</span>'}</td>
+        </tr>
       `;
-    } else {
-      const rows = state.data.seasons.filter((s) => state.tlTeam === 'all' || s.team_slug === state.tlTeam);
-      rows.sort((a, b) => {
-        const va = a[col] ?? '';
-        const vb = b[col] ?? '';
-        if (typeof va === 'string') return va.localeCompare(vb) * dir;
-        return (va - vb) * dir;
-      });
 
-      tableHtml = `
+      if (!isExp) return parentRow;
+
+      const childRows = r.teams.map((s) => {
+        const seasonUrl = hubTeamUrl(s.dashboard_url, s.is_external, `#season/${s.season_id}`);
+        return `
+          <tr class="tl-child-row" style="--child-accent:${esc(s.badge_color || '#38bdf8')}">
+            <td style="white-space:nowrap;font-size:12px">
+              <a class="link-btn" style="text-decoration:none" href="${esc(seasonUrl)}" ${s.is_external ? 'target="_blank" rel="noopener noreferrer"' : ''}>↳ ${esc(s.label)}</a>
+            </td>
+            <td class="num" style="color:var(--text-dim);font-size:12px">${r.age}</td>
+            <td>
+              <a class="link-btn" style="text-decoration:none" href="${esc(seasonUrl)}" ${s.is_external ? 'target="_blank" rel="noopener noreferrer"' : ''}>
+                ${teamBadge(s.team_name, s.badge_color)}${s.is_external ? ' ↗' : ''}
+              </a>
+            </td>
+            <td style="font-size:12px;color:var(--text-muted)">${esc(s.division_name || '—')}</td>
+            <td style="color:var(--text-muted)">${esc(s.jersey || '—')}</td>
+            <td class="num">${s.gp}</td>
+            <td class="num">${s.g}</td>
+            <td class="num">${s.a}</td>
+            <td class="num"><strong>${s.pts}</strong></td>
+            <td class="num">${s.gp ? s.ppg.toFixed(2) : '—'}</td>
+            <td class="num">${s.pim}</td>
+            <td class="num" style="font-size:12px;color:var(--text-muted)">${s.po_gp ? `<strong style="color:var(--gold)">${s.po_gp}GP</strong> ${s.po_g}G-${s.po_a}A (${s.po_pts}P)` : '—'}</td>
+            <td style="white-space:nowrap;font-size:12px">${s.team_w != null ? `${s.team_w}-${s.team_l}-${s.team_t}` : '—'}</td>
+            <td>${finishBadge(s.playoff_finish)}</td>
+          </tr>
+        `;
+      }).join('');
+
+      return parentRow + childRows;
+    }).join('');
+
+    el.innerHTML = `
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Season-by-Season Career Timeline</h2>
+          <p class="section-sub">${distinctCount} distinct seasons (${state.data.seasons.length} team-seasons) — multi-team seasons (<strong>${tripleCount} triple-duty</strong>, <strong>${doubleCount} double-duty</strong>) are combined by default. Click any <strong>2x / 3x</strong> row to expand each team.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          ${multiSids.length ? `
+            <button class="pill-btn active" id="tl-toggle-all">${allExpanded ? 'Collapse All' : 'Expand All Multi-Team'}</button>
+          ` : ''}
+          <select class="select-input" id="tl-team-filter">
+            <option value="all" ${state.tlTeam === 'all' ? 'selected' : ''}>All 7 Teams (${distinctCount} seasons)</option>
+            ${state.data.teams.map((t) => `<option value="${esc(t.slug)}" ${state.tlTeam === t.slug ? 'selected' : ''}>${esc(t.display_name)} (${t.seasons_played})</option>`).join('')}
+          </select>
+        </div>
+      </div>
+
+      <div class="card">
         <div class="table-wrap">
           <table class="data-table">
             <thead>
               <tr>
                 ${th('season_id', 'Season', false)}
-                ${th('team_name', 'Team', false)}
+                ${th('age', 'Age')}
+                ${th('team_name', 'Team(s)', false)}
                 <th>Division</th>
                 <th>#</th>
                 ${th('gp', 'Reg GP')}
@@ -629,71 +684,21 @@
               </tr>
             </thead>
             <tbody>
-              ${rows.map((s) => {
-                const simul = s.simultaneous_teams >= 3
-                  ? `<span class="simul-badge triple" title="Played on 3 teams simultaneously this season">3x</span>`
-                  : s.simultaneous_teams === 2
-                    ? `<span class="simul-badge" title="Played on 2 teams simultaneously this season">2x</span>`
-                    : '';
-                const seasonUrl = hubTeamUrl(s.dashboard_url, s.is_external, `#season/${s.season_id}`);
-                return `<tr class="${s.status === 'in_progress' ? 'highlight-row' : ''}">
-                  <td style="white-space:nowrap">
-                    <a class="link-btn" style="text-decoration:none" href="${esc(seasonUrl)}" ${s.is_external ? 'target="_blank" rel="noopener noreferrer"' : ''}>${esc(s.label)}</a>${simul}
-                  </td>
-                  <td>${teamBadge(s.team_name, s.badge_color)}</td>
-                  <td style="font-size:12px;color:var(--text-muted)">${esc(s.division_name || '—')}</td>
-                  <td style="color:var(--text-muted)">${esc(s.jersey || '—')}</td>
-                  <td class="num">${s.gp_tracked ? s.gp : '<span title="GP untracked in 2008-09" style="color:var(--text-dim)">—*</span>'}</td>
-                  <td class="num">${s.g}</td>
-                  <td class="num">${s.a}</td>
-                  <td class="num"><strong>${s.pts}</strong></td>
-                  <td class="num">${s.gp ? s.ppg.toFixed(2) : '—'}</td>
-                  <td class="num">${s.pim}</td>
-                  <td class="num" style="font-size:12px;color:var(--text-muted)">${s.po_gp ? `<strong style="color:var(--gold)">${s.po_gp}GP</strong> ${s.po_g}G-${s.po_a}A (${s.po_pts}P)` : '—'}</td>
-                  <td style="white-space:nowrap;font-size:12px">${s.team_w != null ? `${s.team_w}-${s.team_l}-${s.team_t}` : '—'}</td>
-                  <td>${finishBadge(s.playoff_finish)}</td>
-                </tr>`;
-              }).join('')}
+              ${bodyHtml}
             </tbody>
           </table>
         </div>
-      `;
-    }
-
-    el.innerHTML = `
-      <div class="section-head">
-        <div>
-          <h2 class="section-title">Season-by-Season Career Timeline</h2>
-          <p class="section-sub">All ${state.data.seasons.length} team-seasons across ${distinctCount} distinct terms — including <strong>${tripleCount} triple-duty seasons</strong> (3 teams at once!) and <strong>${doubleCount} double-duty seasons</strong>.</p>
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-          <div class="pill-group" id="tl-view-pills">
-            <button class="pill-btn ${!isCombined ? 'active' : ''}" data-v="by_team">By Team (${state.data.seasons.length})</button>
-            <button class="pill-btn ${isCombined ? 'active' : ''}" data-v="combined">Combined by Season (${distinctCount})</button>
-          </div>
-          ${!isCombined ? `
-            <select class="select-input" id="tl-team-filter">
-              <option value="all" ${state.tlTeam === 'all' ? 'selected' : ''}>All 7 Teams (${state.data.seasons.length} seasons)</option>
-              ${state.data.teams.map((t) => `<option value="${esc(t.slug)}" ${state.tlTeam === t.slug ? 'selected' : ''}>${esc(t.display_name)} (${t.seasons_played})</option>`).join('')}
-            </select>
-          ` : ''}
-        </div>
-      </div>
-
-      <div class="card">
-        ${tableHtml}
       </div>
     `;
 
-    el.querySelectorAll('#tl-view-pills .pill-btn').forEach((b) => {
-      b.addEventListener('click', () => {
-        state.tlView = b.dataset.v;
-        if (state.tlSort.col === 'team_name' || state.tlSort.col === 'teams_count') {
-          state.tlSort = { col: 'season_id', dir: 'desc' };
-        }
+    const toggleAllBtn = document.getElementById('tl-toggle-all');
+    if (toggleAllBtn) {
+      toggleAllBtn.addEventListener('click', () => {
+        if (allExpanded) state.tlExpanded.clear();
+        else multiSids.forEach((sid) => state.tlExpanded.add(sid));
         renderTimeline();
       });
-    });
+    }
     const tf = document.getElementById('tl-team-filter');
     if (tf) {
       tf.addEventListener('change', (e) => {
@@ -701,6 +706,14 @@
         renderTimeline();
       });
     }
+    el.querySelectorAll('tr[data-toggle-sid]').forEach((tr) => {
+      tr.addEventListener('click', () => {
+        const sid = tr.dataset.toggleSid;
+        if (state.tlExpanded.has(sid)) state.tlExpanded.delete(sid);
+        else state.tlExpanded.add(sid);
+        renderTimeline();
+      });
+    });
     el.querySelectorAll('[data-tl-sort]').forEach((h) => {
       h.addEventListener('click', () => {
         const k = h.dataset.tlSort;
@@ -991,17 +1004,44 @@
       </div>
 
       <div class="card">
-        <h3 class="card-title">Regular Season Career Milestones Timeline</h3>
+        <h3 class="card-title">Regular Season Career Milestones Timeline <small>Click any milestone to open its game box score</small></h3>
         <div class="milestone-list">
-          ${milestones.map((m) => `
-            <div class="milestone-item" style="--ms-color:${esc(m.badge_color || '#38bdf8')}">
-              <div class="ms-date">${esc(m.date_iso)}</div>
-              <div>
-                <div class="ms-title">${esc(m.milestone)}</div>
-                <div class="ms-detail">${esc(m.detail)}</div>
+          ${milestones.map((m) => {
+            if (m.game_id) {
+              return `
+                <div class="milestone-item clickable" role="button" tabindex="0" style="--ms-color:${esc(m.badge_color || '#38bdf8')}" data-open-cgame="${esc(m.team_slug)}:${esc(m.season_id)}:${m.game_id}:${esc(m.game_type || 'R')}">
+                  <div class="ms-date">${esc(m.date_iso)}</div>
+                  <div class="ms-body">
+                    <div class="ms-title">${esc(m.milestone)}</div>
+                    <div class="ms-detail">${esc(m.detail)}</div>
+                  </div>
+                  <span class="ms-cta">Box Score &rarr;</span>
+                </div>
+              `;
+            }
+            if (m.season_id) {
+              const sUrl = hubTeamUrl(m.dashboard_url || 'beginner/', !!m.is_external, `#season/${m.season_id}`);
+              return `
+                <a class="milestone-item clickable" style="--ms-color:${esc(m.badge_color || '#38bdf8')}" href="${esc(sUrl)}" ${m.is_external ? 'target="_blank" rel="noopener noreferrer"' : ''}>
+                  <div class="ms-date">${esc(m.date_iso)}</div>
+                  <div class="ms-body">
+                    <div class="ms-title">${esc(m.milestone)}</div>
+                    <div class="ms-detail">${esc(m.detail)}</div>
+                  </div>
+                  <span class="ms-cta">Season &rarr;</span>
+                </a>
+              `;
+            }
+            return `
+              <div class="milestone-item" style="--ms-color:${esc(m.badge_color || '#38bdf8')}">
+                <div class="ms-date">${esc(m.date_iso)}</div>
+                <div class="ms-body">
+                  <div class="ms-title">${esc(m.milestone)}</div>
+                  <div class="ms-detail">${esc(m.detail)}</div>
+                </div>
               </div>
-            </div>
-          `).join('')}
+            `;
+          }).join('')}
         </div>
       </div>
     `;
@@ -1020,11 +1060,20 @@
         if (st) openStreakModal(st, kind === 'pts' ? 'Point Streak' : 'Goal-Scoring Streak', mode);
       });
     });
-    el.querySelectorAll('tr[data-open-cgame]').forEach((tr) => {
-      tr.addEventListener('click', () => {
-        const [ts, sid, gid, gt] = tr.dataset.openCgame.split(':');
+    el.querySelectorAll('[data-open-cgame]').forEach((node) => {
+      const openIt = () => {
+        const [ts, sid, gid, gt] = node.dataset.openCgame.split(':');
         openGameBoxScoreModal(ts, sid, parseInt(gid, 10), gt);
-      });
+      };
+      node.addEventListener('click', openIt);
+      if (node.getAttribute('role') === 'button') {
+        node.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openIt();
+          }
+        });
+      }
     });
     applyStickyColumns(el);
   }

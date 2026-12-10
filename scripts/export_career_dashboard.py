@@ -477,11 +477,18 @@ def main():
     # 2008-09 Old Knights had 3 official assists not itemized per game on the 2008-09 box scores
     knights_pts_offset = max(0, reg_pts - sum(g["pts"] for g in games_reg))
     if knights_pts_offset > 0:
+        knights_info = teams_by_slug.get("knights", {})
         milestones.append({
             "milestone": "First Hockey Season & First Points",
             "detail": f"Old Knights (Winter 2008-09) — 7 GP, 0G, {knights_pts_offset}A, {knights_pts_offset} Pts",
             "date_iso": "2009-02-23",
             "team_name": "Old Knights",
+            "team_slug": "knights",
+            "season_id": "200809",
+            "game_id": None,
+            "game_type": "R",
+            "dashboard_url": knights_info.get("dashboard_url", "beginner/"),
+            "is_external": knights_info.get("is_external", 0),
             "badge_color": "#f59e0b",
         })
     cum_gp = cum_g = 0
@@ -496,6 +503,7 @@ def main():
         cum_gp += 1
         cum_g += gm["g"]
         cum_pts += gm["pts"]
+        gt_code = "P" if gm["game_type"] == "playoff" else "R"
         for tg in gp_targets:
             if prev_gp < tg <= cum_gp and tg not in hit_gp:
                 hit_gp.add(tg)
@@ -504,6 +512,10 @@ def main():
                     "detail": f"{gm['team_name']} vs {gm['opponent_name']} ({gm['team_score']}-{gm['opp_score']} {gm['result']})",
                     "date_iso": gm["date_iso"] or "",
                     "team_name": gm["team_name"],
+                    "team_slug": gm["team_slug"],
+                    "season_id": gm["season_id"],
+                    "game_id": gm["game_id"],
+                    "game_type": gt_code,
                     "badge_color": gm["badge_color"],
                 })
         for tg in g_targets:
@@ -514,6 +526,10 @@ def main():
                     "detail": f"{gm['team_name']} vs {gm['opponent_name']} ({gm['g']}G {gm['a']}A in {gm['team_score']}-{gm['opp_score']} {gm['result']})",
                     "date_iso": gm["date_iso"] or "",
                     "team_name": gm["team_name"],
+                    "team_slug": gm["team_slug"],
+                    "season_id": gm["season_id"],
+                    "game_id": gm["game_id"],
+                    "game_type": gt_code,
                     "badge_color": gm["badge_color"],
                 })
         for tp in pts_targets:
@@ -524,6 +540,10 @@ def main():
                     "detail": f"{gm['team_name']} vs {gm['opponent_name']} ({gm['g']}G {gm['a']}A in {gm['team_score']}-{gm['opp_score']} {gm['result']})",
                     "date_iso": gm["date_iso"] or "",
                     "team_name": gm["team_name"],
+                    "team_slug": gm["team_slug"],
+                    "season_id": gm["season_id"],
+                    "game_id": gm["game_id"],
+                    "game_type": gt_code,
                     "badge_color": gm["badge_color"],
                 })
     milestones.sort(key=lambda x: x["date_iso"] or "")
