@@ -100,7 +100,7 @@
 
   const finishBadge = (finish) => {
     if (!finish || finish === '—') return '<span class="badge badge-muted">—</span>';
-    if (finish.includes('Champs') || finish === 'Champions') return `<span class="badge badge-gold">🏆 ${esc(finish)}</span>`;
+    if (finish.includes('Champ')) return `<span class="badge badge-gold">🏆 ${esc(finish)}</span>`;
     if (finish.includes('Finalist')) return `<span class="badge badge-blue">🥈 ${esc(finish)}</span>`;
     if (finish === 'In Progress') return `<span class="badge badge-w">Live</span>`;
     return `<span class="badge badge-muted">${esc(finish)}</span>`;

@@ -55,7 +55,7 @@
 
   const finishBadge = (finish) => {
     if (!finish || finish === '—') return '<span class="badge badge-muted">—</span>';
-    if (finish.includes('Champs') || finish === 'Champions') return `<span class="badge badge-gold">🏆 ${esc(finish)}</span>`;
+    if (finish.includes('Champ')) return `<span class="badge badge-gold">🏆 ${esc(finish)}</span>`;
     if (finish.includes('Finalist')) return `<span class="badge badge-blue">🥈 ${esc(finish)}</span>`;
     if (finish === 'In Progress') return `<span class="badge badge-w">Live</span>`;
     return `<span class="badge badge-muted">${esc(finish)}</span>`;
@@ -531,7 +531,7 @@
       agg.po_a += s.po_a || 0;
       agg.po_pts += s.po_pts || 0;
       if (s.status === 'in_progress') agg.has_live = true;
-      if (s.playoff_finish && (s.playoff_finish.includes('Champs') || s.playoff_finish === 'Champions' || s.playoff_finish.includes('Finalist'))) {
+      if (s.playoff_finish && (s.playoff_finish.includes('Champ') || s.playoff_finish.includes('Finalist'))) {
         agg.finishes.push({ team: s.team_name, finish: s.playoff_finish });
       }
     });
