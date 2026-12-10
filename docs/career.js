@@ -30,6 +30,15 @@
     logSearch: '',
     logSort: { col: 'd', dir: 'desc' },
     logLimit: 100,
+    bevCareer: null,
+    bevBoxScores: null,
+    bevView: 'career',          // 'career' | 'h2h'
+    bevLogTab: 'games',         // 'games' | 'goals' | 'penalties'
+    bevTeam: 'all',
+    bevSeason: 'all',
+    bevSearch: '',
+    bevVsLowellOnly: false,
+    bevSort: { col: 'd', dir: 'desc' },
   };
 
   // ---- Utilities ----
@@ -1630,13 +1639,584 @@
   }
 
   // =========================================================================
-  // TAB 8: LOWELL VS. BEVERLY TANG (HEAD-TO-HEAD)
+  // TAB 8: LOWELL & BEVERLY TANG (BEVERLY'S FULL CAREER + HEAD-TO-HEAD)
   // =========================================================================
-  function renderBeverly() {
+  async function ensureBeverlyCareer() {
+    if (state.bevCareer) return state.bevCareer;
+    try {
+      const res = await fetch('data/beverly_career.json', { cache: 'no-cache' });
+      if (!res.ok) return null;
+      state.bevCareer = await res.json();
+      return state.bevCareer;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  async function ensureBeverlyBoxScores() {
+    if (state.bevBoxScores) return state.bevBoxScores;
+    try {
+      const res = await fetch('data/beverly_boxscores.json', { cache: 'no-cache' });
+      if (!res.ok) return null;
+      state.bevBoxScores = await res.json();
+      return state.bevBoxScores;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  function openBeverlyPlayoffModal(s) {
+    const games = s.playoff_games || [];
+    showModal(
+      `
+        <h3 class="modal-title">${esc(s.team_name)} — ${esc(s.label)} Playoffs</h3>
+        <p class="modal-sub">${esc(s.division_name)} • Final Result: ${esc(s.playoff_finish)} • Playoff Record: ${s.po_w}-${s.po_l}${s.po_otl ? `-${s.po_otl}` : s.po_t ? `-${s.po_t}` : ''}</p>
+      `,
+      `
+        ${games.length ? `
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Stage</th><th>Date</th><th>Home</th><th class="num">Score</th><th>Away</th><th class="center">Res</th></tr></thead>
+              <tbody>
+                ${games.map((g) => `
+                  <tr>
+                    <td><strong>${esc(g.stage)}</strong></td>
+                    <td style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${esc(g.date)}</td>
+                    <td>${g.home === s.team_name ? `<strong>${esc(g.home)}</strong>` : esc(g.home)}</td>
+                    <td class="num" style="white-space:nowrap"><strong>${g.home_score}–${g.away_score}</strong>${g.is_ot ? ' <span class="badge badge-muted">OT</span>' : ''}</td>
+                    <td>${g.away === s.team_name ? `<strong>${esc(g.away)}</strong>` : esc(g.away)}</td>
+                    <td class="center">${resultBadge(g.res)}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        ` : '<p style="color:var(--text-muted)">No playoff games were held for this division.</p>'}
+        <p style="margin:12px 0 0;font-size:12px;color:var(--text-muted)">Note: True North Hockey historical archives (pre-2024) record playoff game scores and bracket finishes without individual playoff skater box scores.</p>
+      `
+    );
+  }
+
+  async function openBeverlyBoxScoreModal(bsKey) {
+    const g = state.bevCareer && state.bevCareer.logs.games.find((x) => x.key === bsKey);
+    const titleBase = g
+      ? `<h3 class="modal-title">${esc(g.tn)} ${g.ha === 'H' ? 'vs.' : '@'} ${esc(g.opp)} (${esc(g.sc)})</h3>
+         <p class="modal-sub">${esc(g.d)} ${esc(g.tm)} • ${esc(g.sl)} • ${esc(g.rk)}</p>`
+      : '<h3 class="modal-title">Game Box Score</h3>';
+
+    showModal(titleBase, '<div class="loading-box" style="padding:36px"><div class="spinner"></div><p>Loading official box score...</p></div>');
+
+    const map = await ensureBeverlyBoxScores();
+    const bs = map && map[bsKey];
+    if (!bs) {
+      showModal(titleBase, '<p style="color:var(--text-muted)">Box score could not be loaded.</p>');
+      return;
+    }
+
+    const bevGoalie = bs.is_bev_home ? bs.home_goalie : bs.away_goalie;
+    const oppGoalie = bs.is_bev_home ? bs.away_goalie : bs.home_goalie;
+
+    const renderRoster = (teamName, roster, goalie) => `
+      <div class="card" style="background:var(--bg-card)">
+        <h4 style="margin:0 0 6px">${esc(teamName)}</h4>
+        <div style="font-size:12px;color:var(--text-muted);margin-bottom:8px">Goalie: <strong style="color:var(--text)">${esc(goalie || '—')}</strong></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th>#</th><th>Player</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th><th class="num">PIM</th></tr></thead>
+            <tbody>
+              ${roster.length ? roster.map((p) => {
+                const low = (p.player_name || '').toLowerCase();
+                const isBev = low === 'beverly tang';
+                const isLowell = low === 'lowell selorio';
+                return `
+                  <tr class="${isBev ? 'highlight-pink' : isLowell ? 'highlight-row' : ''}">
+                    <td style="color:var(--text-muted)">${esc(p.jersey || '—')}</td>
+                    <td>${isBev || isLowell ? `<strong>${esc(p.player_name)}</strong>` : esc(p.player_name)}</td>
+                    <td class="num">${p.g}</td>
+                    <td class="num">${p.a}</td>
+                    <td class="num"><strong>${p.pts}</strong></td>
+                    <td class="num">${p.pim || '—'}</td>
+                  </tr>
+                `;
+              }).join('') : '<tr><td colspan="6" style="color:var(--text-dim)">No roster recorded.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+
+    const scoringAll = [
+      ...(bs.home_scoring || []).map((s) => ({ ...s, team: bs.home_team })),
+      ...(bs.away_scoring || []).map((s) => ({ ...s, team: bs.away_team })),
+    ].sort((a, b) => (parseInt(a.period, 10) || 0) - (parseInt(b.period, 10) || 0));
+
+    const pensAll = [
+      ...(bs.home_penalties || []).map((p) => ({ ...p, team: bs.home_team })),
+      ...(bs.away_penalties || []).map((p) => ({ ...p, team: bs.away_team })),
+    ].sort((a, b) => (parseInt(a.period, 10) || 0) - (parseInt(b.period, 10) || 0));
+
+    showModal(
+      `
+        <h3 class="modal-title">${esc(bs.away_team)} @ ${esc(bs.home_team)} — Final ${bs.away_score}–${bs.home_score}</h3>
+        <p class="modal-sub">${esc(bs.date_iso)} ${esc(bs.time_raw)} • ${esc(bs.season_label)} • ${esc(bs.rink)}</p>
+      `,
+      `
+        ${g ? `
+          <div class="grid grid-4 mb-16">
+            <div class="kpi-card pink"><div class="kpi-label">Beverly's Line</div><div class="kpi-value">${g.g}G ${g.a}A (${g.p}P)</div><div class="kpi-detail">#${esc(g.j)} • ${esc(g.tn)}</div></div>
+            <div class="kpi-card"><div class="kpi-label">Game Result</div><div class="kpi-value">${esc(g.sc)} ${g.res}</div><div class="kpi-detail">${g.ha === 'H' ? 'Home' : 'Away'} vs ${esc(g.opp)}</div></div>
+            <div class="kpi-card"><div class="kpi-label">Beverly's PIM</div><div class="kpi-value">${g.pim}</div><div class="kpi-detail">${g.pim === 0 ? 'Clean game' : 'Penalty minutes'}</div></div>
+            <div class="kpi-card"><div class="kpi-label">Opposing Goalie</div><div class="kpi-value" style="font-size:18px">${esc(oppGoalie || '—')}</div><div class="kpi-detail">Team G: ${esc(bevGoalie || '—')}</div></div>
+          </div>
+        ` : ''}
+
+        <div class="grid grid-2 mb-16">
+          ${renderRoster(`${bs.away_team} (Away)`, bs.away_roster || [], bs.away_goalie)}
+          ${renderRoster(`${bs.home_team} (Home)`, bs.home_roster || [], bs.home_goalie)}
+        </div>
+
+        ${scoringAll.length ? `
+          <div class="card mb-16" style="background:var(--bg-card)">
+            <h4 style="margin:0 0 8px">Scoring Summary (${scoringAll.length})</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Per</th><th>Time</th><th>Team</th><th>Goal Scorer</th><th>Assists</th></tr></thead>
+                <tbody>
+                  ${scoringAll.map((s) => {
+                    const isBevEv = [s.scorer_name, s.assist1_name, s.assist2_name].some((n) => (n || '').toLowerCase() === 'beverly tang');
+                    const isLowellEv = [s.scorer_name, s.assist1_name, s.assist2_name].some((n) => (n || '').toLowerCase() === 'lowell selorio');
+                    return `
+                      <tr class="${isBevEv ? 'highlight-pink' : isLowellEv ? 'highlight-row' : ''}">
+                        <td>${s.period ? `P${esc(s.period)}` : '—'}</td>
+                        <td>${esc(s.time_remaining || '—')}</td>
+                        <td>${esc(s.team)}</td>
+                        <td><strong>${esc(s.scorer_name || `#${s.scorer_jersey}`)}</strong></td>
+                        <td style="color:var(--text-muted)">${[s.assist1_name, s.assist2_name].filter(Boolean).map(esc).join(', ') || 'Unassisted'}</td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ` : ''}
+
+        ${pensAll.length ? `
+          <div class="card" style="background:var(--bg-card)">
+            <h4 style="margin:0 0 8px;color:var(--gold)">Penalties (${pensAll.length})</h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Per</th><th>Time</th><th>Team</th><th>Player</th><th class="num">PIM</th><th>Infraction</th></tr></thead>
+                <tbody>
+                  ${pensAll.map((p) => {
+                    const low = (p.player_name || '').toLowerCase();
+                    const isBev = low === 'beverly tang';
+                    const isLowell = low === 'lowell selorio';
+                    return `
+                      <tr class="${isBev ? 'highlight-pink' : isLowell ? 'highlight-row' : ''}">
+                        <td>${p.period ? `P${esc(p.period)}` : '—'}</td>
+                        <td>${esc(p.time_remaining || '—')}</td>
+                        <td>${esc(p.team)}</td>
+                        <td>${esc(p.player_name || `#${p.player_jersey}`)}</td>
+                        <td class="num">${p.pim}</td>
+                        <td>${esc(p.infraction)}</td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ` : ''}
+      `
+    );
+  }
+
+  async function renderBeverly() {
     const el = document.getElementById('tab-beverly');
     const bv = state.data.vs_beverly;
+
+    if (state.bevView === 'career' && !state.bevCareer) {
+      el.innerHTML = '<div class="loading-box" style="padding:48px"><div class="spinner"></div><p>Loading Beverly Tang\'s full career stats and game logs...</p></div>';
+      await ensureBeverlyCareer();
+      if (state.activeTab !== 'beverly') return;
+    }
+
+    const bc = state.bevCareer;
+    const switcherHtml = `
+      <div class="pill-group" id="bev-view-pills">
+        <button class="pill-btn ${state.bevView === 'career' ? 'active' : ''}" data-bv="career">Beverly's Career${bc ? ` (${bc.overview.gp} GP)` : ''}</button>
+        <button class="pill-btn ${state.bevView === 'h2h' ? 'active' : ''}" data-bv="h2h">Lowell vs. Beverly (${bv ? bv.gp : 0} GP)</button>
+      </div>
+    `;
+
+    if (state.bevView === 'career') {
+      if (!bc) {
+        el.innerHTML = `<div class="section-head"><div><h2 class="section-title">Beverly Tang — Career Stats</h2></div>${switcherHtml}</div><div class="card"><p style="color:var(--text-muted)">Could not load Beverly Tang career archive.</p></div>`;
+        el.querySelectorAll('#bev-view-pills .pill-btn').forEach((b) => b.addEventListener('click', () => { state.bevView = b.dataset.bv; renderBeverly(); }));
+        return;
+      }
+
+      const ov = bc.overview;
+      const seasons = bc.seasons;
+      const teams = bc.teams;
+      const q = state.bevSearch.trim().toLowerCase();
+
+      const distinctSids = [];
+      const seenSid = new Set();
+      seasons.forEach((s) => {
+        if (!seenSid.has(s.season_id)) {
+          seenSid.add(s.season_id);
+          distinctSids.push({ id: s.season_id, label: s.label });
+        }
+      });
+
+      let logContentHtml = '';
+      if (state.bevLogTab === 'games') {
+        let rows = bc.logs.games.filter((g) => {
+          if (state.bevTeam !== 'all' && g.tn !== state.bevTeam) return false;
+          if (state.bevSeason !== 'all' && g.sid !== state.bevSeason) return false;
+          if (state.bevVsLowellOnly && !g.vs_lowell) return false;
+          if (q && !`${g.tn} ${g.opp} ${g.rk} ${g.og} ${g.sl} ${g.d}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        const col = state.bevSort.col;
+        const dir = state.bevSort.dir === 'asc' ? 1 : -1;
+        rows.sort((a, b) => {
+          const va = a[col] ?? '';
+          const vb = b[col] ?? '';
+          if (typeof va === 'string') return va.localeCompare(vb) * dir;
+          return (va - vb) * dir;
+        });
+
+        const fW = rows.filter((x) => x.res === 'W').length;
+        const fL = rows.filter((x) => x.res === 'L').length;
+        const fT = rows.filter((x) => x.res === 'T').length;
+        const fG = rows.reduce((s, x) => s + x.g, 0);
+        const fA = rows.reduce((s, x) => s + x.a, 0);
+        const fP = rows.reduce((s, x) => s + x.p, 0);
+        const fPim = rows.reduce((s, x) => s + x.pim, 0);
+
+        const th = (key, label, isNum = true) => {
+          const cls = [isNum ? 'num' : '', 'sortable', state.bevSort.col === key ? `sort-${state.bevSort.dir}` : ''].join(' ');
+          return `<th class="${cls}" data-bev-sort="${key}">${label}</th>`;
+        };
+
+        logContentHtml = `
+          <div style="font-size:12px;color:var(--text-muted);margin-bottom:10px">
+            Showing <strong style="color:var(--text)">${rows.length}</strong> games —
+            Record: <strong style="color:var(--text)">${fW}-${fL}-${fT}</strong> •
+            Line: <strong style="color:#f472b6">${fG}G ${fA}A (${fP} Pts)</strong> •
+            PIM: <strong style="color:var(--text)">${fPim}</strong> •
+            <em>Click any row for official box score</em>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  ${th('d', 'Date', false)}
+                  ${th('tn', 'Team', false)}
+                  <th>Season</th>
+                  <th>H/A</th>
+                  ${th('opp', 'Opponent', false)}
+                  <th class="num">Score</th>
+                  <th class="center">Res</th>
+                  ${th('g', 'G')}
+                  ${th('a', 'A')}
+                  ${th('p', 'Pts')}
+                  ${th('pim', 'PIM')}
+                  <th>Opp Goalie</th>
+                  <th>Rink</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${rows.length ? rows.map((g) => `
+                  <tr class="clickable ${g.vs_lowell ? 'highlight-pink' : ''}" data-open-bgame="${esc(g.key)}">
+                    <td style="white-space:nowrap;font-size:12px">${esc(g.d)}</td>
+                    <td>${teamBadge(g.tn, g.bc)}</td>
+                    <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(g.sl)}</td>
+                    <td>${g.ha === 'H' ? '<span class="badge badge-blue">H</span>' : '<span class="badge badge-muted">A</span>'}</td>
+                    <td><strong>${esc(g.opp)}</strong>${g.vs_lowell ? ' <span class="badge" style="background:rgba(236,72,153,0.22);color:#f9a8d4;border:1px solid rgba(244,114,182,0.45)">vs Lowell</span>' : ''}</td>
+                    <td class="num" style="white-space:nowrap">${esc(g.sc)}</td>
+                    <td class="center">${resultBadge(g.res)}</td>
+                    <td class="num"><strong style="color:${g.g > 0 ? '#34d399' : 'inherit'}">${g.g}</strong></td>
+                    <td class="num">${g.a}</td>
+                    <td class="num"><strong style="color:${g.p > 0 ? '#f472b6' : 'inherit'}">${g.p}</strong></td>
+                    <td class="num">${g.pim || '—'}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(g.og || '—')}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="13" style="color:var(--text-dim)">No games match these filters.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else if (state.bevLogTab === 'goals') {
+        const rows = bc.logs.goals.filter((gl) => {
+          if (state.bevTeam !== 'all' && gl.tn !== state.bevTeam) return false;
+          if (state.bevSeason !== 'all' && gl.sid !== state.bevSeason) return false;
+          if (state.bevVsLowellOnly && !gl.vs_lowell) return false;
+          if (q && !`${gl.tn} ${gl.opp} ${gl.a1} ${gl.a2} ${gl.sl} ${gl.d}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        logContentHtml = `
+          <div style="font-size:12px;color:var(--text-muted);margin-bottom:10px">
+            Showing <strong style="color:var(--text)">${rows.length}</strong> career goals — <em>Click any row for official box score</em>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Goal #</th><th>Date</th><th>Team</th><th>Season</th><th>Opponent</th><th>Per / Time</th><th>Assists</th><th class="num">Score</th><th class="center">Res</th></tr>
+              </thead>
+              <tbody>
+                ${rows.length ? rows.map((gl) => `
+                  <tr class="clickable" data-open-bgame="${esc(gl.key)}">
+                    <td><strong style="color:#f472b6">${esc(gl.n)}</strong></td>
+                    <td style="white-space:nowrap;font-size:12px">${esc(gl.d)}</td>
+                    <td>${teamBadge(gl.tn, gl.bc)}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(gl.sl)}</td>
+                    <td><strong>${esc(gl.opp)}</strong></td>
+                    <td style="white-space:nowrap;font-size:12px">${gl.per ? `P${esc(gl.per)}` : '—'} ${esc(gl.tm)}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${[gl.a1, gl.a2].filter(Boolean).map(esc).join(', ') || 'Unassisted'}</td>
+                    <td class="num" style="white-space:nowrap">${esc(gl.sc)}</td>
+                    <td class="center">${resultBadge(gl.res)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="9" style="color:var(--text-dim)">No goals match these filters.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        `;
+      } else {
+        const rows = bc.logs.penalties.filter((pn) => {
+          if (state.bevTeam !== 'all' && pn.tn !== state.bevTeam) return false;
+          if (state.bevSeason !== 'all' && pn.sid !== state.bevSeason) return false;
+          if (state.bevVsLowellOnly && !pn.vs_lowell) return false;
+          if (q && !`${pn.tn} ${pn.opp} ${pn.inf} ${pn.sl} ${pn.d}`.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        logContentHtml = rows.length ? `
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Date</th><th>Team</th><th>Season</th><th>Opponent</th><th>Per / Time</th><th>Infraction</th><th class="num">PIM</th></tr>
+              </thead>
+              <tbody>
+                ${rows.map((pn) => `
+                  <tr class="clickable" data-open-bgame="${esc(pn.key)}">
+                    <td style="white-space:nowrap;font-size:12px">${esc(pn.d)}</td>
+                    <td>${teamBadge(pn.tn, pn.bc)}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(pn.sl)}</td>
+                    <td><strong>${esc(pn.opp)}</strong></td>
+                    <td style="white-space:nowrap;font-size:12px">${pn.per ? `P${esc(pn.per)}` : '—'} ${esc(pn.tm)}</td>
+                    <td>${esc(pn.inf)}</td>
+                    <td class="num"><strong style="color:var(--gold)">${pn.pim}</strong></td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        ` : `
+          <div class="note-bar" style="padding:16px;text-align:center;border-color:rgba(244,114,182,0.35);background:rgba(236,72,153,0.08)">
+            <strong style="color:#f9a8d4;font-size:14px">Lady Byng Clean Sheet — 0 Career Penalty Minutes!</strong>
+            <div style="margin-top:4px;color:var(--text-muted)">Beverly Tang played all <strong>${ov.gp} career games</strong> across 5 teams without taking a single penalty.</div>
+          </div>
+        `;
+      }
+
+      el.innerHTML = `
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">Beverly Tang — Career Stats &amp; Logs</h2>
+            <p class="section-sub">${esc(bc.player.league)} • ${esc(bc.player.span)} • #${esc(bc.player.jerseys.join(' / #'))} • ${ov.teams_count} Teams • ${ov.team_seasons_count} Team-Seasons</p>
+          </div>
+          ${switcherHtml}
+        </div>
+
+        <div class="grid grid-4 mb-24">
+          <div class="kpi-card pink">
+            <div class="kpi-label">Career Regular Season</div>
+            <div class="kpi-value">${ov.gp} GP</div>
+            <div class="kpi-detail">${esc(bc.player.first_date)} → ${esc(bc.player.last_date)}</div>
+          </div>
+          <div class="kpi-card green">
+            <div class="kpi-label">Career Scoring</div>
+            <div class="kpi-value">${ov.pts} Pts</div>
+            <div class="kpi-detail">${ov.g}G • ${ov.a}A • ${ov.ppg.toFixed(2)} PPG • ${ov.multi_pt_games} multi-pt games</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Career W-L-T (Games Played)</div>
+            <div class="kpi-value">${ov.w}-${ov.l}-${ov.t}</div>
+            <div class="kpi-detail">${ov.pts_pct}% Pts% • ${ov.win_pct}% Win% • GF ${ov.gf}–GA ${ov.ga}</div>
+          </div>
+          <div class="kpi-card gold">
+            <div class="kpi-label">Playoffs &amp; Discipline</div>
+            <div class="kpi-value">${ov.pim} PIM</div>
+            <div class="kpi-detail">${ov.championships_count} Title (Snowbirds) • 2 Semi-Finals • 0 Career PIM</div>
+          </div>
+        </div>
+
+        <div class="card mb-24">
+          <h3 class="card-title">Season-by-Season Career &amp; Playoff Results <small>Click any season with playoffs to view playoff game scores</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Season</th><th>Team</th><th>Division</th><th>#</th>
+                  <th class="num">GP</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th>
+                  <th class="num">PPG</th><th class="num">PIM</th>
+                  <th class="num">Bev W-L-T</th><th class="num">Pts%</th>
+                  <th class="num">Team Reg</th><th class="num">PO Rec</th><th>Playoff Result</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${seasons.map((s, idx) => `
+                  <tr class="${s.playoff_games && s.playoff_games.length ? 'clickable' : ''}" ${s.playoff_games && s.playoff_games.length ? `data-bev-po="${idx}"` : ''}>
+                    <td style="white-space:nowrap"><strong>${esc(s.label)}</strong></td>
+                    <td>${teamBadge(s.team_name, s.badge_color)}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(s.division_name)}</td>
+                    <td style="color:var(--text-muted)">${esc(s.jersey || '—')}</td>
+                    <td class="num">${s.gp}</td>
+                    <td class="num">${s.g}</td>
+                    <td class="num">${s.a}</td>
+                    <td class="num"><strong style="color:#f472b6">${s.pts}</strong></td>
+                    <td class="num">${s.ppg.toFixed(2)}</td>
+                    <td class="num">${s.pim}</td>
+                    <td class="num" style="white-space:nowrap"><strong>${s.w}-${s.l}-${s.t}</strong></td>
+                    <td class="num">${s.pts_pct}%</td>
+                    <td class="num" style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${s.team_w != null ? `${s.team_w}-${s.team_l}-${s.team_t}${s.standing_pos ? ` (#${s.standing_pos}/${s.division_teams})` : ''}` : '—'}</td>
+                    <td class="num" style="white-space:nowrap;font-size:12px;color:var(--text-muted)">${s.playoff_games && s.playoff_games.length ? `${s.po_w}-${s.po_l}${s.po_otl ? `-${s.po_otl}` : s.po_t ? `-${s.po_t}` : ''}` : '—'}</td>
+                    <td>${finishBadge(s.playoff_finish)}</td>
+                  </tr>
+                `).join('')}
+                <tr class="highlight-pink">
+                  <td><strong>CAREER TOTAL</strong></td>
+                  <td style="font-size:12px">${ov.teams_count} Teams • ${ov.distinct_seasons_count} Seasons</td>
+                  <td></td>
+                  <td></td>
+                  <td class="num"><strong>${ov.gp}</strong></td>
+                  <td class="num"><strong>${ov.g}</strong></td>
+                  <td class="num"><strong>${ov.a}</strong></td>
+                  <td class="num"><strong>${ov.pts}</strong></td>
+                  <td class="num"><strong>${ov.ppg.toFixed(2)}</strong></td>
+                  <td class="num"><strong>${ov.pim}</strong></td>
+                  <td class="num" style="white-space:nowrap"><strong>${ov.w}-${ov.l}-${ov.t}</strong></td>
+                  <td class="num"><strong>${ov.pts_pct}%</strong></td>
+                  <td></td>
+                  <td></td>
+                  <td><span class="badge badge-gold">🏆 1 Title</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card mb-24">
+          <h3 class="card-title">Summary by Team</h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Team</th><th>Seasons</th><th class="num">GP</th><th class="num">G</th><th class="num">A</th>
+                  <th class="num">Pts</th><th class="num">PPG</th><th class="num">PIM</th>
+                  <th class="num">W-L-T</th><th class="num">Pts%</th><th>Playoff Finishes</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${teams.map((t) => `
+                  <tr>
+                    <td>${teamBadge(t.team_name, t.badge_color)}</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(t.seasons.join(', '))}</td>
+                    <td class="num"><strong>${t.gp}</strong></td>
+                    <td class="num">${t.g}</td>
+                    <td class="num">${t.a}</td>
+                    <td class="num"><strong style="color:#f472b6">${t.pts}</strong></td>
+                    <td class="num">${t.ppg.toFixed(2)}</td>
+                    <td class="num">${t.pim}</td>
+                    <td class="num" style="white-space:nowrap">${t.w}-${t.l}-${t.t}</td>
+                    <td class="num">${t.pts_pct}%</td>
+                    <td style="font-size:12px;color:var(--text-muted)">${esc(t.finishes.join(' • '))}</td>
+                  </tr>
+                `).join('')}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="controls-bar">
+            <div class="pill-group" id="bev-log-pills">
+              <button class="pill-btn ${state.bevLogTab === 'games' ? 'active' : ''}" data-blt="games">Game Log (${bc.logs.games.length})</button>
+              <button class="pill-btn ${state.bevLogTab === 'goals' ? 'active' : ''}" data-blt="goals">Goal Log (${bc.logs.goals.length})</button>
+              <button class="pill-btn ${state.bevLogTab === 'penalties' ? 'active' : ''}" data-blt="penalties">Penalty Log (${bc.logs.penalties.length})</button>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+              <select class="select-input" id="bev-team-filter">
+                <option value="all" ${state.bevTeam === 'all' ? 'selected' : ''}>All 5 Teams</option>
+                ${teams.map((t) => `<option value="${esc(t.team_name)}" ${state.bevTeam === t.team_name ? 'selected' : ''}>${esc(t.team_name)} (${t.gp})</option>`).join('')}
+              </select>
+              <select class="select-input" id="bev-season-filter">
+                <option value="all" ${state.bevSeason === 'all' ? 'selected' : ''}>All Seasons</option>
+                ${distinctSids.map((s) => `<option value="${esc(s.id)}" ${state.bevSeason === s.id ? 'selected' : ''}>${esc(s.label)}</option>`).join('')}
+              </select>
+              <button class="pill-btn ${state.bevVsLowellOnly ? 'active' : ''}" id="bev-vs-lowell-toggle">vs. Lowell Only (${bv ? bv.gp : 0})</button>
+              <input class="search-input" id="bev-log-search" placeholder="Search opponent, rink, assist..." value="${esc(state.bevSearch)}" />
+            </div>
+          </div>
+          ${logContentHtml}
+        </div>
+      `;
+
+      el.querySelectorAll('#bev-view-pills .pill-btn').forEach((b) => {
+        b.addEventListener('click', () => { state.bevView = b.dataset.bv; renderBeverly(); });
+      });
+      el.querySelectorAll('#bev-log-pills .pill-btn').forEach((b) => {
+        b.addEventListener('click', () => { state.bevLogTab = b.dataset.blt; renderBeverly(); });
+      });
+      const bt = document.getElementById('bev-team-filter');
+      if (bt) bt.addEventListener('change', (e) => { state.bevTeam = e.target.value; renderBeverly(); });
+      const bs = document.getElementById('bev-season-filter');
+      if (bs) bs.addEventListener('change', (e) => { state.bevSeason = e.target.value; renderBeverly(); });
+      const bvl = document.getElementById('bev-vs-lowell-toggle');
+      if (bvl) bvl.addEventListener('click', () => { state.bevVsLowellOnly = !state.bevVsLowellOnly; renderBeverly(); });
+      const bq = document.getElementById('bev-log-search');
+      if (bq) {
+        bq.addEventListener('input', (e) => {
+          state.bevSearch = e.target.value;
+          const pos = e.target.selectionStart;
+          renderBeverly();
+          const nbq = document.getElementById('bev-log-search');
+          if (nbq) { nbq.focus(); try { nbq.setSelectionRange(pos, pos); } catch (_) {} }
+        });
+      }
+      el.querySelectorAll('[data-bev-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.bevSort;
+          state.bevSort = state.bevSort.col === k
+            ? { col: k, dir: state.bevSort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: (k === 'tn' || k === 'opp') ? 'asc' : 'desc' };
+          renderBeverly();
+        });
+      });
+      el.querySelectorAll('tr[data-bev-po]').forEach((tr) => {
+        tr.addEventListener('click', () => {
+          const s = seasons[parseInt(tr.dataset.bevPo, 10)];
+          if (s) openBeverlyPlayoffModal(s);
+        });
+      });
+      el.querySelectorAll('tr[data-open-bgame]').forEach((tr) => {
+        tr.addEventListener('click', () => openBeverlyBoxScoreModal(tr.dataset.openBgame));
+      });
+      applyStickyColumns(el);
+      return;
+    }
+
+    // ---- Head-to-Head View ----
     if (!bv || !bv.gp) {
-      el.innerHTML = '<div class="card"><p style="color:var(--text-muted)">No head-to-head games found.</p></div>';
+      el.innerHTML = `<div class="section-head"><div><h2 class="section-title">Lowell Selorio vs. Beverly Tang</h2></div>${switcherHtml}</div><div class="card"><p style="color:var(--text-muted)">No head-to-head games found.</p></div>`;
+      el.querySelectorAll('#bev-view-pills .pill-btn').forEach((b) => b.addEventListener('click', () => { state.bevView = b.dataset.bv; renderBeverly(); }));
       return;
     }
     const rsTeam = state.data.teams.find((t) => t.slug === 'randy-savages');
@@ -1649,6 +2229,7 @@
           <h2 class="section-title">Lowell Selorio vs. Beverly Tang</h2>
           <p class="section-sub">Head-to-head matchups on 416 Sunday ice where you met your wife (${esc(bv.first_date)} – ${esc(bv.last_date)} • ${bv.gp} Games Played Against Each Other).</p>
         </div>
+        ${switcherHtml}
       </div>
 
       <div class="grid grid-4 mb-24">
@@ -1758,6 +2339,9 @@
       </div>
     `;
 
+    el.querySelectorAll('#bev-view-pills .pill-btn').forEach((b) => {
+      b.addEventListener('click', () => { state.bevView = b.dataset.bv; renderBeverly(); });
+    });
     el.querySelectorAll('tr[data-open-cgame]').forEach((tr) => {
       tr.addEventListener('click', () => {
         const [ts, sid, gid, gt] = tr.dataset.openCgame.split(':');

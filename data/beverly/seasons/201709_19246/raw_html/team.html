@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/bootstrap.css">
+    <link rel="stylesheet" href="/css/TNHCstyle.css">
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.0.0/jquery.min.js"></script>
+
+   
+    <meta name="application-name" content="This is True North Hockey Canada" />
+    <meta name="msapplication-TileColor" content="#FFFFFF" />
+    <meta name="msapplication-TileImage" content="http://www.truenorthhockey.com/mstile-144x144.png" />
+    <meta name="msapplication-square70x70logo" content="http://www.truenorthhockey.com/mstile-70x70.png" />
+    <meta name="msapplication-square150x150logo" content="http://www.truenorthhockey.com/mstile-150x150.png" />
+    <meta name="msapplication-wide310x150logo" content="http://www.truenorthhockey.com/mstile-310x150.png" />
+    <meta name="msapplication-square310x310logo" content="http://www.truenorthhockey.com/mstile-310x310.png" />
+
+    <script>
+        // When the user scrolls down 20px from the top of the document, show the button
+        window.onscroll = function () { scrollFunction() };
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+                document.getElementById("upBtnR").style.display = "block";
+            } else {
+                document.getElementById("upBtnR").style.display = "none";
+            }
+        }
+
+        // When the user clicks on the button, scroll to the top of the document
+        function topFunction() {
+            document.body.scrollTop = 0; // For Chrome, Safari and Opera 
+            document.documentElement.scrollTop = 0; // For IE and Firefox
+        }
+        
+        function toggleSearch() {
+            var x = document.getElementById("searchdiv");
+             var headersearch = document.getElementById("headersearch");
+             var closesearch = document.getElementById("closesearch");
+            if (x.style.display === "none") {
+                x.style.display = "block";
+                headersearch.style.display ="none";
+                closesearch.style.display = "block";
+            } 
+            else {
+                x.style.display = "none";
+                headersearch.style.display = "block";
+                closesearch.style.display = "none";
+            }
+        }
+
+        function PrintBody() {
+           
+     window.print();
+        }
+    </script>
+</head>
+
+<button onclick="topFunction()" id="upBtnR" title="Go to top">Skate to the Top</button>
+
+<body class="body">
+
+    <div class="container">
+    <div class="row">
+        <div class="col-xl-12">
+            <div class="header-banner" align="center">
+                <a href="/default.aspx">
+                    <img class="center-block img-responsive" src="/IMG/homepage/Top-Banner-W21.png" alt="Adult Hockey for the GTA"></a>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container">
+    <div class="row">
+        <div class="col-xl-12">
+            <nav class="navbar navbar-default">
+                <div class="header-nav-banner">
+                    <div class="navbar-header ">
+                        <a class="navbar-brand" href="/office/login.aspx" style="font-size: 14px;">Team Rep Login</a>
+
+                        <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+
+                    </div>
+
+                    <!-- Collect the nav links, forms, and other content for toggling -->
+                    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                        <ul class="nav navbar-nav">
+
+                            <li><a href="/default.aspx">Home</a></li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Registration <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="https://registration.truenorthhockey.com/">Summer Registration Info </a></li>  
+                                    <!--<li><a href="/asp_pages/winter23_24/leagueinfo.aspx">Winter Registration Info </a></li> -->
+                                    <!-- <li><a href="/asp_pages/winter23_24/beginnerreg.aspx">Beginners Register Here </a></li> -->
+                                    <!-- <li><a href="https://registration.truenorthhockey.com/">Summer Goalies Register Here </a></li> -->
+                                    <li><a href="/asp_pages/winter23_24/goaliereg.aspx">Winter Goalies Register Here </a></li> 
+                                    <!-- <li><a href="/asp_pages/winter22/goaliereg.aspx">Winter Goalies Register Here </a></li>  -->
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Stats & Scheds <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=1">416 Winter</a></li>
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=2">905 Winter</a></li>
+                                    <li><a href="/asp_pages/Stats.aspx?season_id=202309&amp;stats_id=4">Beginner Division</a></li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Resources <span class="caret"></span></a>
+                                <ul class="dropdown-menu">
+                                    <li><a href="/asp_pages/Admins.aspx">Administrators</a></li>
+                                    <li><a href="/asp_pages/Rules.aspx">TNHC Rules</a></li>
+                                    <li><a href="/asp_pages/Arenas.aspx">TNHC Arenas</a></li>
+                                    <li><a href="/asp_pages/GoalieServices.aspx">Goalie Services</a></li>
+                                    <li><a href="/asp_pages/EquipmentGuide.aspx">Equipment Guide</a></li>
+                                    <li><a href="/asp_pages/true north hockey.pdf" target="_blank">Member Insurance</a></li>
+                                    <li><a href="/asp_pages/TNHCCup.aspx">TNHC Cup</a></li>
+                                </ul>
+                                <li class="dropdown">
+                                    <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">About TNHC <span class="caret"></span></a>
+                                    <ul class="dropdown-menu">
+                                        <li><a href="/asp_pages/ContactUs.aspx">Contact Us</a></li>
+                                        <li><a href="/asp_pages/Philosophy.aspx">Philosophy</a></li>
+                                        <li><a href="/asp_pages/Calibre.aspx">Calibre</a></li>
+                                        <li><a href="/asp_pages/BeginnerProgram.aspx">Adult Beginner Program</a></li>
+                                        <li><a href="/asp_pages/WomensLeague.aspx">Women's League</a></li>
+                                        <li><a href="/asp_pages/RookieLeague.aspx">Rookie League</a></li>
+                                        <li><a href="/asp_pages/SuperSeries.aspx">Super Series</a></li>
+                                        <li><a href="/asp_pages/Skatebiz.aspx">Skatebiz Adult Hockey Schools</a></li>
+                                    </ul>
+                                </li>
+                            </li>
+                        </ul>
+                        <form class="navbar-form navbar-right" role="search">
+                            <div class="input-group add-on">
+
+                                <div class="input-group-btn">
+                                    <button id="headersearch" class="btn btn-default" onclick="toggleSearch();" type="button">Search TNHC&nbsp;<i class="glyphicon glyphicon-search"></i></button>
+                                    <button id="closesearch" style="display: none;" class="btn btn-default" onclick="toggleSearch();" type="button">Close Search&nbsp;<i class="glyphicon glyphicon-zoom-out"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                        <div id="searchdiv" style="display: none;">
+                            <form method="get" action="/asp_pages/TeamPlayer.aspx" name="Search" class="navbar-form navbar-right" role="search">
+                                <div class="input-group add-on">
+
+                                    <select class="form-control" placeholder="Season" name="season">
+                                        <option value="202309">Winter 2023-2024</option>
+                                        <option value="202305">Summer 2023</option>
+                                        <option value="202209">Winter 2022-2023</option>
+                                        <option value="202205">Summer 2022</option>
+                                    </select>
+                                    <input class="form-control" placeholder="Player Name" type="text" id="player" name="player">
+                                    <input class="form-control" placeholder="Team Name" type="text" id="team" name="team" />
+                                    <button class="btn btn-form-top-pad" type="submit">Search &nbsp;<i class="glyphicon glyphicon-search"></i></button>
+                                </div>
+                                <div class="input-group-btn">
+                                </div>
+
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- /.navbar-collapse -->
+            </nav>
+        </div>
+        <!-- /.container-fluid -->
+    </div>
+</div>
+
+
+
+
+    <div class="container">
+        <!--Row with single column-->
+
+        <div class="row">
+            <div class="col-xlg-12">
+                <div class="page-content">
+                    <form method="post" action="./Team.aspx?team_id=19246" id="form2">
+<div class="aspNetHidden">
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUJLTE5NzM5NTk5D2QWAmYPZBYCAgMPZBYCAgMPZBYaZg8PFgIeBFRleHQFDldpbnRlciAyMDE3LzE4ZGQCAQ8PFgQfAAUDNDE2HgtOYXZpZ2F0ZVVybAUmU3RhdHMuYXNweD9zdGF0c19pZD0xJnNlYXNvbl9pZD0yMDE3MDlkZAICDw8WBB8ABQZTdW5kYXkfAQUZTGVhZ3VlLmFzcHg/bGVhZ3VlX2lkPTM5MWRkAgMPDxYEHwAFB1NhbG1pbmcfAQUeRGl2aXNpb24uYXNweD9kaXZpc2lvbl9pZD0yODA0ZGQCBA8PFgIfAAUHQm9iY2F0c2RkAgoPPCsAEQMADxYEHgtfIURhdGFCb3VuZGceC18hSXRlbUNvdW50AhJkARAWABYAFgAMFCsAABYCZg9kFiYCAQ9kFg5mDw8WAh8ABQIxMGRkAgEPDxYCHwAFDE1pY2hhZWwgVmlua2RkAgIPDxYCHwAFAjE5ZGQCAw8PFgIfAAUCMTZkZAIEDw8WAh8ABQIxM2RkAgUPDxYCHwAFAjI5ZGQCBg8PFgIfAAUBMGRkAgIPZBYOZg8PFgIfAAUBOGRkAgEPDxYCHwAFD0pvYXF1aW0gUGVpeG90b2RkAgIPDxYCHwAFAjE2ZGQCAw8PFgIfAAUCMTdkZAIEDw8WAh8ABQIxMWRkAgUPDxYCHwAFAjI4ZGQCBg8PFgIfAAUBOGRkAgMPZBYOZg8PFgIfAAUCMDBkZAIBDw8WAh8ABRFKdWxpdXMgRGkgRmlsaXBwb2RkAgIPDxYCHwAFAjIwZGQCAw8PFgIfAAUCMTJkZAIEDw8WAh8ABQIxMWRkAgUPDxYCHwAFAjIzZGQCBg8PFgIfAAUBNmRkAgQPZBYOZg8PFgIfAAUBNmRkAgEPDxYCHwAFCVRpbSBSZWV2ZWRkAgIPDxYCHwAFAjIwZGQCAw8PFgIfAAUBOGRkAgQPDxYCHwAFAjE1ZGQCBQ8PFgIfAAUCMjNkZAIGDw8WAh8ABQE4ZGQCBQ9kFg5mDw8WAh8ABQIxNGRkAgEPDxYCHwAFEERlY2xhbiBDaGluIFNhbmdkZAICDw8WAh8ABQIyMGRkAgMPDxYCHwAFAjEwZGQCBA8PFgIfAAUCMTBkZAIFDw8WAh8ABQIyMGRkAgYPDxYCHwAFATJkZAIGD2QWDmYPDxYCHwAFAjIxZGQCAQ8PFgIfAAUMTWFyaWEgQ3Vhc2F5ZGQCAg8PFgIfAAUCMTdkZAIDDw8WAh8ABQE1ZGQCBA8PFgIfAAUBNmRkAgUPDxYCHwAFAjExZGQCBg8PFgIfAAUBMGRkAgcPZBYOZg8PFgIfAAUCMjRkZAIBDw8WAh8ABQxCZXZlcmx5IFRhbmdkZAICDw8WAh8ABQIxOGRkAgMPDxYCHwAFATFkZAIEDw8WAh8ABQE3ZGQCBQ8PFgIfAAUBOGRkAgYPDxYCHwAFATBkZAIID2QWDmYPDxYCHwAFAjQyZGQCAQ8PFgIfAAUORWR3YXJkIEh1c3Bla2FkZAICDw8WAh8ABQIxNGRkAgMPDxYCHwAFATFkZAIEDw8WAh8ABQE2ZGQCBQ8PFgIfAAUBN2RkAgYPDxYCHwAFATJkZAIJD2QWDmYPDxYCHwAFAjEyZGQCAQ8PFgIfAAUORXJpYyBJc3Bhbm92aWNkZAICDw8WAh8ABQIxNmRkAgMPDxYCHwAFATFkZAIEDw8WAh8ABQE1ZGQCBQ8PFgIfAAUBNmRkAgYPDxYCHwAFATJkZAIKD2QWDmYPDxYCHwAFAjg2ZGQCAQ8PFgIfAAUPU3RldmVuIEVzcGFub2xhZGQCAg8PFgIfAAUCMTZkZAIDDw8WAh8ABQEyZGQCBA8PFgIfAAUBMmRkAgUPDxYCHwAFATRkZAIGDw8WAh8ABQEyZGQCCw9kFg5mDw8WAh8ABQIyOWRkAgEPDxYCHwAFDFNjb3R0IExhdGhhbWRkAgIPDxYCHwAFAjE4ZGQCAw8PFgIfAAUBMWRkAgQPDxYCHwAFATNkZAIFDw8WAh8ABQE0ZGQCBg8PFgIfAAUCMTBkZAIMD2QWDmYPDxYCHwAFAjQ0ZGQCAQ8PFgIfAAUOTWF0dGhldyBMYXRoYW1kZAICDw8WAh8ABQIxNmRkAgMPDxYCHwAFATFkZAIEDw8WAh8ABQEyZGQCBQ8PFgIfAAUBM2RkAgYPDxYCHwAFATJkZAIND2QWDmYPDxYCHwAFATRkZAIBDw8WAh8ABQ5QZXRlciBCYWRvdnNreWRkAgIPDxYCHwAFAjEzZGQCAw8PFgIfAAUBMGRkAgQPDxYCHwAFATNkZAIFDw8WAh8ABQEzZGQCBg8PFgIfAAUBNmRkAg4PZBYOZg8PFgIfAAUBMmRkAgEPDxYCHwAFEEdlcmFyZCBDaGluIFNhbmdkZAICDw8WAh8ABQIyMWRkAgMPDxYCHwAFATJkZAIEDw8WAh8ABQEwZGQCBQ8PFgIfAAUBMmRkAgYPDxYCHwAFATJkZAIPD2QWDmYPDxYCHwAFAjMxZGQCAQ8PFgIfAAUORGFuIFN0YW5naGllcmlkZAICDw8WAh8ABQIxN2RkAgMPDxYCHwAFATBkZAIEDw8WAh8ABQEyZGQCBQ8PFgIfAAUBMmRkAgYPDxYCHwAFATJkZAIQD2QWDmYPDxYCHwAFAjE4ZGQCAQ8PFgIfAAUMU2FnYXIgZGVGb3V3ZGQCAg8PFgIfAAUCMThkZAIDDw8WAh8ABQEwZGQCBA8PFgIfAAUBMmRkAgUPDxYCHwAFATJkZAIGDw8WAh8ABQEyZGQCEQ9kFg5mDw8WAh8ABQIxOWRkAgEPDxYCHwAFD1N1Z2FudGggU3VwcGlhaGRkAgIPDxYCHwAFAjE5ZGQCAw8PFgIfAAUBMGRkAgQPDxYCHwAFATJkZAIFDw8WAh8ABQEyZGQCBg8PFgIfAAUBMmRkAhIPZBYOZg8PFgIfAAUEODEtU2RkAgEPDxYCHwAFDGFuZHJldyBtYXRhcmRkAgIPDxYCHwAFATFkZAIDDw8WAh8ABQEwZGQCBA8PFgIfAAUBMGRkAgUPDxYCHwAFATBkZAIGDw8WAh8ABQEwZGQCEw8PFgIeB1Zpc2libGVoZGQCCw88KwARAwAPFgQfAmcfAwIBZAEQFgAWABYADBQrAAAWAmYPZBYEAgEPZBYMZg8PFgIfAAUCMzFkZAIBDw8WAh8ABQ5EYW4gU3RhbmdoaWVyaWRkAgIPDxYCHwAFAjE3ZGQCAw8PFgIfAAUCNjNkZAIEDw8WAh8ABQUzLjcwNmRkAgUPDxYCHwAFATBkZAICDw8WAh8EaGRkAgwPPCsAEQMADxYEHwJnHwMCBmQBEBYAFgAWAAwUKwAAFgJmD2QWDgIBD2QWFmYPZBYCZg8VAQExZAIBD2QWAmYPDxYEHwAFC1N1cGVyIFNlYWxzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MzI2ZGQCAg8PFgIfAAUCMjFkZAIDDw8WAh8ABQIxNGRkAgQPDxYCHwAFATRkZAIFDw8WAh8ABQEzZGQCBg8PFgIfAAUCOTdkZAIHDw8WAh8ABQI1NWRkAggPDxYCHwAFAjMxZGQCCQ8PFgIfAAUCNjhkZAIKDw8WAh8ABQI0MmRkAgIPZBYWZg9kFgJmDxUBATJkAgEPZBYCZg8PFgQfAAUMTWlnaHR5IER1a2VzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MTM2ZGQCAg8PFgIfAAUCMjFkZAIDDw8WAh8ABQIxMWRkAgQPDxYCHwAFAThkZAIFDw8WAh8ABQEyZGQCBg8PFgIfAAUCNjlkZAIHDw8WAh8ABQI2NWRkAggPDxYCHwAFAjI0ZGQCCQ8PFgIfAAUCNzZkZAIKDw8WAh8ABQE0ZGQCAw9kFhZmD2QWAmYPFQEBM2QCAQ9kFgJmDw8WBB8ABRFUaGUgUmFuZHkgU2F2YWdlcx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI3NWRkAgIPDxYCHwAFAjIxZGQCAw8PFgIfAAUBOWRkAgQPDxYCHwAFAjEwZGQCBQ8PFgIfAAUBMmRkAgYPDxYCHwAFAjU1ZGQCBw8PFgIfAAUCNjRkZAIIDw8WAh8ABQIyMGRkAgkPDxYCHwAFAjUyZGQCCg8PFgIfAAUCLTlkZAIED2QWFmYPZBYCZg8VAQE0ZAIBD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAICDw8WAh8ABQIyMWRkAgMPDxYCHwAFAThkZAIEDw8WAh8ABQIxMGRkAgUPDxYCHwAFATNkZAIGDw8WAh8ABQI3N2RkAgcPDxYCHwAFAjg2ZGQCCA8PFgIfAAUCMTlkZAIJDw8WAh8ABQI1OGRkAgoPDxYCHwAFAi05ZGQCBQ9kFhZmD2QWAmYPFQEBNWQCAQ9kFgJmDw8WBB8ABRFUb3JvbnRvIFNwaXRmaXJlcx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTE3OWRkAgIPDxYCHwAFAjIxZGQCAw8PFgIfAAUBNmRkAgQPDxYCHwAFAjEzZGQCBQ8PFgIfAAUBMmRkAgYPDxYCHwAFAjY3ZGQCBw8PFgIfAAUCOTdkZAIIDw8WAh8ABQIxNGRkAgkPDxYCHwAFAjM4ZGQCCg8PFgIfAAUDLTMwZGQCBg9kFhZmD2QWAmYPFQEBNmQCAQ9kFgJmDw8WBB8ABQtPbGQgU3QgUGF0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTM5MmRkAgIPDxYCHwAFAjIxZGQCAw8PFgIfAAUBNWRkAgQPDxYCHwAFAjE2ZGQCBQ8PFgIfAAUBMGRkAgYPDxYCHwAFAjQ2ZGQCBw8PFgIfAAUCNzhkZAIIDw8WAh8ABQIxMGRkAgkPDxYCHwAFAjgxZGQCCg8PFgIfAAUDLTMyZGQCBw8PFgIfBGhkZAINDzwrABEDAA8WBB8CZx8DAhZkARAWABYAFgAMFCsAABYCZg9kFi4CAQ9kFg5mDw8WAh8ABQZTZXAgMTdkZAIBDw8WAh8ABQgwODowMCBQTWRkAgIPDxYCHwAFCk1hdHRhbXkgQUNkZAIDD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIED2QWAmYPDxYEHwAFATQfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4MTk4N2RkAgUPZBYCZg8PFgQfAAUMTWlnaHR5IER1a2VzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MTM2ZGQCBg9kFgJmDw8WBB8ABQEyHwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODE5ODdkZAICD2QWDmYPDxYCHwAFBlNlcCAyNGRkAgEPDxYCHwAFCDAyOjMwIFBNZGQCAg8PFgIfAAUGUmlueCAzZGQCAw9kFgJmDw8WBB8ABQtTdXBlciBTZWFscx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTMyNmRkAgQPZBYCZg8PFgQfAAUBNh8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTgyMTU1ZGQCBQ9kFgJmDw8WBB8ABQdCb2JjYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MjQ2ZGQCBg9kFgJmDw8WBB8ABQEyHwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODIxNTVkZAIDD2QWDmYPDxYCHwAFBk9jdCAwMWRkAgEPDxYCHwAFCDA3OjQ1IFBNZGQCAg8PFgIfAAUGUmlueCAyZGQCAw9kFgJmDw8WBB8ABQdCb2JjYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MjQ2ZGQCBA9kFgJmDw8WBB8ABQEzHwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODIzNjZkZAIFD2QWAmYPDxYEHwAFFFRydWUgTm9ydGggTGlnaHRuaW5nHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MzY2ZGQCBg9kFgJmDw8WBB8ABQE2HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODIzNjZkZAIED2QWDmYPDxYCHwAFBk9jdCAxNWRkAgEPDxYCHwAFCDA1OjAwIFBNZGQCAg8PFgIfAAUGUmlueCAzZGQCAw9kFgJmDw8WBB8ABQtPbGQgU3QgUGF0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTM5MmRkAgQPZBYCZg8PFgQfAAUBMh8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTgyNjUxZGQCBQ9kFgJmDw8WBB8ABQdCb2JjYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MjQ2ZGQCBg9kFgJmDw8WBB8ABQE2HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODI2NTFkZAIFD2QWDmYPDxYCHwAFBk9jdCAyMmRkAgEPDxYCHwAFCDA5OjAwIFBNZGQCAg8PFgIfAAUGUmlueCAxZGQCAw9kFgJmDw8WBB8ABQdCb2JjYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MjQ2ZGQCBA9kFgJmDw8WBB8ABQE4HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODI4NjhkZAIFD2QWAmYPDxYEHwAFEVRvcm9udG8gU3BpdGZpcmVzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MTc5ZGQCBg9kFgJmDw8WBB8ABQE0HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODI4NjhkZAIGD2QWDmYPDxYCHwAFBk9jdCAyOWRkAgEPDxYCHwAFCDEyOjE1IFBNZGQCAg8PFgIfAAUGUmlueCAyZGQCAw9kFgJmDw8WBB8ABQdCb2JjYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MjQ2ZGQCBA9kFgJmDw8WBB8ABQE3HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODMwMjlkZAIFD2QWAmYPDxYEHwAFDE1pZ2h0eSBEdWtlcx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTEzNmRkAgYPZBYCZg8PFgQfAAUBMx8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTgzMDI5ZGQCBw9kFg5mDw8WAh8ABQZOb3YgMDVkZAIBDw8WAh8ABQgwNzozMCBQTWRkAgIPDxYCHwAFBlJpbnggM2RkAgMPZBYCZg8PFgQfAAULU3VwZXIgU2VhbHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkzMjZkZAIED2QWAmYPDxYEHwAFATYfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4MzI0NWRkAgUPZBYCZg8PFgQfAAUHQm9iY2F0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI0NmRkAgYPZBYCZg8PFgQfAAUBMR8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTgzMjQ1ZGQCCA9kFg5mDw8WAh8ABQZOb3YgMTJkZAIBDw8WAh8ABQgwNDowMCBQTWRkAgIPDxYCHwAFBlJpbnggMmRkAgMPZBYCZg8PFgQfAAUHQm9iY2F0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI0NmRkAgQPZBYCZg8PFgQfAAUBMR8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTgzNDExZGQCBQ9kFgJmDw8WBB8ABRFUaGUgUmFuZHkgU2F2YWdlcx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI3NWRkAgYPZBYCZg8PFgQfAAUBNB8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTgzNDExZGQCCQ9kFg5mDw8WAh8ABQZOb3YgMTlkZAIBDw8WAh8ABQgwMTowMSBBTWRkAgIPDxYCHwAFCEJ5ZSBXZWVrZGQCAw9kFgJmDw8WBB8ABQtPbGQgU3QgUGF0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTM5MmRkAgQPZBYCZg8PFgIfAQUfdG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPWRkAgUPZBYCZg8PFgQfAAUHQm9iY2F0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI0NmRkAgYPZBYCZg8PFgIfAQUfdG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPWRkAgoPZBYOZg8PFgIfAAUGTm92IDI2ZGQCAQ8PFgIfAAUIMDE6MTUgUE1kZAICDw8WAh8ABQZSaW54IDNkZAIDD2QWAmYPDxYEHwAFC09sZCBTdCBQYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MzkyZGQCBA9kFgJmDw8WBB8ABQE0HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODM3OTFkZAIFD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIGD2QWAmYPDxYEHwAFATYfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4Mzc5MWRkAgsPZBYOZg8PFgIfAAUGRGVjIDAzZGQCAQ8PFgIfAAUIMDc6NDUgUE1kZAICDw8WAh8ABQZSaW54IDJkZAIDD2QWAmYPDxYEHwAFEVRvcm9udG8gU3BpdGZpcmVzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MTc5ZGQCBA9kFgJmDw8WBB8ABQE1HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODQwMTFkZAIFD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIGD2QWAmYPDxYEHwAFATUfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NDAxMWRkAgwPZBYOZg8PFgIfAAUGRGVjIDEwZGQCAQ8PFgIfAAUIMDQ6NDUgUE1kZAICDw8WAh8ABQZSaW54IDNkZAIDD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIED2QWAmYPDxYEHwAFATEfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NDE5M2RkAgUPZBYCZg8PFgQfAAUMTWlnaHR5IER1a2VzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MTM2ZGQCBg9kFgJmDw8WBB8ABQE1HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODQxOTNkZAIND2QWDmYPDxYCHwAFBkRlYyAxN2RkAgEPDxYCHwAFCDA5OjAwIFBNZGQCAg8PFgIfAAUGUmlueCAxZGQCAw9kFgJmDw8WBB8ABQtTdXBlciBTZWFscx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTMyNmRkAgQPZBYCZg8PFgQfAAUBNx8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg0NDE3ZGQCBQ9kFgJmDw8WBB8ABQdCb2JjYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MjQ2ZGQCBg9kFgJmDw8WBB8ABQEyHwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODQ0MTdkZAIOD2QWDmYPDxYCHwAFBkRlYyAyN2RkAgEPDxYCHwAFCDEwOjQ1IFBNZGQCAg8PFgIfAAUKTWF0dGFteSBBQ2RkAgMPZBYCZg8PFgQfAAUHQm9iY2F0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI0NmRkAgQPZBYCZg8PFgQfAAUBMB8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg0NjIwZGQCBQ9kFgJmDw8WBB8ABRFUaGUgUmFuZHkgU2F2YWdlcx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI3NWRkAgYPZBYCZg8PFgQfAAUBMh8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg0NjIwZGQCDw9kFg5mDw8WAh8ABQZKYW4gMDdkZAIBDw8WAh8ABQgwMjo0NSBQTWRkAgIPDxYCHwAFBlJpbnggMmRkAgMPZBYCZg8PFgQfAAULT2xkIFN0IFBhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkzOTJkZAIED2QWAmYPDxYEHwAFATMfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NDc0N2RkAgUPZBYCZg8PFgQfAAUHQm9iY2F0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI0NmRkAgYPZBYCZg8PFgQfAAUBMB8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg0NzQ3ZGQCEA9kFg5mDw8WAh8ABQZKYW4gMTRkZAIBDw8WAh8ABQgwODozMCBQTWRkAgIPDxYCHwAFBlJpbnggM2RkAgMPZBYCZg8PFgQfAAUHQm9iY2F0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI0NmRkAgQPZBYCZg8PFgQfAAUBNB8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg0OTY5ZGQCBQ9kFgJmDw8WBB8ABRFUb3JvbnRvIFNwaXRmaXJlcx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTE3OWRkAgYPZBYCZg8PFgQfAAUBMh8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg0OTY5ZGQCEQ9kFg5mDw8WAh8ABQZKYW4gMjFkZAIBDw8WAh8ABQgwNDowMCBQTWRkAgIPDxYCHwAFBlJpbnggMmRkAgMPZBYCZg8PFgQfAAUHQm9iY2F0cx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTI0NmRkAgQPZBYCZg8PFgQfAAUBMR8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg1MTI5ZGQCBQ9kFgJmDw8WBB8ABQxNaWdodHkgRHVrZXMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkxMzZkZAIGD2QWAmYPDxYEHwAFATMfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NTEyOWRkAhIPZBYOZg8PFgIfAAUGSmFuIDI4ZGQCAQ8PFgIfAAUIMTA6MDAgUE1kZAICDw8WAh8ABRJDb2NhIENvbGEgQ29saXNldW1kZAIDD2QWAmYPDxYEHwAFC1N1cGVyIFNlYWxzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MzI2ZGQCBA9kFgJmDw8WBB8ABQE1HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODUzNTJkZAIFD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIGD2QWAmYPDxYEHwAFATUfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NTM1MmRkAhMPZBYOZg8PFgIfAAUGRmViIDA0ZGQCAQ8PFgIfAAUIMDE6MDAgUE1kZAICDw8WAh8ABQZSaW54IDNkZAIDD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIED2QWAmYPDxYEHwAFATMfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NTUwOGRkAgUPZBYCZg8PFgQfAAURVGhlIFJhbmR5IFNhdmFnZXMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNzVkZAIGD2QWAmYPDxYEHwAFATMfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NTUwOGRkAhQPZBYOZg8PFgIfAAUGRmViIDExZGQCAQ8PFgIfAAUIMDk6MDAgUE1kZAICDw8WAh8ABQZSaW54IDJkZAIDD2QWAmYPDxYEHwAFC09sZCBTdCBQYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MzkyZGQCBA9kFgJmDw8WBB8ABQExHwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODU3NDJkZAIFD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIGD2QWAmYPDxYEHwAFATUfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NTc0MmRkAhUPZBYOZg8PFgIfAAUGRmViIDI1ZGQCAQ8PFgIfAAUIMDY6MDAgUE1kZAICDw8WAh8ABQZSaW54IDNkZAIDD2QWAmYPDxYEHwAFB0JvYmNhdHMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkyNDZkZAIED2QWAmYPDxYEHwAFATQfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NjA2MmRkAgUPZBYCZg8PFgQfAAURVG9yb250byBTcGl0ZmlyZXMfAQUXVGVhbS5hc3B4P3RlYW1faWQ9MTkxNzlkZAIGD2QWAmYPDxYEHwAFATkfAQUldG5oY0dhbWVTaGVldFByaW50LmFzcHg/Z2FtZWlkPTE4NjA2MmRkAhYPZBYOZg8PFgIfAAUGTWFyIDA0ZGQCAQ8PFgIfAAUIMTA6MTUgUE1kZAICDw8WAh8ABQZSaW54IDFkZAIDD2QWAmYPDxYEHwAFDE1pZ2h0eSBEdWtlcx8BBRdUZWFtLmFzcHg/dGVhbV9pZD0xOTEzNmRkAgQPZBYCZg8PFgQfAAUBNB8BBSV0bmhjR2FtZVNoZWV0UHJpbnQuYXNweD9nYW1laWQ9MTg2Mjg1ZGQCBQ9kFgJmDw8WBB8ABQdCb2JjYXRzHwEFF1RlYW0uYXNweD90ZWFtX2lkPTE5MjQ2ZGQCBg9kFgJmDw8WBB8ABQE5HwEFJXRuaGNHYW1lU2hlZXRQcmludC5hc3B4P2dhbWVpZD0xODYyODVkZAIXDw8WAh8EaGRkAg4PD2QPEBYBZhYBFgIeDlBhcmFtZXRlclZhbHVlBQUxOTI0NhYBAgRkZAIPDw9kDxAWAWYWARYCHwUFBTE5MjQ2FgECBGRkAhAPD2QPEBYBZhYBFgIfBQUFMTkyNDYWAQIEZGQCEQ8PZA8QFgFmFgEWBB4MRGVmYXVsdFZhbHVlBQQyODA0HwVkFgECA2RkGAQFL2N0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjIkR3JpZFZpZXdTY2hlZHVsZVNjb3JlDzwrAAwBCAIBZAUpY3RsMDAkQ29udGVudFBsYWNlSG9sZGVyMiRHcmlkVmlld1RlYW1Qb3MPPCsADAEIAgFkBSxjdGwwMCRDb250ZW50UGxhY2VIb2xkZXIyJEdyaWRWaWV3R29hbHRlbmRlcg88KwAMAQgCAWQFKGN0bDAwJENvbnRlbnRQbGFjZUhvbGRlcjIkR3JpZFZpZXdQbGF5ZXIPPCsADAEIAgFklbMwfYrph1foMKLyuSs5sn4XgeS6b7LolDYjtFciwaU=" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form2'];
+if (!theForm) {
+    theForm = document.form2;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="1E141EF0" />
+</div>
+                        
+    <title>
+        Bobcats - - True North Hockey Canada
+        - - True North Hockey Canada</title>
+
+
+                        
+    <center>
+        
+        
+            <span id="ContentPlaceHolder2_LabelSeason">Winter 2017/18</span>
+        
+        <h3>
+            <a id="ContentPlaceHolder2_HyperLinkStats" href="Stats.aspx?stats_id=1&amp;season_id=201709">416</a> - <a id="ContentPlaceHolder2_HyperLinkLeague" href="League.aspx?league_id=391">Sunday</a> | <a id="ContentPlaceHolder2_HyperLinkDivision" href="Division.aspx?division_id=2804">Salming</a>
+        </h3>
+        <p></p>
+        <h3>
+            <span id="ContentPlaceHolder2_LabelTeamName">Bobcats</span>
+        </h3>
+        <p align="center"><a href="/Promotions/PlayoffEligibility/PlayoffMemo-Winter2017-18.pdf" target="_blank"><img src="/Promotions/PlayoffEligibility/2018Banner.png" alt="playoffbanner1.gif" border="0"></a></p><img align="center" src=/IMG/TNHCLogo.png>
+       
+        
+    </center>
+
+    <p>
+        <table class="table-responsive" width="400px" border="0" align="center" cellpadding="0" cellspacing="0">
+            <tbody>
+                <tr>
+                    <td align="center">&nbsp;</td>
+                    <td align="center">&nbsp;</td>
+                    <td align="center">&nbsp;</td>
+                    <div id="ContentPlaceHolder2_PanelPlayoff1">
+	
+                    <td align="center">&nbsp;</td>
+                    
+</div>
+                </tr>
+                <tr>
+                    <td width="25%" align="center"><a href="#roster"><img src="/IMG/Icons/Icon_Roster.gif" width="40"
+                                height="41" alt="Roster" /></a></td>
+                    <td width="25%" align="center"><a href="#standings"><img
+                                src="/IMG/Icons/Icon_Standings2.gif" width="30" height="30" alt="Standings" /></a></td>
+                    <td width="25%" align="center"><a href="#sched.scores"><img src="/IMG/Icons/Icon_Scheds2.gif"
+                                width="30" height="30" alt="Scheds & Scores" /></a></td>
+                                <div id="ContentPlaceHolder2_PanelPlayoff2">
+	 <td width="25%" align="center"><a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=2804"><img src="/IMG/Icons/Icon_Playoffs2.gif"
+                                width="30" height="30" alt="Playoffs" /></a></td>
+</div>
+                </tr>
+                <tr>
+
+                </tr>
+
+                <tr>
+                    <td align="center">
+                        <h4><a href="#roster">Roster</a></h4>
+                    </td>
+                    <td align="center">
+                        <h4><a href="#standings">Standings</a></h4>
+                    </td>
+                    <td align="center">
+                        <h4><a href="#sched.scores">Sched &amp; Scores</a></h4>
+                    </td>
+                    <div id="ContentPlaceHolder2_PanelPlayoff3">
+	
+                    <td align="center">
+                        <h4><a href="/asp_pages/DivisionPlayoffRR.aspx?division_id=2804">Playoffs</a></h4>
+                    </td>
+</div></tr>
+                </tr>
+            </tbody>
+        </table>
+    </p>
+    
+
+    <!--Start of Team Roster content -->
+    <div id="roster">
+        <p>
+            <center>
+                <h3>Team Roster</h3>
+                <input type="button" value="Print Roster"
+                    onclick="window.open('tnhcRoster.aspx?team_id=19246','_blank');" />
+            </center>
+        </p>
+    </div>
+
+
+
+    <div class="table-responsive">
+        <div>
+	<table class="table table-striped table-bordered table-hover table-condensed" cellspacing="0" rules="all" border="1" id="ContentPlaceHolder2_GridViewPlayer" style="width:100%;border-collapse:collapse;">
+		<tr class="rowheader">
+			<th class="no" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewPlayer&#39;,&#39;Sort$player_jersey&#39;)">No.</a></th><th class="player" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewPlayer&#39;,&#39;Sort$player_name&#39;)">Name</a></th><th class="g" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewPlayer&#39;,&#39;Sort$GP&#39;)">GP</a></th><th class="g" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewPlayer&#39;,&#39;Sort$G&#39;)">G</a></th><th class="a" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewPlayer&#39;,&#39;Sort$A&#39;)">A</a></th><th class="pts" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewPlayer&#39;,&#39;Sort$Pts&#39;)">Pts</a></th><th class="pim" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewPlayer&#39;,&#39;Sort$PIM&#39;)">PIM</a></th>
+		</tr><tr class="rowodd">
+			<td class="no">10</td><td class="player">Michael Vink</td><td class="g">19</td><td class="g">16</td><td class="a">13</td><td class="pts">29</td><td class="pim">0</td>
+		</tr><tr class="roweven">
+			<td class="no">8</td><td class="player">Joaquim Peixoto</td><td class="g">16</td><td class="g">17</td><td class="a">11</td><td class="pts">28</td><td class="pim">8</td>
+		</tr><tr class="rowodd">
+			<td class="no">00</td><td class="player">Julius Di Filippo</td><td class="g">20</td><td class="g">12</td><td class="a">11</td><td class="pts">23</td><td class="pim">6</td>
+		</tr><tr class="roweven">
+			<td class="no">6</td><td class="player">Tim Reeve</td><td class="g">20</td><td class="g">8</td><td class="a">15</td><td class="pts">23</td><td class="pim">8</td>
+		</tr><tr class="rowodd">
+			<td class="no">14</td><td class="player">Declan Chin Sang</td><td class="g">20</td><td class="g">10</td><td class="a">10</td><td class="pts">20</td><td class="pim">2</td>
+		</tr><tr class="roweven">
+			<td class="no">21</td><td class="player">Maria Cuasay</td><td class="g">17</td><td class="g">5</td><td class="a">6</td><td class="pts">11</td><td class="pim">0</td>
+		</tr><tr class="rowodd">
+			<td class="no">24</td><td class="player">Beverly Tang</td><td class="g">18</td><td class="g">1</td><td class="a">7</td><td class="pts">8</td><td class="pim">0</td>
+		</tr><tr class="roweven">
+			<td class="no">42</td><td class="player">Edward Huspeka</td><td class="g">14</td><td class="g">1</td><td class="a">6</td><td class="pts">7</td><td class="pim">2</td>
+		</tr><tr class="rowodd">
+			<td class="no">12</td><td class="player">Eric Ispanovic</td><td class="g">16</td><td class="g">1</td><td class="a">5</td><td class="pts">6</td><td class="pim">2</td>
+		</tr><tr class="roweven">
+			<td class="no">86</td><td class="player">Steven Espanola</td><td class="g">16</td><td class="g">2</td><td class="a">2</td><td class="pts">4</td><td class="pim">2</td>
+		</tr><tr class="rowodd">
+			<td class="no">29</td><td class="player">Scott Latham</td><td class="g">18</td><td class="g">1</td><td class="a">3</td><td class="pts">4</td><td class="pim">10</td>
+		</tr><tr class="roweven">
+			<td class="no">44</td><td class="player">Matthew Latham</td><td class="g">16</td><td class="g">1</td><td class="a">2</td><td class="pts">3</td><td class="pim">2</td>
+		</tr><tr class="rowodd">
+			<td class="no">4</td><td class="player">Peter Badovsky</td><td class="g">13</td><td class="g">0</td><td class="a">3</td><td class="pts">3</td><td class="pim">6</td>
+		</tr><tr class="roweven">
+			<td class="no">2</td><td class="player">Gerard Chin Sang</td><td class="g">21</td><td class="g">2</td><td class="a">0</td><td class="pts">2</td><td class="pim">2</td>
+		</tr><tr class="rowodd">
+			<td class="no">31</td><td class="player">Dan Stanghieri</td><td class="g">17</td><td class="g">0</td><td class="a">2</td><td class="pts">2</td><td class="pim">2</td>
+		</tr><tr class="roweven">
+			<td class="no">18</td><td class="player">Sagar deFouw</td><td class="g">18</td><td class="g">0</td><td class="a">2</td><td class="pts">2</td><td class="pim">2</td>
+		</tr><tr class="rowodd">
+			<td class="no">19</td><td class="player">Suganth Suppiah</td><td class="g">19</td><td class="g">0</td><td class="a">2</td><td class="pts">2</td><td class="pim">2</td>
+		</tr><tr class="roweven">
+			<td class="no">81-S</td><td class="player">andrew matar</td><td class="g">1</td><td class="g">0</td><td class="a">0</td><td class="pts">0</td><td class="pim">0</td>
+		</tr>
+	</table>
+</div>
+
+                <!--Start of Goal tenders content -->
+
+
+                <h3>Goaltenders</h3>
+
+                <div class="table-responsive">
+                    <div>
+	<table class="table table-striped table-bordered table-hover table-condensed" cellspacing="0" rules="all" border="1" id="ContentPlaceHolder2_GridViewGoaltender" style="width:100%;border-collapse:collapse;">
+		<tr class="rowheader">
+			<th class="no" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewGoaltender&#39;,&#39;Sort$player_jersey&#39;)">No.</a></th><th class="player" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewGoaltender&#39;,&#39;Sort$player_name&#39;)">Name</a></th><th class="gp" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewGoaltender&#39;,&#39;Sort$GP&#39;)">GP</a></th><th class="ga" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewGoaltender&#39;,&#39;Sort$GA&#39;)">GA</a></th><th class="gaa" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewGoaltender&#39;,&#39;Sort$GAA&#39;)">GAA</a></th><th class="sho" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewGoaltender&#39;,&#39;Sort$ShO&#39;)">ShO</a></th>
+		</tr><tr class="rowodd">
+			<td class="no">31</td><td class="player">Dan Stanghieri</td><td class="gp">17</td><td class="ga">63</td><td class="gaa">3.706</td><td class="sho">0</td>
+		</tr>
+	</table>
+</div>
+        
+                </div>
+
+        <!--Start of Division Standings content -->
+
+        <div id="standings">
+        <h3>Division Standings</h3>
+    
+        <div class="table-responsive">
+            <div>
+	<table class="standing" cellspacing="0" rules="all" border="1" id="ContentPlaceHolder2_GridViewTeamPos" style="width:100%;border-collapse:collapse;">
+		<tr class="rowheader">
+			<th scope="col">Pos</th><th class="team" scope="col">Team</th><th class="gp" scope="col">GP</th><th class="w" scope="col">W</th><th class="l" scope="col">L</th><th class="t" scope="col">T</th><th class="gf" scope="col">GF</th><th class="ga" scope="col">GA</th><th class="pts" scope="col">Pts</th><th class="pim" scope="col">PIM</th><th class="pim" scope="col">+/-</th>
+		</tr><tr class="rowodd">
+			<td>
+                            1</td><td class="team"><a href="Team.aspx?team_id=19326">Super Seals</a></td><td class="gp">21</td><td class="w">14</td><td class="team">4</td><td class="t">3</td><td class="gf">97</td><td class="ga">55</td><td class="pts">31</td><td class="pim">68</td><td class="pim">42</td>
+		</tr><tr class="roweven">
+			<td>
+                            2</td><td class="team"><a href="Team.aspx?team_id=19136">Mighty Dukes</a></td><td class="gp">21</td><td class="w">11</td><td class="team">8</td><td class="t">2</td><td class="gf">69</td><td class="ga">65</td><td class="pts">24</td><td class="pim">76</td><td class="pim">4</td>
+		</tr><tr class="rowodd">
+			<td>
+                            3</td><td class="team"><a href="Team.aspx?team_id=19275">The Randy Savages</a></td><td class="gp">21</td><td class="w">9</td><td class="team">10</td><td class="t">2</td><td class="gf">55</td><td class="ga">64</td><td class="pts">20</td><td class="pim">52</td><td class="pim">-9</td>
+		</tr><tr class="roweven">
+			<td>
+                            4</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="gp">21</td><td class="w">8</td><td class="team">10</td><td class="t">3</td><td class="gf">77</td><td class="ga">86</td><td class="pts">19</td><td class="pim">58</td><td class="pim">-9</td>
+		</tr><tr class="rowodd">
+			<td>
+                            5</td><td class="team"><a href="Team.aspx?team_id=19179">Toronto Spitfires</a></td><td class="gp">21</td><td class="w">6</td><td class="team">13</td><td class="t">2</td><td class="gf">67</td><td class="ga">97</td><td class="pts">14</td><td class="pim">38</td><td class="pim">-30</td>
+		</tr><tr class="roweven">
+			<td>
+                            6</td><td class="team"><a href="Team.aspx?team_id=19392">Old St Pats</a></td><td class="gp">21</td><td class="w">5</td><td class="team">16</td><td class="t">0</td><td class="gf">46</td><td class="ga">78</td><td class="pts">10</td><td class="pim">81</td><td class="pim">-32</td>
+		</tr>
+	</table>
+</div>
+
+        </div>
+    </div>
+
+
+
+        <!--Start of Sched & Scores content -->
+        <div id="sched.scores">
+            <p>
+                <center>
+                    <h3>Schedule &amp; Scores</h3>
+                    <h5>416 &#8226; Sunday | Rep &#8226; Division 1</h5>
+
+                    <h5></br>(click on a score to see game sheet)</h5>
+                    <input type="button" value="Print Schedule" onclick="PrintBody();" />
+                </center>
+            </p>
+        </div>
+        <div class="table-responsive" id="ScheduleScores">
+            <div>
+	<table class="table table-striped table-bordered table-hover table-condensed" cellspacing="0" rules="all" border="1" id="ContentPlaceHolder2_GridViewScheduleScore" style="width:100%;border-collapse:collapse;">
+		<tr class="rowheader">
+			<th class="date" scope="col">Date</th><th class="time" scope="col">Time</th><th class="rink" scope="col">Rink</th><th class="team" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewScheduleScore&#39;,&#39;Sort$home_name&#39;)">Home</a></th><th class="score" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewScheduleScore&#39;,&#39;Sort$game_home_score&#39;)">Score</a></th><th class="team" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewScheduleScore&#39;,&#39;Sort$away_name&#39;)">Away</a></th><th class="score" scope="col"><a href="javascript:__doPostBack(&#39;ctl00$ContentPlaceHolder2$GridViewScheduleScore&#39;,&#39;Sort$game_away_score&#39;)">Score</a></th>
+		</tr><tr class="rowodd">
+			<td class="date">Sep 17</td><td class="time">08:00 PM</td><td class="rink">Mattamy AC</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=181987" target="_blank">4</a></td><td class="team"><a href="Team.aspx?team_id=19136">Mighty Dukes</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=181987" target="_blank">2</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Sep 24</td><td class="time">02:30 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19326">Super Seals</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182155" target="_blank">6</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182155" target="_blank">2</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Oct 01</td><td class="time">07:45 PM</td><td class="rink">Rinx 2</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182366" target="_blank">3</a></td><td class="team"><a href="Team.aspx?team_id=19366">True North Lightning</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182366" target="_blank">6</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Oct 15</td><td class="time">05:00 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19392">Old St Pats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182651" target="_blank">2</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182651" target="_blank">6</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Oct 22</td><td class="time">09:00 PM</td><td class="rink">Rinx 1</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182868" target="_blank">8</a></td><td class="team"><a href="Team.aspx?team_id=19179">Toronto Spitfires</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=182868" target="_blank">4</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Oct 29</td><td class="time">12:15 PM</td><td class="rink">Rinx 2</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183029" target="_blank">7</a></td><td class="team"><a href="Team.aspx?team_id=19136">Mighty Dukes</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183029" target="_blank">3</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Nov 05</td><td class="time">07:30 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19326">Super Seals</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183245" target="_blank">6</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183245" target="_blank">1</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Nov 12</td><td class="time">04:00 PM</td><td class="rink">Rinx 2</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183411" target="_blank">1</a></td><td class="team"><a href="Team.aspx?team_id=19275">The Randy Savages</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183411" target="_blank">4</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Nov 19</td><td class="time">01:01 AM</td><td class="rink">Bye Week</td><td class="team"><a href="Team.aspx?team_id=19392">Old St Pats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=" target="_blank"></a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=" target="_blank"></a></td>
+		</tr><tr class="roweven">
+			<td class="date">Nov 26</td><td class="time">01:15 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19392">Old St Pats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183791" target="_blank">4</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=183791" target="_blank">6</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Dec 03</td><td class="time">07:45 PM</td><td class="rink">Rinx 2</td><td class="team"><a href="Team.aspx?team_id=19179">Toronto Spitfires</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184011" target="_blank">5</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184011" target="_blank">5</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Dec 10</td><td class="time">04:45 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184193" target="_blank">1</a></td><td class="team"><a href="Team.aspx?team_id=19136">Mighty Dukes</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184193" target="_blank">5</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Dec 17</td><td class="time">09:00 PM</td><td class="rink">Rinx 1</td><td class="team"><a href="Team.aspx?team_id=19326">Super Seals</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184417" target="_blank">7</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184417" target="_blank">2</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Dec 27</td><td class="time">10:45 PM</td><td class="rink">Mattamy AC</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184620" target="_blank">0</a></td><td class="team"><a href="Team.aspx?team_id=19275">The Randy Savages</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184620" target="_blank">2</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Jan 07</td><td class="time">02:45 PM</td><td class="rink">Rinx 2</td><td class="team"><a href="Team.aspx?team_id=19392">Old St Pats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184747" target="_blank">3</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184747" target="_blank">0</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Jan 14</td><td class="time">08:30 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184969" target="_blank">4</a></td><td class="team"><a href="Team.aspx?team_id=19179">Toronto Spitfires</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=184969" target="_blank">2</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Jan 21</td><td class="time">04:00 PM</td><td class="rink">Rinx 2</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185129" target="_blank">1</a></td><td class="team"><a href="Team.aspx?team_id=19136">Mighty Dukes</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185129" target="_blank">3</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Jan 28</td><td class="time">10:00 PM</td><td class="rink">Coca Cola Coliseum</td><td class="team"><a href="Team.aspx?team_id=19326">Super Seals</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185352" target="_blank">5</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185352" target="_blank">5</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Feb 04</td><td class="time">01:00 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185508" target="_blank">3</a></td><td class="team"><a href="Team.aspx?team_id=19275">The Randy Savages</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185508" target="_blank">3</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Feb 11</td><td class="time">09:00 PM</td><td class="rink">Rinx 2</td><td class="team"><a href="Team.aspx?team_id=19392">Old St Pats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185742" target="_blank">1</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=185742" target="_blank">5</a></td>
+		</tr><tr class="rowodd">
+			<td class="date">Feb 25</td><td class="time">06:00 PM</td><td class="rink">Rinx 3</td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=186062" target="_blank">4</a></td><td class="team"><a href="Team.aspx?team_id=19179">Toronto Spitfires</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=186062" target="_blank">9</a></td>
+		</tr><tr class="roweven">
+			<td class="date">Mar 04</td><td class="time">10:15 PM</td><td class="rink">Rinx 1</td><td class="team"><a href="Team.aspx?team_id=19136">Mighty Dukes</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=186285" target="_blank">4</a></td><td class="team"><a href="Team.aspx?team_id=19246">Bobcats</a></td><td class="score"><a href="tnhcGameSheetPrint.aspx?gameid=186285" target="_blank">9</a></td>
+		</tr>
+	</table>
+</div>
+
+
+        </div>
+
+
+    </div>
+
+
+    
+    
+    
+    
+
+
+                    </form>
+                    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>THIS IS TRUE NORTH HOCKEY CANADA</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+
+    <link href="../css/TNHCstyle.css" rel="stylesheet" type="text/css">
+</head>
+<body class="body">
+
+
+
+    <div class="row">
+        <div class="col-xlg-12">
+
+            <div class="footer-banner">
+                <hr class="style7">
+                &copy; 2024 True North Hockey Canada Inc.<br>
+                </hr>
+            </div>
+        </div>
+    </div>
+
+    </div>
+</body>
+</html>
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+
+</html>
