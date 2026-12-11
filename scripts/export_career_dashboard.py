@@ -290,6 +290,9 @@ def main():
         s["simultaneous_teams"] = len(teams_per_sid[s["season_id"]])
         s["ppg"] = round(s["pts"] / s["gp"], 2) if s["gp"] else 0.0
         s["po_ppg"] = round(s["po_pts"] / s["po_gp"], 2) if s["po_gp"] else 0.0
+        tgp = s["team_gp"] if s.get("team_gp") is not None else ((s.get("team_w") or 0) + (s.get("team_l") or 0) + (s.get("team_t") or 0))
+        s["team_gp"] = tgp
+        s["att_pct"] = round((s["gp"] / tgp) * 100.0, 1) if tgp else 0.0
         tinfo = teams_by_slug.get(s["team_slug"], {})
         s["dashboard_url"] = tinfo.get("dashboard_url", "")
         s["is_external"] = tinfo.get("is_external", 0)
@@ -327,6 +330,7 @@ def main():
         }
 
     reg_gp = sum(s["gp"] for s in seasons)
+    reg_team_gp = sum(s["team_gp"] or 0 for s in seasons)
     reg_g = sum(s["g"] for s in seasons)
     reg_a = sum(s["a"] for s in seasons)
     reg_pts = sum(s["pts"] for s in seasons)
@@ -393,7 +397,9 @@ def main():
 
     overview = {
         "regular": {
-            "gp": reg_gp, "g": reg_g, "a": reg_a, "pts": reg_pts, "pim": reg_pim,
+            "gp": reg_gp, "team_gp": reg_team_gp,
+            "att_pct": round((reg_gp / reg_team_gp) * 100.0, 1) if reg_team_gp else 0.0,
+            "g": reg_g, "a": reg_a, "pts": reg_pts, "pim": reg_pim,
             "ppg": round(reg_pts / reg_gp, 2) if reg_gp else 0.0,
             "gpg": round(reg_g / reg_gp, 2) if reg_gp else 0.0,
             "apg": round(reg_a / reg_gp, 2) if reg_gp else 0.0,
@@ -435,6 +441,9 @@ def main():
         pg = po_games_by_team[t["slug"]]
         r_sum = rec_summary(rg)
         p_sum = rec_summary(pg)
+        t_team_gp = sum(s["team_gp"] or 0 for s in seasons if s["team_slug"] == t["slug"])
+        t["team_gp"] = t_team_gp
+        t["att_pct"] = round((t["gp"] / t_team_gp) * 100.0, 1) if t_team_gp else 0.0
         t["reg_w"] = r_sum["w"]
         t["reg_l"] = r_sum["l"]
         t["reg_t"] = r_sum["t"]

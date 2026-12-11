@@ -248,9 +248,9 @@
 
       <div class="grid grid-4 mb-24">
         <div class="kpi-card">
-          <div class="kpi-label">Career Regular Season (${reg.gp} GP)</div>
+          <div class="kpi-label">Career Regular Season (${reg.gp} GP • ${reg.att_pct}% Att)</div>
           <div class="kpi-value">${reg.pts} Pts</div>
-          <div class="kpi-detail">${reg.g}G • ${reg.a}A • ${reg.ppg.toFixed(2)} PPG • ${reg.pim} PIM</div>
+          <div class="kpi-detail">${reg.g}G • ${reg.a}A • ${reg.ppg.toFixed(2)} PPG • ${reg.pim} PIM • ${reg.gp}/${reg.team_gp} Team Gms</div>
         </div>
         <div class="kpi-card green">
           <div class="kpi-label">Regular Season Record</div>
@@ -377,7 +377,7 @@
             <thead>
               <tr>
                 <th>Team</th><th>League</th><th>Era</th><th class="num">Seasons</th>
-                <th class="num">Reg GP</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th>
+                <th class="num">Reg GP</th><th class="num">Att%</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th>
                 <th class="num">PPG</th><th class="num">PIM</th><th class="num">Reg W-L-T</th><th class="num">Pts%</th>
                 <th class="num">PO Box (24+)</th><th class="num">Titles</th>
               </tr>
@@ -394,6 +394,7 @@
                   <td><span class="badge ${t.era === 'beginner' ? 'badge-muted' : 'badge-blue'}">${t.era === 'beginner' ? 'Beginner' : 'Regular'}</span></td>
                   <td class="num">${t.seasons_played}</td>
                   <td class="num">${t.gp || '—'}</td>
+                  <td class="num" style="color:var(--text-muted)" title="${t.gp} of ${t.team_gp} team games">${t.team_gp ? `${t.att_pct}%` : '—'}</td>
                   <td class="num">${t.g}</td>
                   <td class="num">${t.a}</td>
                   <td class="num"><strong>${t.pts}</strong></td>
@@ -411,6 +412,7 @@
                 <td></td>
                 <td class="num"><strong>${ov.seasons_count}</strong></td>
                 <td class="num"><strong>${reg.gp}</strong></td>
+                <td class="num" title="${reg.gp} of ${reg.team_gp} team games"><strong>${reg.att_pct}%</strong></td>
                 <td class="num"><strong>${reg.g}</strong></td>
                 <td class="num"><strong>${reg.a}</strong></td>
                 <td class="num"><strong>${reg.pts}</strong></td>
@@ -428,6 +430,7 @@
                   <td><span class="badge badge-gold">Playoffs</span></td>
                   <td class="num">5</td>
                   <td class="num"><strong>${po.gp}</strong></td>
+                  <td class="num" style="color:var(--text-dim)">—</td>
                   <td class="num"><strong>${po.g}</strong></td>
                   <td class="num"><strong>${po.a}</strong></td>
                   <td class="num"><strong style="color:var(--gold)">${po.pts}</strong></td>
@@ -521,7 +524,7 @@
           label: s.label,
           teams: [],
           teams_count: 0,
-          gp: 0, g: 0, a: 0, pts: 0, pim: 0,
+          gp: 0, team_gp: 0, g: 0, a: 0, pts: 0, pim: 0,
           po_gp: 0, po_g: 0, po_a: 0, po_pts: 0,
           has_live: false,
           finishes: [],
@@ -531,6 +534,7 @@
       agg.teams.push(s);
       agg.teams_count += 1;
       agg.gp += s.gp || 0;
+      agg.team_gp += s.team_gp || 0;
       agg.g += s.g || 0;
       agg.a += s.a || 0;
       agg.pts += s.pts || 0;
@@ -555,6 +559,7 @@
       age: seasonAge(r.season_id),
       team_name: r.teams_count === 1 ? r.teams[0].team_name : `${r.teams_count} Teams`,
       ppg: r.gp ? +(r.pts / r.gp).toFixed(2) : 0,
+      att_pct: r.team_gp ? +((r.gp / r.team_gp) * 100).toFixed(1) : 0,
     }));
 
     groups.sort((a, b) => {
@@ -580,6 +585,7 @@
           <td style="font-size:12px;color:var(--text-muted)">${esc(s.division_name || '—')}</td>
           <td style="color:var(--text-muted)">${esc(s.jersey || '—')}</td>
           <td class="num">${s.gp_tracked ? s.gp : '<span style="color:var(--text-dim)">—*</span>'}</td>
+          <td class="num" style="color:var(--text-muted);font-size:12px" title="${s.gp} of ${s.team_gp} team games">${s.team_gp ? `${s.att_pct}%` : '—'}</td>
           <td class="num">${s.g}</td>
           <td class="num">${s.a}</td>
           <td class="num"><strong>${s.pts}</strong></td>
@@ -610,6 +616,7 @@
           <td style="font-size:12px;color:var(--text-dim)">${isExp ? 'Click to collapse' : 'Click to expand'}</td>
           <td style="color:var(--text-dim)">—</td>
           <td class="num"><strong>${r.gp}</strong></td>
+          <td class="num" style="color:var(--text-muted);font-size:12px" title="${r.gp} of ${r.team_gp} combined team games"><strong>${r.team_gp ? `${r.att_pct}%` : '—'}</strong></td>
           <td class="num"><strong>${r.g}</strong></td>
           <td class="num"><strong>${r.a}</strong></td>
           <td class="num"><strong style="color:var(--cyan)">${r.pts}</strong></td>
@@ -639,6 +646,7 @@
             <td style="font-size:12px;color:var(--text-muted)">${esc(s.division_name || '—')}</td>
             <td style="color:var(--text-muted)">${esc(s.jersey || '—')}</td>
             <td class="num">${s.gp}</td>
+            <td class="num" style="color:var(--text-muted);font-size:12px" title="${s.gp} of ${s.team_gp} team games">${s.team_gp ? `${s.att_pct}%` : '—'}</td>
             <td class="num">${s.g}</td>
             <td class="num">${s.a}</td>
             <td class="num"><strong>${s.pts}</strong></td>
@@ -682,6 +690,7 @@
                 <th>Division</th>
                 <th>#</th>
                 ${th('gp', 'Reg GP')}
+                ${th('att_pct', 'Att%')}
                 ${th('g', 'G')}
                 ${th('a', 'A')}
                 ${th('pts', 'Pts')}
