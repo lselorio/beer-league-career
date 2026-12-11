@@ -919,7 +919,7 @@
       const dir = state.lbSort.dir === 'asc' ? 1 : -1;
       const getVal = (p, c) => {
         if (isPo) {
-          const map = { player_name: p.player_name, seasons: p.po_seasons, gp: p.po_gp, g: p.po_g, a: p.po_a, pts: p.po_pts, ppg: p.po_ppg, pim: p.po_pim, hat_tricks: p.po_hat_tricks };
+          const map = { player_name: p.player_name, seasons: p.po_seasons, gp: p.po_gp, g: p.po_g, a: p.po_a, pts: p.po_pts, ppg: p.po_ppg, pim: p.po_pim, gwg: p.po_gwg || 0, hat_tricks: p.po_hat_tricks };
           return map[c] ?? 0;
         }
         return p[c] ?? 0;
@@ -950,12 +950,15 @@
                 ${th('pts', 'Pts')}
                 ${th('ppg', 'PPG')}
                 ${th('pim', 'PIM')}
+                ${th('gwg', 'GWG*')}
                 ${th('hat_tricks', 'Hat Tricks')}
                 ${!isPo ? th('multi_pt_games', '2+ Pt Gms') : ''}
               </tr>
             </thead>
             <tbody>
-              ${rows.map((p, i) => `
+              ${rows.map((p, i) => {
+                const gwgVal = isPo ? (p.po_gwg || 0) : (p.gwg || 0);
+                return `
                 <tr>
                   <td class="num">${i + 1}</td>
                   <td><button class="link-btn" data-open-player="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
@@ -967,13 +970,16 @@
                   <td class="num"><strong>${isPo ? p.po_pts : p.pts}</strong></td>
                   <td class="num">${(isPo ? p.po_gp : p.gp) ? (isPo ? p.po_ppg : p.ppg).toFixed(2) : '—'}</td>
                   <td class="num">${isPo ? p.po_pim : p.pim}</td>
+                  <td class="num">${gwgVal > 0 ? `<button class="link-btn" style="color:var(--gold)" title="View ${gwgVal} game-winning goal${gwgVal === 1 ? '' : 's'}" data-open-gwg="${esc(p.player_name)}|${isPo ? 'P' : 'R'}">${gwgVal}</button>` : '—'}</td>
                   <td class="num">${isPo ? p.po_hat_tricks : p.hat_tricks}</td>
                   ${!isPo ? `<td class="num">${p.multi_pt_games}</td>` : ''}
                 </tr>
-              `).join('')}
+              `;
+              }).join('')}
             </tbody>
           </table>
         </div>
+        <p style="margin:8px 0 0;font-size:11px;color:var(--text-dim)">* GWG (Game-Winning Goals) tracked from Winter 2012-13 onward (timestamped box scores). Click any GWG count to jump straight to that player's GWG game log.</p>
       `;
     } else if (state.lbSubTab === 'goalies') {
       const gMode = state.goalieHistMode; // 'regular' | 'playoffs' | 'all'
@@ -1175,6 +1181,29 @@
             </div>
           </div>
         </div>
+        ${(ssr.gwg && ssr.gwg.length) ? `
+          <div class="mt-16">
+            <h4 style="margin:0 0 10px;color:#fbbf24">Top ${termLabel} Game-Winning Goals (GWG) <small style="color:var(--text-muted);font-weight:400">2012-13+ Box Scores • Click GWG count for game log</small></h4>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>#</th><th>Player</th><th>Season</th><th class="num">GP</th><th class="num">GWG</th><th class="num">Total G</th><th class="num">Pts</th></tr></thead>
+                <tbody>
+                  ${ssr.gwg.map((r, i) => `
+                    <tr>
+                      <td class="num">${i + 1}</td>
+                      <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
+                      <td><button class="link-btn" data-open-season="${r.season_id}">${esc(r.season_label)}</button></td>
+                      <td class="num">${r.gp}</td>
+                      <td class="num"><button class="link-btn" style="color:#fbbf24" title="View ${r.gwg} GWG game${r.gwg === 1 ? '' : 's'} in ${esc(r.season_label)}" data-open-gwg="${esc(r.player_name)}|R|${r.season_id}"><strong>${r.gwg}</strong></button></td>
+                      <td class="num">${r.g}</td>
+                      <td class="num">${r.pts}</td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </div>
+        ` : ''}
       `;
     }
 
@@ -3211,7 +3240,7 @@
                       <td>${gl.period ? `P${esc(gl.period)}` : '—'}</td>
                       <td style="white-space:nowrap">${esc(gl.time_remaining || '—')}</td>
                       <td style="font-size:12px">${esc(gl.team)}</td>
-                      <td><strong>${esc(scorer)}</strong>${assists.length ? ` <span style="color:var(--text-muted)">(${esc(assists.join(', '))})</span>` : ` <span style="color:var(--text-dim)">${noAstLabel}</span>`}</td>
+                      <td><strong>${esc(scorer)}</strong>${gl.is_gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}${assists.length ? ` <span style="color:var(--text-muted)">(${esc(assists.join(', '))})</span>` : ` <span style="color:var(--text-dim)">${noAstLabel}</span>`}</td>
                     </tr>`;
                   }).join('') : '<tr><td colspan="4" style="color:var(--text-dim)">No goals recorded</td></tr>'}
                 </tbody>
@@ -3255,7 +3284,7 @@
     );
   }
 
-  async function openPlayerModal(playerName) {
+  async function openPlayerModal(playerName, opts = {}) {
     openModal(
       `<h3 class="modal-title">${esc(playerName)}</h3><p class="modal-sub">Loading career profile...</p>`,
       `<div class="loading-box"><div class="spinner"></div></div>`
@@ -3297,10 +3326,12 @@
     const sSum = sumSeasons(summerSeasons);
 
     // Local modal state for sorting & term filtering
+    const gwgGoals = goals.filter((g) => g.gwg);
     let pmTerm = 'all'; // 'all' | 'winter' | 'summer'
     let pmSeasonSort = { col: 'season_id', dir: 'desc' };
-    let pmLogView = 'games'; // 'games' | 'goals' | 'penalties'
-    let pmLogFilter = 'all'; // 'all' | 'R' | 'P'
+    let pmLogView = opts.view || 'games'; // 'games' | 'goals' | 'gwg' | 'penalties'
+    let pmLogFilter = opts.filter || 'all'; // 'all' | 'R' | 'P'
+    let pmSeasonFilter = opts.seasonId || null; // optional season filter (e.g. from Single-Season GWG)
     let pmLogSort = { col: 'd', dir: 'desc' };
     let pmGoalSort = { col: 'n', dir: 'desc' };
     let pmPenSort = { col: 'd', dir: 'desc' };
@@ -3417,8 +3448,10 @@
       const summaryEl = document.getElementById('pm-goal-summary');
       if (!wrap) return;
 
-      if (pmLogView === 'goals') {
-        const filtered = pmLogFilter === 'all' ? goals : goals.filter((g) => g.gt === pmLogFilter);
+      if (pmLogView === 'goals' || pmLogView === 'gwg') {
+        const baseGoals = pmLogView === 'gwg' ? gwgGoals : goals;
+        let filtered = pmLogFilter === 'all' ? baseGoals : baseGoals.filter((g) => g.gt === pmLogFilter);
+        if (pmSeasonFilter) filtered = filtered.filter((g) => g.sid === pmSeasonFilter);
         const dir = pmGoalSort.dir === 'asc' ? 1 : -1;
         const col = pmGoalSort.col;
         const sorted = [...filtered].sort((a, b) => {
@@ -3433,18 +3466,28 @@
           const p2 = filtered.filter((g) => g.per === '2').length;
           const p3 = filtered.filter((g) => g.per === '3').length;
           const ot = filtered.filter((g) => g.per && !['1', '2', '3'].includes(g.per)).length;
+          const gwgCnt = filtered.filter((g) => g.gwg).length;
           const pre12 = filtered.filter((g) => g.sid < '201209').length;
           const unast = filtered.filter((g) => g.sid >= '201209' && !g.a1 && !g.a2).length;
           summaryEl.classList.remove('hidden');
           summaryEl.innerHTML = `
-            <span class="badge badge-blue">Total: ${filtered.length} G</span>
+            <span class="badge ${pmLogView === 'gwg' ? 'badge-gold' : 'badge-blue'}">${pmLogView === 'gwg' ? `GWG: ${filtered.length}` : `Total: ${filtered.length} G`}</span>
+            ${pmLogView === 'goals' && gwgCnt ? `<span class="badge badge-gold">GWG: ${gwgCnt}</span>` : ''}
             <span class="badge badge-muted">P1: ${p1}</span>
             <span class="badge badge-muted">P2: ${p2}</span>
             <span class="badge badge-muted">P3: ${p3}</span>
             ${ot ? `<span class="badge badge-gold">OT: ${ot}</span>` : ''}
             <span class="badge badge-muted">Unassisted (2012-13+): ${unast}</span>
             ${pre12 ? `<span class="badge badge-muted">Pre-2012-13 (no per/ast): ${pre12}</span>` : ''}
+            ${pmSeasonFilter ? `<button class="badge badge-blue" id="pm-clear-season" style="cursor:pointer">Season: ${esc(seasonLabel(pmSeasonFilter))} ×</button>` : ''}
           `;
+          const clrBtn = document.getElementById('pm-clear-season');
+          if (clrBtn) {
+            clrBtn.addEventListener('click', () => {
+              pmSeasonFilter = null;
+              renderLogSection();
+            });
+          }
         }
 
         const th = (key, label, isNum = true) => {
@@ -3477,7 +3520,7 @@
                 const assists = [fmtAssist(g.a1), fmtAssist(g.a2)].filter(Boolean);
                 return `
                   <tr class="clickable" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">
-                    <td class="num" style="color:var(--cyan)"><strong>#${g.n}</strong></td>
+                    <td class="num" style="color:var(--cyan);white-space:nowrap"><strong>#${g.n}</strong>${g.gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}</td>
                     <td style="white-space:nowrap">${esc(g.d)}</td>
                     <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                     <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
@@ -3682,8 +3725,8 @@
             </div>
             <div class="kpi-card green">
               <div class="kpi-label">Milestones</div>
-              <div class="kpi-value">${pCareer ? pCareer.hat_tricks : 0} Hat Tricks</div>
-              <div class="kpi-detail">${pCareer ? `${pCareer.multi_pt_games} multi-pt games • Best: ${pCareer.max_pts_game} pts` : ''}</div>
+              <div class="kpi-value">${pCareer ? pCareer.hat_tricks : 0} Hat Tricks${gwgGoals.length ? ` • <button class="link-btn" id="pm-jump-gwg" style="color:#fbbf24;font-size:inherit;font-weight:800">${gwgGoals.length} GWG</button>` : ''}</div>
+              <div class="kpi-detail">${pCareer ? `${pCareer.multi_pt_games} multi-pt games • Best: ${pCareer.max_pts_game} pts${pCareer.po_gwg ? ` • ${pCareer.po_gwg} PO GWG` : ''}` : ''}</div>
             </div>
             <div class="kpi-card purple">
               <div class="kpi-label">${gCareer ? 'Goaltending' : 'Penalty Minutes'}</div>
@@ -3764,16 +3807,17 @@
         ` : ''}
 
         ${(games.length || goals.length || penalties.length) ? `
-          <div class="controls-bar" style="margin-bottom:8px">
+          <div class="controls-bar" style="margin-bottom:8px" id="pm-log-bar">
             <div class="pill-group" id="pm-log-view">
-              <button class="pill-btn active" data-v="games">Game Log (${games.length})</button>
-              <button class="pill-btn" data-v="goals">Goal Log (${goals.length})</button>
-              <button class="pill-btn" data-v="penalties">Penalty Log (${penalties.length})</button>
+              <button class="pill-btn ${pmLogView === 'games' ? 'active' : ''}" data-v="games">Game Log (${games.length})</button>
+              <button class="pill-btn ${pmLogView === 'goals' ? 'active' : ''}" data-v="goals">Goal Log (${goals.length})</button>
+              ${gwgGoals.length ? `<button class="pill-btn ${pmLogView === 'gwg' ? 'active' : ''}" data-v="gwg">GWG Log (${gwgGoals.length})</button>` : ''}
+              <button class="pill-btn ${pmLogView === 'penalties' ? 'active' : ''}" data-v="penalties">Penalty Log (${penalties.length})</button>
             </div>
             <div class="pill-group" id="pm-log-filter">
-              <button class="pill-btn active" data-f="all">All</button>
-              <button class="pill-btn" data-f="R">Regular</button>
-              <button class="pill-btn" data-f="P">Playoffs</button>
+              <button class="pill-btn ${pmLogFilter === 'all' ? 'active' : ''}" data-f="all">All</button>
+              <button class="pill-btn ${pmLogFilter === 'R' ? 'active' : ''}" data-f="R">Regular</button>
+              <button class="pill-btn ${pmLogFilter === 'P' ? 'active' : ''}" data-f="P">Playoffs</button>
             </div>
           </div>
           <div id="pm-goal-summary" class="hidden" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px"></div>
@@ -3820,6 +3864,23 @@
 
     if (seasons.length) renderSeasonSection();
     if (games.length || goals.length) renderLogSection();
+    const jumpGwgBtn = document.getElementById('pm-jump-gwg');
+    if (jumpGwgBtn && vGrp) {
+      jumpGwgBtn.addEventListener('click', () => {
+        pmLogView = 'gwg';
+        pmSeasonFilter = null;
+        vGrp.querySelectorAll('.pill-btn').forEach((x) => x.classList.toggle('active', x.dataset.v === 'gwg'));
+        renderLogSection();
+        const bar = document.getElementById('pm-log-bar');
+        if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+    if (opts.view === 'gwg') {
+      requestAnimationFrame(() => {
+        const bar = document.getElementById('pm-log-bar');
+        if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
     if (gHistAll && gHistAll.all && gHistAll.all.total_gp > 0) {
       renderGoalieHistChart('pm_goalie_hist', 'pm-ghist-canvas', gHistAll[pmGoalieHistMode] || gHistAll.all);
       const ghPills = document.getElementById('pm-ghist-pills');
@@ -4346,6 +4407,13 @@
 
   // ---- Global Event Delegation ----
   document.addEventListener('click', (e) => {
+    const gwgBtn = e.target.closest('[data-open-gwg]');
+    if (gwgBtn) {
+      e.stopPropagation();
+      const [pname, flt, sid] = gwgBtn.dataset.openGwg.split('|');
+      openPlayerModal(pname, { view: 'gwg', filter: flt || 'all', seasonId: sid || null });
+      return;
+    }
     const playerBtn = e.target.closest('[data-open-player]');
     if (playerBtn) {
       e.stopPropagation();

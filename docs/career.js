@@ -987,9 +987,12 @@
           <div class="kpi-detail">${bg.three_pt_count} games with 3+ pts • ${bg.multi_g_count} multi-goal</div>
         </div>
         <div class="kpi-card gold">
-          <div class="kpi-label">Hat Tricks</div>
-          <div class="kpi-value">${bg.hat_tricks_count}</div>
-          <div class="kpi-detail">${bg.multi_a_count} multi-assist games</div>
+          <div class="kpi-label">Hat Tricks &amp; GWG*</div>
+          <div class="kpi-value">${bg.hat_tricks_count} HT${(() => {
+            const gwgCnt = state.data.logs.goals.filter((g) => g.gwg && (mode === 'all' || (mode === 'playoffs' ? g.gt === 'P' : g.gt === 'R'))).length;
+            return gwgCnt ? ` • <button class="link-btn" id="hl-jump-gwg" style="color:var(--gold);font-size:inherit;font-weight:800">${gwgCnt} GWG</button>` : '';
+          })()}</div>
+          <div class="kpi-detail">${bg.multi_a_count} multi-assist games • GWG tracked 2012-13+</div>
         </div>
         <div class="kpi-card purple">
           <div class="kpi-label">Longest Point Streak</div>
@@ -1093,6 +1096,14 @@
         });
       }
     });
+    const hlJumpGwg = document.getElementById('hl-jump-gwg');
+    if (hlJumpGwg) {
+      hlJumpGwg.addEventListener('click', () => {
+        state.logSubTab = 'gwg';
+        state.logType = mode === 'playoffs' ? 'P' : (mode === 'all' ? 'all' : 'R');
+        switchTab('logs');
+      });
+    }
     applyStickyColumns(el);
   }
 
@@ -1427,7 +1438,10 @@
       return true;
     };
 
-    let rows = state.data.logs[sub].filter(filterRow);
+    let rows = (sub === 'gwg'
+      ? state.data.logs.goals.filter((g) => g.gwg)
+      : state.data.logs[sub]
+    ).filter(filterRow);
 
     if (sub === 'games') {
       const col = state.logSort.col;
@@ -1493,10 +1507,10 @@
           </table>
         </div>
       `;
-    } else if (sub === 'goals') {
+    } else if (sub === 'goals' || sub === 'gwg') {
       tableHtml = `
         <p style="margin:0 0 10px;font-size:12px;color:var(--text-muted)">
-          Showing <strong>${visible.length}</strong> of <strong>${rows.length}</strong> filtered goals. Click any row for the full game box score.
+          Showing <strong>${visible.length}</strong> of <strong>${rows.length}</strong> filtered ${sub === 'gwg' ? 'game-winning goals (2012-13+)' : 'goals'}. Click any row for the full game box score.
         </p>
         <div class="table-wrap">
           <table class="data-table">
@@ -1504,9 +1518,9 @@
               <tr><th>#</th><th>Date</th><th>Team</th><th>Opponent</th><th>Goalie</th><th class="num">Per / Time</th><th>Assists</th><th class="num">Score</th></tr>
             </thead>
             <tbody>
-              ${visible.map((r) => `
+              ${visible.length ? visible.map((r) => `
                 <tr class="clickable" data-open-cgame="${esc(r.ts)}:${esc(r.sid)}:${r.gid}:${esc(r.gt)}">
-                  <td class="num"><strong>${esc(r.n)}</strong></td>
+                  <td class="num" style="white-space:nowrap"><strong>${esc(r.n)}</strong>${r.gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}</td>
                   <td style="white-space:nowrap;font-size:12px">${esc(r.d)}${r.gt === 'P' ? ' <span class="badge badge-gold">PO</span>' : ''}</td>
                   <td>${teamBadge(r.tn, r.bc)}</td>
                   <td><strong>${esc(r.opp)}</strong></td>
@@ -1515,7 +1529,7 @@
                   <td style="font-size:12px">${[r.a1, r.a2].filter(Boolean).map(esc).join(', ') || '<span style="color:var(--text-dim)">Unassisted</span>'}</td>
                   <td class="num" style="white-space:nowrap">${esc(r.sc)} ${resultBadge(r.res)}</td>
                 </tr>
-              `).join('')}
+              `).join('') : `<tr><td colspan="8" style="color:var(--text-dim)">No ${sub === 'gwg' ? 'game-winning goals' : 'goals'} in this filter.</td></tr>`}
             </tbody>
           </table>
         </div>
@@ -1550,6 +1564,8 @@
 
     const regGamesCnt = state.data.logs.games.filter((g) => g.gt === 'R').length;
     const regGoalsCnt = state.data.logs.goals.filter((g) => g.gt === 'R').length;
+    const regGwgCnt = state.data.logs.goals.filter((g) => g.gwg && g.gt === 'R').length;
+    const allGwgCnt = state.data.logs.goals.filter((g) => g.gwg).length;
     const regPensCnt = state.data.logs.penalties.filter((g) => g.gt === 'R').length;
 
     el.innerHTML = `
@@ -1570,6 +1586,7 @@
           <div class="pill-group" id="lg-sub-pills">
             <button class="pill-btn ${sub === 'games' ? 'active' : ''}" data-sub="games">Game Log (${state.logType === 'R' ? regGamesCnt : state.logType === 'P' ? (state.data.logs.games.length - regGamesCnt) : state.data.logs.games.length})</button>
             <button class="pill-btn ${sub === 'goals' ? 'active' : ''}" data-sub="goals">Goal Log (${state.logType === 'R' ? regGoalsCnt : state.logType === 'P' ? (state.data.logs.goals.length - regGoalsCnt) : state.data.logs.goals.length})</button>
+            <button class="pill-btn ${sub === 'gwg' ? 'active' : ''}" data-sub="gwg">GWG Log (${state.logType === 'R' ? regGwgCnt : state.logType === 'P' ? (allGwgCnt - regGwgCnt) : allGwgCnt})</button>
             <button class="pill-btn ${sub === 'penalties' ? 'active' : ''}" data-sub="penalties">Penalty Log (${state.logType === 'R' ? regPensCnt : state.logType === 'P' ? (state.data.logs.penalties.length - regPensCnt) : state.data.logs.penalties.length})</button>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap">
@@ -1799,7 +1816,7 @@
                         <td>${s.period ? `P${esc(s.period)}` : '—'}</td>
                         <td>${esc(s.time_remaining || '—')}</td>
                         <td>${esc(s.team)}</td>
-                        <td><strong>${esc(s.scorer_name || `#${s.scorer_jersey}`)}</strong></td>
+                        <td><strong>${esc(s.scorer_name || `#${s.scorer_jersey}`)}</strong>${s.is_gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}</td>
                         <td style="color:var(--text-muted)">${[s.assist1_name, s.assist2_name].filter(Boolean).map(esc).join(', ') || 'Unassisted'}</td>
                       </tr>
                     `;
@@ -2615,7 +2632,7 @@
                       <td>${s.period ? `P${esc(s.period)}` : '—'}</td>
                       <td style="white-space:nowrap">${esc(s.time_remaining || '—')}</td>
                       <td>${esc(s.team)}</td>
-                      <td><strong>${esc(s.scorer_name || `#${s.scorer_jersey}`)}</strong></td>
+                      <td><strong>${esc(s.scorer_name || `#${s.scorer_jersey}`)}</strong>${s.is_gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}</td>
                       <td style="font-size:12px;color:var(--text-muted)">${esc(asts) || 'Unassisted'}</td>
                     </tr>`;
                   }).join('') : '<tr><td colspan="5" style="color:var(--text-dim)">No goals scored.</td></tr>'}

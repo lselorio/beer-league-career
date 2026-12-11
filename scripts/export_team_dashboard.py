@@ -366,6 +366,68 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
         GROUP BY player_name
     """).fetchall()}
 
+    # Game-Winning Goals (GWG) from Winter 2012-13+ timestamped box scores
+    # Official hockey rule: in any win (bd_score > opp_score), the (opp_score + 1)-th
+    # chronological team goal is the GWG.
+    def _gwg_parse_per(p):
+        s = str(p or "").strip().upper()
+        if s in ("1", "1ST"):
+            return 1
+        if s in ("2", "2ND"):
+            return 2
+        if s in ("3", "3RD"):
+            return 3
+        if "OT" in s or s == "4":
+            return 4
+        return None
+
+    def _gwg_parse_rem(t):
+        parts = str(t or "").strip().split(":")
+        if len(parts) == 2 and parts[0].isdigit() and parts[1].isdigit():
+            return int(parts[0]) * 60 + int(parts[1])
+        return -1
+
+    bd_goals_for_gwg = defaultdict(list)
+    for gr in c.execute("""
+        SELECT id, season_id, game_id, period, time_remaining, scorer_name
+        FROM game_goals
+        WHERE is_blue_devils = 1 AND season_id >= '201209'
+        ORDER BY id
+    """).fetchall():
+        bd_goals_for_gwg[(gr["season_id"], gr["game_id"])].append(gr)
+
+    gwg_goal_ids = set()
+    gwg_reg_by_player = defaultdict(int)
+    gwg_po_by_player = defaultdict(int)
+    gwg_reg_by_player_season = defaultdict(int)
+
+    for gw in c.execute("""
+        SELECT game_id, season_id, game_type, bd_score, opp_score
+        FROM games
+        WHERE has_gamesheet = 1 AND season_id >= '201209' AND result = 'W'
+    """).fetchall():
+        glist = bd_goals_for_gwg[(gw["season_id"], gw["game_id"])]
+        evs = []
+        for x in glist:
+            p = _gwg_parse_per(x["period"])
+            if p is None:
+                continue
+            evs.append((p, -_gwg_parse_rem(x["time_remaining"]), x["id"], x["scorer_name"]))
+        if len(evs) != (gw["bd_score"] or 0):
+            continue
+        evs.sort(key=lambda e: (e[0], e[1], e[2]))
+        idx = gw["opp_score"] or 0
+        if idx >= len(evs):
+            continue
+        _, _, gid_row, scorer = evs[idx]
+        gwg_goal_ids.add(gid_row)
+        if scorer:
+            if gw["game_type"] == "playoff":
+                gwg_po_by_player[scorer] += 1
+            else:
+                gwg_reg_by_player[scorer] += 1
+                gwg_reg_by_player_season[(gw["season_id"], scorer)] += 1
+
     all_player_names = sorted(set(sk_reg_map.keys()) | set(sk_po_map.keys()))
     skaters_career = []
     for name in all_player_names:
@@ -388,6 +450,7 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
             "pts": rpts, "pim": reg.get("pim", 0) or 0,
             "ppg": round(rpts / rgp, 2) if rgp else 0.0,
             "gpg": round((reg.get("g", 0) or 0) / rgp, 2) if rgp else 0.0,
+            "gwg": gwg_reg_by_player.get(name, 0),
             "hat_tricks": ms.get("hat_tricks", 0) or 0,
             "multi_pt_games": ms.get("multi_pt_games", 0) or 0,
             "max_pts_game": ms.get("max_pts_game", 0) or 0,
@@ -395,6 +458,7 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
             "po_gp": pgp, "po_g": po.get("g", 0) or 0, "po_a": po.get("a", 0) or 0,
             "po_pts": ppts, "po_pim": po.get("pim", 0) or 0,
             "po_ppg": round(ppts / pgp, 2) if pgp else 0.0,
+            "po_gwg": gwg_po_by_player.get(name, 0),
             "po_hat_tricks": po.get("hat_tricks", 0) or 0,
             "reg24_gp": r24gp, "reg24_pts": r24pts,
             "reg24_ppg": round(r24pts / r24gp, 2) if r24gp else 0.0,
@@ -517,11 +581,41 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
                 ORDER BY {order_sql}, p.season_id DESC
                 LIMIT {limit}
             """).fetchall()]
+        # Single-season GWG leaders (Winter 2012-13+)
+        ss_gwg_rows = []
+        season_meta_map = {s["season_id"]: s for s in seasons}
+        pss_lookup = {
+            (r["season_id"], r["player_name"]): dict(r)
+            for r in c.execute(
+                "SELECT season_id, player_name, jersey, gp, g, a, pts, pim FROM player_season_stats WHERE COALESCE(gp,0) > 0 OR COALESCE(pts,0) > 0"
+            ).fetchall()
+        }
+        for (sid_k, pname), gwg_cnt in gwg_reg_by_player_season.items():
+            smeta = season_meta_map.get(sid_k)
+            if not smeta or (term_filter and smeta["term"] != term_filter):
+                continue
+            pr = pss_lookup.get((sid_k, pname), {})
+            ss_gwg_rows.append({
+                "season_id": sid_k,
+                "season_label": smeta["label"],
+                "division_name": smeta["division_name"],
+                "term": smeta["term"],
+                "player_name": pname,
+                "jersey": pr.get("jersey"),
+                "gp": pr.get("gp", 0),
+                "g": pr.get("g", 0),
+                "a": pr.get("a", 0),
+                "pts": pr.get("pts", 0),
+                "pim": pr.get("pim", 0),
+                "gwg": gwg_cnt,
+            })
+        ss_gwg_rows.sort(key=lambda r: (-r["gwg"], -r["g"], -r["pts"], r["season_id"]), reverse=False)
         return {
             "points": q_ss("p.pts DESC, p.g DESC", "AND p.pts > 0"),
             "goals": q_ss("p.g DESC, p.pts DESC", "AND p.g > 0"),
             "assists": q_ss("p.a DESC, p.pts DESC", "AND p.a > 0"),
             "pim": q_ss("p.pim DESC, p.gp ASC", "AND p.pim > 0"),
+            "gwg": ss_gwg_rows[:20],
         }
 
     single_season_records = {
@@ -1717,6 +1811,21 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
                     for k in ("scorer_name", "assist1_name", "assist2_name"):
                         if gl.get(k):
                             gl[k] = normalize_name(gl[k])
+            # Tag the Game-Winning Goal (Winter 2012-13+ timestamped box scores)
+            if (g.get("season_id") or "") >= "201209" and g.get("has_gamesheet"):
+                hs, as_ = g.get("home_score"), g.get("away_score")
+                if hs is not None and as_ is not None and hs != as_:
+                    win_side = "home_scoring" if hs > as_ else "away_scoring"
+                    lose_score = min(hs, as_)
+                    w_goals = g.get(win_side, [])
+                    evs = []
+                    for i_g, gl in enumerate(w_goals):
+                        p_num = _gwg_parse_per(gl.get("period"))
+                        if p_num is not None:
+                            evs.append((p_num, -_gwg_parse_rem(gl.get("time_remaining")), i_g, gl))
+                    if len(evs) == max(hs, as_) and lose_score < len(evs):
+                        evs.sort(key=lambda e: (e[0], e[1], e[2]))
+                        evs[lose_score][3]["is_gwg"] = True
             for side in ("home_penalties", "away_penalties"):
                 for pn in g.get(side, []):
                     if pn.get("player_name"):
@@ -1805,7 +1914,7 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
 
     bd_goals_by_player = defaultdict(list)
     for r in c.execute("""
-        SELECT gl.scorer_name, gl.season_id, gl.game_id, gl.game_type, g.date_iso,
+        SELECT gl.id AS goal_row_id, gl.scorer_name, gl.season_id, gl.game_id, gl.game_type, g.date_iso,
                g.opponent_name, g.bd_score, g.opp_score, g.result, g.rink,
                gl.period, gl.time_remaining, gl.assist1_name, gl.assist2_name,
                gl.assist1_jersey, gl.assist2_jersey
@@ -1816,14 +1925,17 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
     """).fetchall():
         a1 = r["assist1_name"] or (f"#{r['assist1_jersey']}" if r["assist1_jersey"] else "")
         a2 = r["assist2_name"] or (f"#{r['assist2_jersey']}" if r["assist2_jersey"] else "")
-        bd_goals_by_player[r["scorer_name"]].append({
+        g_entry = {
             "sid": r["season_id"], "gid": r["game_id"],
             "gt": "P" if r["game_type"] == "playoff" else "R",
             "d": r["date_iso"] or "", "opp": r["opponent_name"] or "",
             "sc": f"{r['bd_score']}-{r['opp_score']}", "res": r["result"] or "",
             "per": r["period"] or "", "tm": r["time_remaining"] or "",
             "a1": a1, "a2": a2,
-        })
+        }
+        if r["goal_row_id"] in gwg_goal_ids:
+            g_entry["gwg"] = 1
+        bd_goals_by_player[r["scorer_name"]].append(g_entry)
 
     bd_pens_by_player = defaultdict(list)
     for r in all_pen_rows:

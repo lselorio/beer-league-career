@@ -174,7 +174,8 @@ CREATE TABLE career_goals (
     period TEXT,
     time_remaining TEXT,
     assist1_name TEXT,
-    assist2_name TEXT
+    assist2_name TEXT,
+    is_gwg INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX idx_cgl_date ON career_goals(date_iso);
 
@@ -561,9 +562,52 @@ def build_career_db(bd_sqlite_path: Path):
                 mate_team_games[(mlow, slug)].add(full_key)
                 mate_seasons[mlow].add((slug, sid))
 
+        # Compute GWG goal row IDs for this team (Winter 2012-13+ timestamped wins)
+        def _gwg_per(p):
+            s = str(p or "").strip().upper()
+            if s in ("1", "1ST"):
+                return 1
+            if s in ("2", "2ND"):
+                return 2
+            if s in ("3", "3RD"):
+                return 3
+            if "OT" in s or s == "4":
+                return 4
+            return None
+
+        def _gwg_rem(t):
+            parts = str(t or "").strip().split(":")
+            if len(parts) == 2 and parts[0].isdigit() and parts[1].isdigit():
+                return int(parts[0]) * 60 + int(parts[1])
+            return -1
+
+        team_goals_by_game = defaultdict(list)
+        for gr in sc.execute(
+            """SELECT id, season_id, game_id, game_type, period, time_remaining
+               FROM game_goals WHERE is_blue_devils = 1 AND season_id >= '201209' ORDER BY id"""
+        ).fetchall():
+            team_goals_by_game[(gr["season_id"], gr["game_id"], gr["game_type"])].append(gr)
+
+        src_gwg_ids = set()
+        for gw in sc.execute(
+            """SELECT season_id, game_id, game_type, bd_score, opp_score
+               FROM games WHERE has_gamesheet = 1 AND season_id >= '201209' AND result = 'W'"""
+        ).fetchall():
+            evs = []
+            for x in team_goals_by_game[(gw["season_id"], gw["game_id"], gw["game_type"])]:
+                p = _gwg_per(x["period"])
+                if p is not None:
+                    evs.append((p, -_gwg_rem(x["time_remaining"]), x["id"]))
+            if len(evs) != (gw["bd_score"] or 0):
+                continue
+            evs.sort()
+            idx = gw["opp_score"] or 0
+            if idx < len(evs):
+                src_gwg_ids.add(evs[idx][2])
+
         # Goals scored by Lowell + Chemistry connections
         for gl in sc.execute(
-            """SELECT gl.season_id, gl.game_id, gl.game_type, gl.period, gl.time_remaining,
+            """SELECT gl.id AS goal_row_id, gl.season_id, gl.game_id, gl.game_type, gl.period, gl.time_remaining,
                       gl.scorer_name, gl.assist1_name, gl.assist2_name,
                       g.date_iso, g.opponent_name, g.bd_score, g.opp_score, g.result, g.rink,
                       g.is_blue_devils_home, g.home_goalie, g.away_goalie
@@ -588,13 +632,14 @@ def build_career_db(bd_sqlite_path: Path):
                     """INSERT INTO career_goals (
                         team_slug, team_name, badge_color, season_id, season_label, game_id, game_type,
                         date_iso, opponent_name, opp_goalie, team_score, opp_score, result, rink,
-                        period, time_remaining, assist1_name, assist2_name
-                    ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+                        period, time_remaining, assist1_name, assist2_name, is_gwg
+                    ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
                     (
                         slug, tname, src["badge_color"], gl["season_id"], srow.get("label", gl["season_id"]),
                         gl["game_id"], gl["game_type"], gl["date_iso"], gl["opponent_name"], opp_goalie,
                         gl["bd_score"], gl["opp_score"], gl["result"], gl["rink"],
                         gl["period"], gl["time_remaining"], a1_name or "", a2_name or "",
+                        1 if gl["goal_row_id"] in src_gwg_ids else 0,
                     ),
                 )
                 for idx, ast in enumerate([a1_name, a2_name]):

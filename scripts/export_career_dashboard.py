@@ -643,7 +643,7 @@ def main():
         else:
             reg_goal_idx += 1
             num_lbl = f"#{reg_goal_idx}"
-        goal_log.append({
+        g_entry = {
             "n": num_lbl,
             "ts": gl["team_slug"],
             "tn": gl["team_name"],
@@ -662,7 +662,10 @@ def main():
             "tm": gl["time_remaining"] or "",
             "a1": gl["assist1_name"] or "",
             "a2": gl["assist2_name"] or "",
-        })
+        }
+        if gl.get("is_gwg"):
+            g_entry["gwg"] = 1
+        goal_log.append(g_entry)
     goal_log.reverse()
 
     penalty_log = [{
