@@ -71,6 +71,27 @@ def parse_hour(time_raw: str | None) -> int | None:
     return h
 
 
+def infer_po_iso(date_raw: str | None, sid: str) -> str:
+    """Convert historical playoff date_raw like 'Mar 02 11:00' or 'Feb 29 10:15' into YYYY-MM-DD.
+    Winter seasons (sid ending in '09') play Jan–Jun playoffs in year+1; Summer ('05') in year.
+    Uses a leap year (2020) when parsing month/day so Feb 29 (e.g. 2012-02-29) parses cleanly."""
+    s = (date_raw or "").strip()
+    base_yr = int(sid[:4])
+    term = sid[4:]
+    m = re.search(r"([A-Za-z]{3,9})\s+(\d{1,2})", s)
+    if m:
+        mon_str, day_str = m.group(1), m.group(2)
+        for fmt in ("%Y %b %d", "%Y %B %d"):
+            try:
+                d = dt.datetime.strptime(f"2020 {mon_str} {day_str}", fmt)
+                yr = base_yr + 1 if (term == "09" and d.month <= 6) else base_yr
+                return f"{yr:04d}-{d.month:02d}-{d.day:02d}"
+            except ValueError:
+                pass
+    yr = base_yr + 1 if term == "09" else base_yr
+    return f"{yr:04d}-12-31"
+
+
 def time_bucket(time_raw: str | None) -> str | None:
     h = parse_hour(time_raw)
     if h is None:
@@ -918,6 +939,90 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
         "playoffs_boxscore": build_division_splits(po_bs_norm, "playoffs_boxscore"),
     }
 
+    # --- Record & PIM by Referee (deduplicating ref1 == ref2 per game, skipping '-' placeholders) ---
+    pim_by_game = defaultdict(lambda: [0, 0])  # (sid, gid) -> [team_pim, opp_pim]
+    for pr in c.execute("""
+        SELECT season_id, game_id, is_blue_devils, COALESCE(SUM(pim), 0) AS pim
+        FROM game_penalties
+        GROUP BY season_id, game_id, is_blue_devils
+    """).fetchall():
+        if pr["is_blue_devils"]:
+            pim_by_game[(pr["season_id"], pr["game_id"])][0] += pr["pim"] or 0
+        else:
+            pim_by_game[(pr["season_id"], pr["game_id"])][1] += pr["pim"] or 0
+
+    def clean_ref(val: str | None) -> str | None:
+        s = (val or "").strip()
+        if not s or s == "-":
+            return None
+        if s.isdigit():
+            return str(int(s))
+        return s
+
+    ref_games_by_mode = {m: defaultdict(list) for m in ("all", "regular", "playoffs")}
+    ref_detail_games = defaultdict(list)
+
+    for gm in (reg_games + po_bs_games):
+        if not gm["has_gamesheet"] or gm["result"] not in ("W", "L", "T", "OTL"):
+            continue
+        r1 = clean_ref(gm["ref1"])
+        r2 = clean_ref(gm["ref2"])
+        refs = sorted({r for r in (r1, r2) if r}, key=lambda x: (int(x) if x.isdigit() else 999999, x))
+        if not refs:
+            continue
+        bd_pim, opp_pim = pim_by_game[(gm["season_id"], gm["game_id"])]
+        entry_game = {
+            "season_id": gm["season_id"],
+            "result": gm["result"],
+            "gf": gm["bd_score"] or 0,
+            "ga": gm["opp_score"] or 0,
+            "bd_pim": bd_pim,
+            "opp_pim": opp_pim,
+        }
+        gmode = "playoffs" if gm["game_type"] == "playoff" else "regular"
+        for rf in refs:
+            ref_games_by_mode["all"][rf].append(entry_game)
+            ref_games_by_mode[gmode][rf].append(entry_game)
+            partner = [x for x in refs if x != rf]
+            ref_detail_games[rf].append({
+                "sid": gm["season_id"],
+                "gid": gm["game_id"],
+                "gt": "P" if gm["game_type"] == "playoff" else "R",
+                "d": gm["date_iso"] or "",
+                "opp": gm["opponent_name"] or "",
+                "sc": f"{gm['bd_score']}-{gm['opp_score']}",
+                "res": gm["result"] or "",
+                "rk": gm["rink"] or "",
+                "bd_pim": bd_pim,
+                "opp_pim": opp_pim,
+                "partner": partner[0] if partner else "",
+            })
+
+    def build_referee_splits(ref_map: dict) -> list[dict]:
+        out = []
+        for rf, grp in ref_map.items():
+            entry = make_split_entry(f"Ref #{rf}", grp)
+            entry["ref"] = rf
+            sids = [x["season_id"] for x in grp]
+            entry["first_season"] = min(sids)
+            entry["last_season"] = max(sids)
+            bd_p = sum(x["bd_pim"] for x in grp)
+            op_p = sum(x["opp_pim"] for x in grp)
+            entry["bd_pim"] = bd_p
+            entry["opp_pim"] = op_p
+            entry["bd_pim_pg"] = per_game(bd_p, entry["gp"])
+            entry["opp_pim_pg"] = per_game(op_p, entry["gp"])
+            entry["pim_diff"] = op_p - bd_p  # positive = opponents penalized more than team
+            out.append(entry)
+        out.sort(key=lambda x: (-x["gp"], -x["pts_pct"], int(x["ref"]) if x["ref"].isdigit() else 999999))
+        return out
+
+    splits["by_referee"] = {
+        "all": build_referee_splits(ref_games_by_mode["all"]),
+        "regular": build_referee_splits(ref_games_by_mode["regular"]),
+        "playoffs": build_referee_splits(ref_games_by_mode["playoffs"]),
+    }
+
     # --- Chemistry ---
     duo_counts = defaultdict(lambda: {"total": 0, "primary": 0, "secondary": 0})
     player_chem = defaultdict(lambda: defaultdict(int))
@@ -1038,13 +1143,13 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
                     "game_id": pg["game_id"], "season_id": pg["season_id"],
                     "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
                     "game_type": "playoff",
-                    "date_iso": (bs["date_iso"] if bs else f"{pg['season_id'][:4]} ({pg['date_raw']})"),
+                    "date_iso": (bs["date_iso"] if bs and bs["date_iso"] else infer_po_iso(pg["date_raw"], pg["season_id"])),
                     "opponent": opp, "bd_score": bd_sc, "opp_score": 0,
                     "result": "W", "rink": (bs["rink"] if bs else pg["rink"]) or "",
                     "bd_goalie": gl, "is_forfeit": False, "has_gamesheet": bool(bs),
                     "stage": pg["bracket_or_stage"] or "Playoffs",
                 })
-        shutouts.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
+        shutouts.sort(key=lambda x: (x["date_iso"] or "", x["season_id"]), reverse=True)
 
         comebacks, blown_leads, latest_comebacks, latest_blown_leads = [], [], [], []
         for gm in (reg_games + po_bs_games):
@@ -1314,7 +1419,7 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
             "game_id": pg["game_id"], "season_id": pg["season_id"],
             "season_label": season_label_map.get(pg["season_id"], pg["season_id"]),
             "game_type": "playoff",
-            "date_iso": f"{pg['season_id'][:4]} ({pg['date_raw']})",
+            "date_iso": infer_po_iso(pg["date_raw"], pg["season_id"]),
             "opponent": opp, "bd_score": bd_sc, "opp_score": opp_sc,
             "margin": margin, "rink": pg["rink"] or "",
             "bd_goalie": "", "is_home": is_home, "is_forfeit": False,
@@ -1325,8 +1430,8 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
         else:
             mercy_losses.append(entry)
 
-    mercy_wins.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
-    mercy_losses.sort(key=lambda x: (x["season_id"], x["date_iso"] or ""), reverse=True)
+    mercy_wins.sort(key=lambda x: (x["date_iso"] or "", x["season_id"]), reverse=True)
+    mercy_losses.sort(key=lambda x: (x["date_iso"] or "", x["season_id"]), reverse=True)
 
     mercy_opp = defaultdict(lambda: {"wins": 0, "losses": 0})
     for g in mercy_wins:
@@ -1341,22 +1446,6 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
     ]
 
     # --- Streaks ---
-    def infer_po_iso(date_raw: str | None, sid: str) -> str:
-        s = (date_raw or "").strip()
-        m = re.match(r"^([A-Za-z]+)\s+(\d{1,2})", s)
-        if not m:
-            return f"{sid[:4]}-12-31"
-        base_yr = int(sid[:4])
-        term = sid[4:]
-        for fmt in ("%b %d", "%B %d"):
-            try:
-                d = dt.datetime.strptime(f"{m.group(1)} {m.group(2)}", fmt)
-                yr = base_yr + 1 if (term == "09" and d.month <= 6) else base_yr
-                return f"{yr:04d}-{d.month:02d}-{d.day:02d}"
-            except ValueError:
-                pass
-        return f"{base_yr}-12-31"
-
     reg_chrono = [{
         "season_id": g["season_id"],
         "season_label": season_label_map.get(g["season_id"], g["season_id"]),
@@ -1776,12 +1865,13 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
             opp_nm = r["away_team"] if is_h else r["home_team"]
             pre_games_detail.append({
                 "sid": r["season_id"], "gid": None, "gt": "P",
-                "d": f"{season_label_map.get(r['season_id'], r['season_id'])} ({r['date_raw'] or ''})".strip(),
+                "d": infer_po_iso(r["date_raw"], r["season_id"]),
                 "opp": opp_nm or "", "sc": f"{bd_sc}-{opp_sc}",
                 "res": r["bd_result"] or "", "rk": r["rink"] or "",
                 "st": r["bracket_or_stage"] or "Playoffs",
                 "g": 0, "a": 0, "p": 0, "pim": 0,
             })
+        pre_games_detail.sort(key=lambda x: x["d"], reverse=True)
         bd_players_detail["Playoff Goalie"] = {
             "seasons": [], "linemates": [], "games": pre_games_detail, "goals": [], "penalties": [],
         }
@@ -1812,10 +1902,15 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
             "res": r["result"] or "", "rk": r["rink"] or "",
         } for r in rows]
 
+    referees_detail = {}
+    for rf, glist in ref_detail_games.items():
+        referees_detail[rf] = sorted(glist, key=lambda x: (x["d"], x["gid"] or 0), reverse=True)
+
     write_json(out_dir / "players_detail.json", {
         "blue_devils": bd_players_detail,
         "opponents": opp_detail,
         "opponent_goalies": opp_goalies_detail,
+        "referees": referees_detail,
     })
 
     # --- Opponent Teams Detail ---
@@ -1841,7 +1936,7 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
             is_home = bool(bs["is_blue_devils_home"])
             bd_sc, opp_sc = bs["bd_score"], bs["opp_score"]
             res = bs["result"]
-            d_str = bs["date_iso"] or pg["date_raw"] or ""
+            d_str = bs["date_iso"] or infer_po_iso(pg["date_raw"], pg["season_id"])
             rk = bs["rink"] or pg["rink"] or ""
             gl = bs["bd_goalie"] or ""
             has_bs = 1
@@ -1851,7 +1946,7 @@ def export_bundle(db_path: Path, out_dir: Path, team_meta: dict, team_cfgs: list
             bd_sc = pg["home_score"] if is_home else pg["away_score"]
             opp_sc = pg["away_score"] if is_home else pg["home_score"]
             res = pg["bd_result"]
-            d_str = pg["date_raw"] or ""
+            d_str = infer_po_iso(pg["date_raw"], pg["season_id"])
             rk = pg["rink"] or ""
             gl = ""
             has_bs = 0

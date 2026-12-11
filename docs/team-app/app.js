@@ -56,6 +56,8 @@
     oppGoalieSort: { col: 'gp', dir: 'desc' },
     splitsMode: 'regular',        // 'all' | 'regular' | 'playoffs_all' | 'playoffs_boxscore'
     splitsTimeView: 'hour',       // 'hour' | 'exact' | 'bucket'
+    refMinGp: 1,
+    refSort: { col: 'gp', dir: 'desc' },
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
     goalieHistMode: 'regular',    // 'regular' | 'playoffs' | 'all'
     mercyMode: 'all',             // 'all' | 'regular' | 'playoffs'
@@ -2667,6 +2669,22 @@
     const periods = sp.by_period[periodKey] || [];
     const divisions = (sp.by_division && sp.by_division[mode]) || [];
     const sit = sp.period_situational && sp.period_situational[periodKey];
+    const allRefRows = (sp.by_referee && sp.by_referee[periodKey]) || [];
+    const refRows = allRefRows
+      .filter((r) => r.gp >= state.refMinGp)
+      .sort((a, b) => {
+        const col = state.refSort.col;
+        const dir = state.refSort.dir === 'asc' ? 1 : -1;
+        if (col === 'ref') {
+          const na = parseInt(a.ref, 10), nb = parseInt(b.ref, 10);
+          return (!isNaN(na) && !isNaN(nb) ? na - nb : a.ref.localeCompare(b.ref)) * dir;
+        }
+        return ((a[col] ?? 0) - (b[col] ?? 0)) * dir;
+      });
+    const refTh = (key, label, isNum = true) => {
+      const cls = [isNum ? 'num' : '', 'sortable', state.refSort.col === key ? `sort-${state.refSort.dir}` : ''].join(' ');
+      return `<th class="${cls}" data-ref-sort="${key}">${label}</th>`;
+    };
     const renderSitTable = (rows) => `
       <div class="table-wrap">
         <table class="data-table">
@@ -2699,7 +2717,7 @@
       <div class="section-head">
         <div>
           <h2 class="section-title">Splits: Rink, Game Time &amp; Home / Away</h2>
-          <p class="section-sub">Arena performance at CAA Centre, home-ice splits, record by puck-drop time, and period-by-period goal differential.</p>
+          <p class="section-sub">Arena performance by rink, home-ice splits, record by puck-drop time, period-by-period goal differential, and referee splits.</p>
         </div>
         <div class="pill-group" id="splits-mode-pills">
           <button class="pill-btn ${mode === 'regular' ? 'active' : ''}" data-mode="regular">Regular Season</button>
@@ -2875,10 +2893,10 @@
         </div>
       ` : ''}
 
-      <div class="card">
+      <div class="card mb-24">
         <h3 class="card-title">
           Record &amp; PIM by Division
-          <small>${esc(modeLabels[mode])}${mode === 'playoffs_all' ? ' • PIM available for 2024+ playoff box scores' : ''}</small>
+          <small>${esc(modeLabels[mode])}${mode === 'playoffs_all' ? ' • PIM available for box-score games' : ''}</small>
         </h3>
         <div class="table-wrap">
           <table class="data-table">
@@ -2917,6 +2935,56 @@
           </table>
         </div>
       </div>
+
+      <div class="card">
+        <div class="controls-bar" style="margin-bottom:10px">
+          <h3 class="card-title" style="margin:0">
+            Record &amp; PIM by Referee
+            <small>${periodKey === 'playoffs' ? 'Playoff Box Scores' : `Box-Score Games (${esc(eraText())})`} • Click any ref for game log</small>
+          </h3>
+          <div class="pill-group" id="splits-ref-mingp">
+            ${[1, 3, 5, 10].map((n) => `<button class="pill-btn ${state.refMinGp === n ? 'active' : ''}" data-mingp="${n}">${n === 1 ? 'All Refs' : `${n}+ GP`}</button>`).join('')}
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                ${refTh('ref', 'Referee', false)}
+                <th>Span</th>
+                ${refTh('gp', 'GP')}
+                <th class="num">Record</th>
+                ${refTh('pts_pct', 'Pts%')}
+                ${refTh('gf', 'GF')}
+                ${refTh('ga', 'GA')}
+                ${refTh('diff', '+/-')}
+                ${refTh('bd_pim', `${esc(teamShort())} PIM`)}
+                ${refTh('bd_pim_pg', `${esc(teamShort())} PIM/G`)}
+                ${refTh('opp_pim', 'Opp PIM')}
+                ${refTh('pim_diff', 'PIM Diff')}
+              </tr>
+            </thead>
+            <tbody>
+              ${refRows.length ? refRows.map((r) => `
+                <tr class="clickable" data-open-ref="${esc(r.ref)}">
+                  <td><button class="link-btn" data-open-ref="${esc(r.ref)}">${esc(r.label)}</button></td>
+                  <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${r.first_season === r.last_season ? r.first_season.slice(0, 4) : `${r.first_season.slice(0, 4)}–${r.last_season.slice(0, 4)}`}</td>
+                  <td class="num"><strong>${r.gp}</strong></td>
+                  <td class="num">${fmtRec(r)}</td>
+                  <td class="num"><strong>${r.pts_pct.toFixed(1)}%</strong></td>
+                  <td class="num" style="color:#34d399">${r.gf}</td>
+                  <td class="num" style="color:#f87171">${r.ga}</td>
+                  <td class="num">${fmtDiff(r.diff)}</td>
+                  <td class="num" style="color:var(--gold)">${r.bd_pim}</td>
+                  <td class="num">${r.bd_pim_pg.toFixed(2)}</td>
+                  <td class="num">${r.opp_pim}</td>
+                  <td class="num" title="Opp PIM minus ${esc(teamShort())} PIM (positive = opponents penalized more)">${fmtDiff(r.pim_diff)}</td>
+                </tr>
+              `).join('') : '<tr><td colspan="12" style="color:var(--text-dim)">No referees match this filter.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </div>
     `;
 
     el.querySelectorAll('#splits-mode-pills .pill-btn').forEach((b) => {
@@ -2929,6 +2997,23 @@
     el.querySelectorAll('#splits-time-pills .pill-btn').forEach((b) => {
       b.addEventListener('click', () => {
         state.splitsTimeView = b.dataset.tv;
+        renderSplits();
+      });
+    });
+
+    el.querySelectorAll('#splits-ref-mingp .pill-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.refMinGp = Number(b.dataset.mingp);
+        renderSplits();
+      });
+    });
+
+    el.querySelectorAll('[data-ref-sort]').forEach((th) => {
+      th.addEventListener('click', () => {
+        const col = th.dataset.refSort;
+        state.refSort = state.refSort.col === col
+          ? { col, dir: state.refSort.dir === 'desc' ? 'asc' : 'desc' }
+          : { col, dir: col === 'ref' ? 'asc' : 'desc' };
         renderSplits();
       });
     });
@@ -3076,6 +3161,18 @@
       </div>
     `;
 
+    const fmtRefLinks = (r1, r2) => {
+      const clean = (v) => {
+        const s = (v || '').trim();
+        if (!s || s === '-') return null;
+        return /^\d+$/.test(s) ? String(parseInt(s, 10)) : s;
+      };
+      const refs = [...new Set([clean(r1), clean(r2)].filter(Boolean))];
+      if (!refs.length) return '';
+      return ` • Refs: ${refs.map((rf) => `<button class="link-btn" data-open-ref="${esc(rf)}">#${esc(rf)}</button>`).join(', ')}`;
+    };
+    const sbRefHtml = fmtRefLinks(g.ref1, g.ref2);
+
     openModal(
       `
         <h3 class="modal-title">${esc(g.home_team)} vs ${esc(g.away_team)} ${isPo ? `<span class="badge badge-gold">PLAYOFFS</span>` : ''}</h3>
@@ -3090,7 +3187,7 @@
           </div>
           <div>
             <div class="sb-score">${g.home_score} – ${g.away_score}</div>
-            <div class="sb-meta">${esc(g.status || 'Final')}${g.is_ot ? ' (OT)' : ''}${g.ref1 ? ` • Refs: ${esc(g.ref1)}${g.ref2 ? `, ${esc(g.ref2)}` : ''}` : ''}</div>
+            <div class="sb-meta">${esc(g.status || 'Final')}${g.is_ot ? ' (OT)' : ''}${sbRefHtml}</div>
           </div>
           <div class="sb-team away">
             <span class="sb-side">Away</span>
@@ -4109,6 +4206,144 @@
     }
   }
 
+  async function openRefereeModal(refNum) {
+    openModal(
+      `<h3 class="modal-title">Ref #${esc(refNum)}</h3><p class="modal-sub">Loading games officiated...</p>`,
+      `<div class="loading-box"><div class="spinner"></div></div>`
+    );
+    const details = await loadPlayersDetail();
+    const games = (details.referees && details.referees[refNum]) || [];
+    const byRef = state.core.splits && state.core.splits.by_referee;
+    const sumAll = byRef && byRef.all.find((x) => x.ref === refNum);
+    const sumReg = byRef && byRef.regular.find((x) => x.ref === refNum);
+    const sumPo = byRef && byRef.playoffs.find((x) => x.ref === refNum);
+
+    if (!games.length && !sumAll) {
+      openModal(`<h3 class="modal-title">Ref #${esc(refNum)}</h3>`, `<p>No box-score games found for this referee.</p>`);
+      return;
+    }
+
+    let rfFilter = 'all'; // 'all' | 'R' | 'P'
+    let rfSort = { col: 'd', dir: 'desc' };
+
+    const renderRefLog = () => {
+      const wrap = document.getElementById('rfm-table');
+      if (!wrap) return;
+      const filtered = rfFilter === 'all' ? games : games.filter((g) => g.gt === rfFilter);
+      const dir = rfSort.dir === 'asc' ? 1 : -1;
+      const col = rfSort.col;
+      const sorted = [...filtered].sort((a, b) => {
+        const va = a[col] ?? '', vb = b[col] ?? '';
+        if (typeof va === 'string') return va.localeCompare(String(vb)) * dir;
+        return (va - vb) * dir;
+      });
+      const th = (key, label, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', rfSort.col === key ? `sort-${rfSort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-rfm-sort="${key}">${label}</th>`;
+      };
+      wrap.innerHTML = `
+        <table class="data-table">
+          <thead>
+            <tr>
+              ${th('d', 'Date', false)}
+              <th>Type</th>
+              ${th('opp', 'Opponent', false)}
+              <th class="num">Score</th>
+              ${th('bd_pim', `${esc(teamShort())} PIM`)}
+              ${th('opp_pim', 'Opp PIM')}
+              <th>Partner</th>
+              ${th('rk', 'Rink', false)}
+            </tr>
+          </thead>
+          <tbody>
+            ${sorted.length ? sorted.map((g) => `
+              <tr class="clickable" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">
+                <td style="white-space:nowrap">${esc(g.d)}</td>
+                <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
+                <td class="num" style="white-space:nowrap"><strong>${esc(g.sc)}</strong> ${resultBadge(g.res)}</td>
+                <td class="num" style="color:var(--gold)">${g.bd_pim}</td>
+                <td class="num">${g.opp_pim}</td>
+                <td>${g.partner ? `<button class="link-btn" data-open-ref="${esc(g.partner)}">#${esc(g.partner)}</button>` : '—'}</td>
+                <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk)}</td>
+              </tr>
+            `).join('') : '<tr><td colspan="8" style="color:var(--text-dim)">No games in this category.</td></tr>'}
+          </tbody>
+        </table>
+      `;
+      wrap.querySelectorAll('[data-rfm-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.rfmSort;
+          rfSort = rfSort.col === k
+            ? { col: k, dir: rfSort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: (k === 'opp' || k === 'rk') ? 'asc' : 'desc' };
+          renderRefLog();
+        });
+      });
+      applyStickyColumns(wrap);
+    };
+
+    const showPoCard = hasPoBox() || !!(sumPo && sumPo.gp > 0);
+    openModal(
+      `
+        <h3 class="modal-title">Ref #${esc(refNum)} <span class="badge badge-blue">OFFICIAL</span></h3>
+        <p class="modal-sub">${esc(teamName())} games officiated${sumAll ? ` • ${sumAll.first_season === sumAll.last_season ? sumAll.first_season.slice(0, 4) : `${sumAll.first_season.slice(0, 4)}–${sumAll.last_season.slice(0, 4)}`}` : ''}</p>
+      `,
+      `
+        ${sumAll ? `
+          <div class="grid ${showPoCard ? 'grid-4' : 'grid-3'} mb-16">
+            <div class="kpi-card">
+              <div class="kpi-label">All Games Officiated</div>
+              <div class="kpi-value">${fmtRec(sumAll)}</div>
+              <div class="kpi-detail">${sumAll.gp} GP • ${sumAll.pts_pct.toFixed(1)}% Pts% • ${sumAll.gf}-${sumAll.ga} (${fmtDiff(sumAll.diff)})</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-label">Regular Season</div>
+              <div class="kpi-value">${sumReg ? fmtRec(sumReg) : '—'}</div>
+              <div class="kpi-detail">${sumReg ? `${sumReg.gp} GP • ${sumReg.pts_pct.toFixed(1)}% Pts%` : 'No regular-season games'}</div>
+            </div>
+            ${showPoCard ? `
+              <div class="kpi-card gold">
+                <div class="kpi-label">Playoffs</div>
+                <div class="kpi-value">${sumPo ? fmtRec(sumPo) : '—'}</div>
+                <div class="kpi-detail">${sumPo ? `${sumPo.gp} GP • ${sumPo.gf}-${sumPo.ga}` : 'No playoff box-score games'}</div>
+              </div>
+            ` : ''}
+            <div class="kpi-card purple">
+              <div class="kpi-label">Penalty Balance</div>
+              <div class="kpi-value">${sumAll.bd_pim} / ${sumAll.opp_pim}</div>
+              <div class="kpi-detail">${esc(teamShort())} ${sumAll.bd_pim_pg.toFixed(2)} vs Opp ${sumAll.opp_pim_pg.toFixed(2)} PIM/G (${fmtDiff(sumAll.pim_diff)})</div>
+            </div>
+          </div>
+        ` : ''}
+        <div class="controls-bar" style="margin-bottom:8px">
+          <h4 style="margin:0">Game Log (${games.length} games) <small style="color:var(--text-muted);font-weight:400">— click any game for box score</small></h4>
+          ${showPoCard ? `
+            <div class="pill-group" id="rfm-filter">
+              <button class="pill-btn active" data-f="all">All (${games.length})</button>
+              <button class="pill-btn" data-f="R">Regular (${games.filter((x) => x.gt === 'R').length})</button>
+              <button class="pill-btn" data-f="P">Playoffs (${games.filter((x) => x.gt === 'P').length})</button>
+            </div>
+          ` : ''}
+        </div>
+        <div class="table-wrap" id="rfm-table"></div>
+      `
+    );
+
+    renderRefLog();
+    const fGrp = document.getElementById('rfm-filter');
+    if (fGrp) {
+      fGrp.querySelectorAll('.pill-btn').forEach((b) => {
+        b.addEventListener('click', () => {
+          fGrp.querySelectorAll('.pill-btn').forEach((x) => x.classList.remove('active'));
+          b.classList.add('active');
+          rfFilter = b.dataset.f;
+          renderRefLog();
+        });
+      });
+    }
+  }
+
   // ---- Global Event Delegation ----
   document.addEventListener('click', (e) => {
     const playerBtn = e.target.closest('[data-open-player]');
@@ -4133,6 +4368,12 @@
     if (oppBtn) {
       e.stopPropagation();
       openOpponentPlayerModal(oppBtn.dataset.openOpp);
+      return;
+    }
+    const refBtn = e.target.closest('[data-open-ref]');
+    if (refBtn) {
+      e.stopPropagation();
+      openRefereeModal(refBtn.dataset.openRef);
       return;
     }
     const seasonBtn = e.target.closest('button[data-open-season]');
