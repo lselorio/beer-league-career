@@ -1292,3 +1292,30 @@ table.data-table tbody tr.clickable {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.badge-cyan { background: rgba(56, 189, 248, 0.2); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.45); }
+.badge-purple { background: rgba(168, 85, 247, 0.22); color: #c084fc; border: 1px solid rgba(168, 85, 247, 0.45); }
+
+.st-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 10px 14px; margin-bottom: 16px; background: rgba(56, 189, 248, 0.06); border: 1px solid rgba(56, 189, 248, 0.22); border-radius: 10px; font-size: 13px; }
+.st-strip-title { font-weight: 700; color: var(--cyan); text-transform: uppercase; font-size: 11px; letter-spacing: 0.06em; }
+.st-strip-item { color: var(--text-muted); white-space: nowrap; }
+.st-strip-item strong { color: var(--text); }
+
+.ms-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+.ms-card { background: rgba(15, 23, 42, 0.55); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+.ms-card.hot { border-color: rgba(245, 158, 11, 0.5); background: rgba(245, 158, 11, 0.06); }
+.ms-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.ms-meta { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted); }
+.ms-bar { height: 6px; border-radius: 999px; background: rgba(148, 163, 184, 0.16); overflow: hidden; }
+.ms-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, #3b82f6, #38bdf8); }
+.ms-card.hot .ms-fill { background: linear-gradient(90deg, #f59e0b, #fbbf24); }
+
+.hm-wrap { display: flex; flex-direction: column; gap: 8px; overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 4px; }
+.hm-row { display: grid; grid-template-columns: 92px repeat(var(--hm-cols, 6), minmax(76px, 1fr)); gap: 6px; align-items: stretch; min-width: 620px; }
+.hm-period { display: flex; flex-direction: column; justify-content: center; padding: 6px 8px; font-size: 12px; font-weight: 700; color: var(--text); background: rgba(15, 23, 42, 0.55); border: 1px solid var(--border); border-radius: 8px; }
+.hm-period small { font-weight: 400; font-size: 10px; color: var(--text-muted); }
+.hm-cell { border-radius: 8px; padding: 8px 6px; text-align: center; border: 1px solid rgba(148, 163, 184, 0.16); display: flex; flex-direction: column; justify-content: center; gap: 2px; }
+.hm-cell.empty { background: transparent; border: 1px dashed rgba(148, 163, 184, 0.12); }
+.hm-clock { font-size: 10px; color: rgba(226, 232, 240, 0.78); letter-spacing: 0.02em; }
+.hm-val { font-family: 'Barlow Condensed', sans-serif; font-size: 20px; font-weight: 800; line-height: 1.05; }
+.hm-sub { font-size: 11px; color: rgba(226, 232, 240, 0.82); }

@@ -56,6 +56,7 @@
     oppGoalieSort: { col: 'gp', dir: 'desc' },
     splitsMode: 'regular',        // 'all' | 'regular' | 'playoffs_all' | 'playoffs_boxscore'
     splitsTimeView: 'hour',       // 'hour' | 'exact' | 'bucket'
+    heatmapMetric: 'diff',        // 'diff' | 'gf' | 'ga'
     refMinGp: 1,
     refSort: { col: 'gp', dir: 'desc' },
     bestGamesMode: 'all',         // 'all' | 'regular' | 'playoffs'
@@ -63,6 +64,14 @@
     mercyMode: 'all',             // 'all' | 'regular' | 'playoffs'
     streaksMode: 'regular',       // 'regular' | 'all'
     penaltiesMode: 'all',         // 'all' | 'regular' | 'playoffs'
+    stMode: 'regular',            // 'regular' | 'playoffs' | 'all'
+    stSeasonSort: { col: 'season_id', dir: 'desc' },
+    stPlayerSort: { col: 'st_pts', dir: 'desc' },
+    msShowAll: false,
+    clutchMode: 'regular',        // 'regular' | 'playoffs' | 'all'
+    clutchSort: { col: 'p3', dir: 'desc' },
+    impactMinGp: 20,
+    impactSort: { col: 'delta_pts_pct', dir: 'desc' },
   };
 
   // ---- Utilities ----
@@ -339,6 +348,7 @@
       case 'bestgames': renderBestGames(); break;
       case 'mercy': renderMercy(); break;
       case 'penalties': renderPenalties(); break;
+      case 'specialteams': renderSpecialTeams(); break;
       case 'season': renderSeasonExplorer(); break;
       case 'rivalries': renderRivalries(); break;
       case 'splits': renderSplits(); break;
@@ -352,7 +362,7 @@
       const sid = h.split('/')[1];
       return { tab: 'season', seasonId: sid || state.selectedSeasonId };
     }
-    const valid = ['overview', 'playoffs', 'leaderboards', 'goaltending', 'bestgames', 'mercy', 'penalties', 'season', 'rivalries', 'splits'];
+    const valid = ['overview', 'playoffs', 'leaderboards', 'goaltending', 'bestgames', 'mercy', 'penalties', 'specialteams', 'season', 'rivalries', 'splits'];
     return { tab: valid.includes(h) ? h : 'overview', seasonId: null };
   }
 
@@ -392,7 +402,7 @@
     const stData = state.core.streaks && state.core.streaks[state.streaksMode];
     const curStreak = state.core.streaks && state.core.streaks.regular && state.core.streaks.regular.current;
 
-    const renderStreakTable = (title, rows, color, showRecord) => `
+    const renderStreakTable = (catKey, title, rows, color, showRecord) => `
       <div>
         <h4 style="margin:0 0 8px;color:${color}">${title}</h4>
         <div class="table-wrap">
@@ -405,7 +415,7 @@
                 const spanHtml = r.start_season_id === r.end_season_id
                   ? `<button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`
                   : `<button class="link-btn" data-open-season="${r.start_season_id}">${esc(r.start_season)}</button> → <button class="link-btn" data-open-season="${r.end_season_id}">${esc(r.end_season)}</button>`;
-                return `<tr class="${r.active ? 'highlight-row' : ''}">
+                return `<tr class="clickable${r.active ? ' highlight-row' : ''}" data-open-streak="${state.streaksMode}:${catKey}:${i}" title="Click to view all ${r.len} games in this streak">
                   <td class="num">${i + 1}</td>
                   <td class="num"><strong style="color:${color}">${r.len} GP</strong> ${r.active ? '<span class="badge badge-w">ACTIVE</span>' : ''}</td>
                   ${showRecord ? `<td class="num">${r.w}-${r.l}-${r.t}</td>` : ''}
@@ -540,22 +550,51 @@
         </div>
       </div>
 
+      ${(() => {
+        const mw = state.core.milestones_watch;
+        if (!mw || !mw.items || !mw.items.length) return '';
+        const items = state.msShowAll ? mw.items : mw.items.slice(0, 12);
+        return `
+          <div class="card mb-24">
+            <div class="controls-bar">
+              <h3 class="card-title" style="margin:0">Milestone Watch — ${esc(mw.season_label)} ${mw.is_active ? 'Roster' : 'Final Roster'} <small>${mw.is_active ? 'Active players closing in on career regular-season milestones' : 'Closest players to round-number career milestones when the team wrapped up'}</small></h3>
+              ${mw.items.length > 12 ? `<button class="pill-btn" id="ov-ms-toggle">${state.msShowAll ? 'Show Top 12' : `Show All (${mw.items.length})`}</button>` : ''}
+            </div>
+            <div class="ms-grid">
+              ${items.map((m) => `
+                <div class="ms-card ${m.remaining <= 3 ? 'hot' : ''}">
+                  <div class="ms-top">
+                    <button class="link-btn" data-open-player="${esc(m.player_name)}">${esc(m.player_name)}</button>
+                    <span class="badge ${m.remaining <= 3 ? 'badge-gold' : 'badge-blue'}">${esc(m.stat)}</span>
+                  </div>
+                  <div class="ms-meta">
+                    <span><strong style="color:var(--text)">${m.current}</strong> / ${m.target}</span>
+                    <span style="color:${m.remaining <= 3 ? '#fbbf24' : 'var(--cyan)'};font-weight:700">${m.remaining} away</span>
+                  </div>
+                  <div class="ms-bar"><div class="ms-fill" style="width:${Math.min(100, m.pct)}%"></div></div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      })()}
+
       ${stData ? `
         <div class="card mb-24">
           <div class="controls-bar">
-            <h3 class="card-title" style="margin:0">Franchise Streaks (Top 5 All-Time) <small>Active streak highlighted</small></h3>
+            <h3 class="card-title" style="margin:0">Franchise Streaks (Top 5 All-Time) <small>Click any streak for full game log</small></h3>
             <div class="pill-group" id="ov-streak-pills">
               <button class="pill-btn ${state.streaksMode === 'regular' ? 'active' : ''}" data-sm="regular">Regular Season</button>
               <button class="pill-btn ${state.streaksMode === 'all' ? 'active' : ''}" data-sm="all">All Games (incl. Playoffs)</button>
             </div>
           </div>
           <div class="grid grid-2 mb-16">
-            ${renderStreakTable('5 Longest Winning Streaks', stData.win, '#34d399', false)}
-            ${renderStreakTable('5 Longest Unbeaten Streaks (No Losses)', stData.unbeaten, 'var(--cyan)', true)}
+            ${renderStreakTable('win', '5 Longest Winning Streaks', stData.win, '#34d399', false)}
+            ${renderStreakTable('unbeaten', '5 Longest Unbeaten Streaks (No Losses)', stData.unbeaten, 'var(--cyan)', true)}
           </div>
           <div class="grid grid-2">
-            ${renderStreakTable('5 Longest Losing Streaks', stData.losing, '#f87171', false)}
-            ${renderStreakTable('5 Longest Winless Streaks (No Wins)', stData.winless, 'var(--gold)', true)}
+            ${renderStreakTable('losing', '5 Longest Losing Streaks', stData.losing, '#f87171', false)}
+            ${renderStreakTable('winless', '5 Longest Winless Streaks (No Wins)', stData.winless, 'var(--gold)', true)}
           </div>
         </div>
       ` : ''}
@@ -568,7 +607,10 @@
               <tr>
                 <th>Season</th>${CFG.isGrouped && state.selectedSubTeam === 'all' ? '<th>Team</th>' : ''}<th>Division</th><th class="num">Pos</th><th class="num">GP</th>
                 <th class="num">W-L-T</th><th class="num">Pts</th><th class="num">GF-GA</th>
-                <th class="num">+/-</th><th class="num">Playoffs</th><th>Playoff Finish</th>
+                <th class="num">+/-</th><th class="num" title="Estimated Power Play from timestamps (2012-13+)">PP (Est.)</th>
+                <th class="num" title="Estimated Penalty Kill from timestamps (2012-13+)">PK (Est.)</th>
+                <th class="num" title="Estimated Shorthanded Goals (2012-13+)">SHG</th>
+                <th class="num">Playoffs</th><th>Playoff Finish</th>
               </tr>
             </thead>
             <tbody>
@@ -577,10 +619,20 @@
                 if (!active) {
                   return `<tr>
                     <td>${esc(s.label)}</td>
-                    <td colspan="9" style="color:var(--text-dim)">${s.status === 'cancelled_no_games' ? 'Cancelled (COVID — 0 GP)' : 'Not entered'}</td>
+                    <td colspan="12" style="color:var(--text-dim)">${s.status === 'cancelled_no_games' ? 'Cancelled (COVID — 0 GP)' : 'Not entered'}</td>
                   </tr>`;
                 }
                 const poRec = s.playoff_gp ? `${s.playoff_w}-${s.playoff_l}${s.playoff_otl ? `-${s.playoff_otl}` : ''}` : '—';
+                const sr = s.st_reg;
+                const ppCell = sr
+                  ? `<span style="color:var(--cyan);font-weight:600">${sr.pp_pct.toFixed(1)}%</span> <span style="font-size:11px;color:var(--text-muted)">(${sr.ppg}/${sr.ppo})</span>`
+                  : '<span style="color:var(--text-dim)">—</span>';
+                const pkCell = sr
+                  ? `<span style="color:#34d399;font-weight:600">${sr.pk_pct.toFixed(1)}%</span> <span style="font-size:11px;color:var(--text-muted)">(${sr.kills}/${sr.pko})</span>`
+                  : '<span style="color:var(--text-dim)">—</span>';
+                const shgCell = sr
+                  ? (sr.shg ? `<strong style="color:#c084fc">${sr.shg}</strong>` : '<span style="color:var(--text-dim)">0</span>')
+                  : '<span style="color:var(--text-dim)">—</span>';
                 return `<tr class="clickable ${s.status === 'in_progress' ? 'highlight-row' : ''}" data-open-season="${s.season_id}">
                   <td><button class="link-btn" data-open-season="${s.season_id}">${esc(s.label)}</button></td>
                   ${CFG.isGrouped && state.selectedSubTeam === 'all' ? `<td><span class="team-badge-inline"><span class="team-dot" style="background:${esc(s.badge_color || '#38bdf8')}"></span>${esc(s.team_name)}</span></td>` : ''}
@@ -591,6 +643,9 @@
                   <td class="num"><strong>${s.pts}</strong></td>
                   <td class="num">${s.gf}-${s.ga}</td>
                   <td class="num">${fmtDiff(s.diff)}</td>
+                  <td class="num" style="white-space:nowrap">${ppCell}</td>
+                  <td class="num" style="white-space:nowrap">${pkCell}</td>
+                  <td class="num">${shgCell}</td>
                   <td class="num">${poRec}</td>
                   <td>${finishBadge(s.playoff_finish)}</td>
                 </tr>`;
@@ -614,6 +669,13 @@
         renderOverview();
       });
     });
+    const msBtn = document.getElementById('ov-ms-toggle');
+    if (msBtn) {
+      msBtn.addEventListener('click', () => {
+        state.msShowAll = !state.msShowAll;
+        renderOverview();
+      });
+    }
     applyStickyColumns(el);
 
     // Render Trend Chart
@@ -919,7 +981,7 @@
       const dir = state.lbSort.dir === 'asc' ? 1 : -1;
       const getVal = (p, c) => {
         if (isPo) {
-          const map = { player_name: p.player_name, seasons: p.po_seasons, gp: p.po_gp, g: p.po_g, a: p.po_a, pts: p.po_pts, ppg: p.po_ppg, pim: p.po_pim, gwg: p.po_gwg || 0, hat_tricks: p.po_hat_tricks };
+          const map = { player_name: p.player_name, seasons: p.po_seasons, gp: p.po_gp, g: p.po_g, a: p.po_a, pts: p.po_pts, ppg: p.po_ppg, pim: p.po_pim, pp_g: p.po_pp_g || 0, sh_g: p.po_sh_g || 0, gwg: p.po_gwg || 0, hat_tricks: p.po_hat_tricks };
           return map[c] ?? 0;
         }
         return p[c] ?? 0;
@@ -948,8 +1010,10 @@
                 ${th('g', 'G')}
                 ${th('a', 'A')}
                 ${th('pts', 'Pts')}
-                ${th('ppg', 'PPG')}
+                ${th('ppg', 'P/G')}
                 ${th('pim', 'PIM')}
+                ${th('pp_g', 'PPG*')}
+                ${th('sh_g', 'SHG*')}
                 ${th('gwg', 'GWG*')}
                 ${th('hat_tricks', 'Hat Tricks')}
                 ${!isPo ? th('multi_pt_games', '2+ Pt Gms') : ''}
@@ -958,6 +1022,9 @@
             <tbody>
               ${rows.map((p, i) => {
                 const gwgVal = isPo ? (p.po_gwg || 0) : (p.gwg || 0);
+                const ppgVal = isPo ? (p.po_pp_g || 0) : (p.pp_g || 0);
+                const shgVal = isPo ? (p.po_sh_g || 0) : (p.sh_g || 0);
+                const gtCode = isPo ? 'P' : 'R';
                 return `
                 <tr>
                   <td class="num">${i + 1}</td>
@@ -970,7 +1037,9 @@
                   <td class="num"><strong>${isPo ? p.po_pts : p.pts}</strong></td>
                   <td class="num">${(isPo ? p.po_gp : p.gp) ? (isPo ? p.po_ppg : p.ppg).toFixed(2) : '—'}</td>
                   <td class="num">${isPo ? p.po_pim : p.pim}</td>
-                  <td class="num">${gwgVal > 0 ? `<button class="link-btn" style="color:var(--gold)" title="View ${gwgVal} game-winning goal${gwgVal === 1 ? '' : 's'}" data-open-gwg="${esc(p.player_name)}|${isPo ? 'P' : 'R'}">${gwgVal}</button>` : '—'}</td>
+                  <td class="num">${ppgVal > 0 ? `<button class="link-btn" style="color:var(--cyan)" title="View ${ppgVal} estimated power-play goal${ppgVal === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|ppg|${gtCode}|">${ppgVal}</button>` : '—'}</td>
+                  <td class="num">${shgVal > 0 ? `<button class="link-btn" style="color:#c084fc" title="View ${shgVal} estimated shorthanded goal${shgVal === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|shg|${gtCode}|">${shgVal}</button>` : '—'}</td>
+                  <td class="num">${gwgVal > 0 ? `<button class="link-btn" style="color:var(--gold)" title="View ${gwgVal} game-winning goal${gwgVal === 1 ? '' : 's'}" data-open-gwg="${esc(p.player_name)}|${gtCode}">${gwgVal}</button>` : '—'}</td>
                   <td class="num">${isPo ? p.po_hat_tricks : p.hat_tricks}</td>
                   ${!isPo ? `<td class="num">${p.multi_pt_games}</td>` : ''}
                 </tr>
@@ -979,7 +1048,7 @@
             </tbody>
           </table>
         </div>
-        <p style="margin:8px 0 0;font-size:11px;color:var(--text-dim)">* GWG (Game-Winning Goals) tracked from Winter 2012-13 onward (timestamped box scores). Click any GWG count to jump straight to that player's GWG game log.</p>
+        <p style="margin:8px 0 0;font-size:11px;color:var(--text-dim)">* PPG (Power Play Goals), SHG (Shorthanded Goals), and GWG (Game-Winning Goals) are estimated/tracked from Winter 2012-13 onward (timestamped box scores). Click any count to jump straight to that player's filtered goal log. P/G = Points per Game.</p>
       `;
     } else if (state.lbSubTab === 'goalies') {
       const gMode = state.goalieHistMode; // 'regular' | 'playoffs' | 'all'
@@ -1078,7 +1147,7 @@
           ${goalieHistBlockHtml(_pg ? _pg.player_name : 'Goalie', chadHist, 'lb-chad-hist', gMode)}
         ` : ''}
       `;
-    } else {
+    } else if (state.lbSubTab === 'single_season') {
       const term = state.singleSeasonTerm;
       const ssr = state.core.single_season_records[term];
       const termLabel = term === 'winter' ? 'Winter' : term === 'summer' ? 'Summer' : 'Overall';
@@ -1205,6 +1274,154 @@
           </div>
         ` : ''}
       `;
+    } else if (state.lbSubTab === 'streaks') {
+      const ps = state.core.player_streaks || {};
+      const renderPStreakCard = (cat, title, accent, statLabel, rows) => `
+        <div>
+          <h4 style="margin:0 0 8px;color:${accent}">${title} <small style="color:var(--text-muted);font-weight:400">— click any row for game log</small></h4>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>#</th><th>Player</th><th class="num">Games</th><th class="num">${statLabel}</th><th>Span</th></tr></thead>
+              <tbody>
+                ${(rows || []).length ? rows.map((r, i) => `
+                  <tr class="clickable ${r.active ? 'highlight-row' : ''}" data-open-pstreak="${cat}:${i}">
+                    <td class="num">${i + 1}</td>
+                    <td style="white-space:nowrap"><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button>${r.active ? ' <span class="badge badge-w">ACTIVE</span>' : ''}</td>
+                    <td class="num"><strong style="color:${accent}">${r.length}</strong></td>
+                    <td class="num" style="white-space:nowrap">${cat === 'ironman' ? `${r.g}G ${r.a}A` : `${r.g}G-${r.a}A-${r.pts}P`}</td>
+                    <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(r.start_date)} → ${esc(r.end_date)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="5" style="color:var(--text-dim)">No streaks recorded.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+      tableHtml = `
+        <p style="font-size:12px;color:var(--text-muted);margin:0 0 14px">Regular-season box scores (${esc(eraText())}). Point/Goal/Assist streaks count consecutive games played by the player; Ironman counts consecutive team games without a miss.</p>
+        <div class="grid grid-2 mb-24">
+          ${renderPStreakCard('point', 'Top 10 Point Streaks', 'var(--cyan)', 'G-A-P', ps.point)}
+          ${renderPStreakCard('goal', 'Top 10 Goal Streaks', '#fbbf24', 'G-A-P', ps.goal)}
+        </div>
+        <div class="grid grid-2">
+          ${renderPStreakCard('assist', 'Top 10 Assist Streaks', '#c084fc', 'G-A-P', ps.assist)}
+          ${renderPStreakCard('ironman', 'Top 10 Ironman Streaks (Consecutive Team Games)', '#34d399', 'Totals', ps.ironman)}
+        </div>
+      `;
+    } else if (state.lbSubTab === 'clutch') {
+      const cMode = state.clutchMode;
+      const gtCode = cMode === 'regular' ? 'R' : cMode === 'playoffs' ? 'P' : 'all';
+      const raw = (state.core.clutch_leaders && state.core.clutch_leaders[cMode]) || [];
+      const cDir = state.clutchSort.dir === 'asc' ? 1 : -1;
+      const cCol = state.clutchSort.col;
+      const rows = [...raw].sort((a, b) => {
+        const va = a[cCol] ?? '', vb = b[cCol] ?? '';
+        if (typeof va === 'string') return va.localeCompare(String(vb)) * cDir;
+        if (va !== vb) return (va - vb) * cDir;
+        return (b.p3 - a.p3) || a.player_name.localeCompare(b.player_name);
+      });
+      const thC = (key, label, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', cCol === key ? `sort-${state.clutchSort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-clutch-sort="${key}">${label}</th>`;
+      };
+      const mkBtn = (pname, view, val, color) => val > 0
+        ? `<button class="link-btn" style="color:${color};font-weight:700" data-open-st-goal="${esc(pname)}|${view}|${gtCode}|">${val}</button>`
+        : '<span style="color:var(--text-dim)">—</span>';
+      tableHtml = `
+        <div class="controls-bar" style="margin-bottom:12px">
+          <div style="font-size:12px;color:var(--text-muted)">Winter 2012-13 onward (timestamped box scores). Click any count to open that player's filtered clutch goal log.</div>
+          <div class="pill-group" id="lb-clutch-pills">
+            <button class="pill-btn ${cMode === 'regular' ? 'active' : ''}" data-cm="regular">Regular Season</button>
+            ${hasPoBox() ? `<button class="pill-btn ${cMode === 'playoffs' ? 'active' : ''}" data-cm="playoffs">Playoffs</button>` : ''}
+            <button class="pill-btn ${cMode === 'all' ? 'active' : ''}" data-cm="all">All Games</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                ${thC('player_name', 'Player', false)}
+                ${thC('p3', '3rd Per G')}
+                ${thC('last2', 'Final 2 Min')}
+                ${thC('gtg', 'Game-Tying (GTG)')}
+                ${thC('gwg', 'GWG')}
+                ${thC('first', 'Opening Goal (1st)')}
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.map((r, i) => `
+                <tr>
+                  <td class="num">${i + 1}</td>
+                  <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
+                  <td class="num">${mkBtn(r.player_name, 'p3', r.p3, 'var(--cyan)')}</td>
+                  <td class="num">${mkBtn(r.player_name, 'last2', r.last2, '#f87171')}</td>
+                  <td class="num">${mkBtn(r.player_name, 'gtg', r.gtg, '#c084fc')}</td>
+                  <td class="num">${r.gwg ? `<button class="link-btn" style="color:var(--gold);font-weight:700" data-open-gwg="${esc(r.player_name)}|${gtCode}">${r.gwg}</button>` : '<span style="color:var(--text-dim)">—</span>'}</td>
+                  <td class="num">${mkBtn(r.player_name, 'first', r.first, '#34d399')}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `;
+    } else if (state.lbSubTab === 'impact') {
+      const raw = (state.core.lineup_impact || []).filter((x) => x.with_gp >= state.impactMinGp && x.wo_gp >= 5);
+      const iDir = state.impactSort.dir === 'asc' ? 1 : -1;
+      const iCol = state.impactSort.col;
+      const rows = [...raw].sort((a, b) => {
+        const va = a[iCol] ?? -999, vb = b[iCol] ?? -999;
+        if (typeof va === 'string') return va.localeCompare(String(vb)) * iDir;
+        return (va - vb) * iDir;
+      });
+      const thI = (key, label, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', iCol === key ? `sort-${state.impactSort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-impact-sort="${key}">${label}</th>`;
+      };
+      tableHtml = `
+        <div class="controls-bar" style="margin-bottom:12px">
+          <div style="font-size:12px;color:var(--text-muted)">Compares ${esc(teamName())}' regular-season record <strong>WITH</strong> vs. <strong>WITHOUT</strong> each player strictly across seasons where that player dressed ≥ 2 games (min 5 missed games).</div>
+          <select class="select-input" id="lb-impact-mingp">
+            ${[5, 10, 20, 50, 100].map((n) => `<option value="${n}" ${state.impactMinGp === n ? 'selected' : ''}>Min GP: ${n}+</option>`).join('')}
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                ${thI('player_name', 'Player', false)}
+                ${thI('seasons', 'Seasons')}
+                ${thI('with_gp', 'WITH GP')}
+                <th>WITH (W-L-T)</th>
+                ${thI('with_pts_pct', 'WITH Pts%')}
+                ${thI('with_diff_pg', 'WITH +/-')}
+                ${thI('wo_gp', 'W/O GP')}
+                <th>W/O (W-L-T)</th>
+                ${thI('wo_pts_pct', 'W/O Pts%')}
+                ${thI('delta_pts_pct', 'Impact (Pts%)')}
+              </tr>
+            </thead>
+            <tbody>
+              ${rows.length ? rows.map((r, i) => `
+                <tr>
+                  <td class="num">${i + 1}</td>
+                  <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
+                  <td class="num">${r.seasons}</td>
+                  <td class="num">${r.with_gp}</td>
+                  <td style="white-space:nowrap">${r.with_w}-${r.with_l}-${r.with_t}</td>
+                  <td class="num"><strong>${r.with_pts_pct.toFixed(1)}%</strong></td>
+                  <td class="num">${r.with_diff_pg > 0 ? `<span class="pos-diff">+${r.with_diff_pg.toFixed(2)}</span>` : r.with_diff_pg < 0 ? `<span class="neg-diff">${r.with_diff_pg.toFixed(2)}</span>` : '0.00'}</td>
+                  <td class="num">${r.wo_gp}</td>
+                  <td style="white-space:nowrap;color:var(--text-muted)">${r.wo_w}-${r.wo_l}-${r.wo_t}</td>
+                  <td class="num" style="color:var(--text-muted)">${r.wo_pts_pct.toFixed(1)}%</td>
+                  <td class="num"><strong class="${r.delta_pts_pct > 0 ? 'pos-diff' : r.delta_pts_pct < 0 ? 'neg-diff' : ''}">${r.delta_pts_pct > 0 ? `+${r.delta_pts_pct.toFixed(1)}%` : `${r.delta_pts_pct.toFixed(1)}%`}</strong></td>
+                </tr>
+              `).join('') : '<tr><td colspan="11" style="color:var(--text-dim)">No players meet this filter.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      `;
     }
 
     const showFilters = state.lbSubTab === 'skaters_reg' || state.lbSubTab === 'skaters_po';
@@ -1223,6 +1440,9 @@
             ${hasPoBox() ? `<button class="pill-btn ${state.lbSubTab === 'skaters_po' ? 'active' : ''}" data-sub="skaters_po">Playoff Skaters</button>` : ''}
             <button class="pill-btn ${state.lbSubTab === 'goalies' ? 'active' : ''}" data-sub="goalies">Career Goalies</button>
             <button class="pill-btn ${state.lbSubTab === 'single_season' ? 'active' : ''}" data-sub="single_season">Single-Season Records</button>
+            <button class="pill-btn ${state.lbSubTab === 'streaks' ? 'active' : ''}" data-sub="streaks">Streaks &amp; Ironman</button>
+            <button class="pill-btn ${state.lbSubTab === 'clutch' ? 'active' : ''}" data-sub="clutch">Mr. Clutch</button>
+            <button class="pill-btn ${state.lbSubTab === 'impact' ? 'active' : ''}" data-sub="impact">Lineup Impact</button>
           </div>
           ${showFilters ? `
             <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
@@ -1279,6 +1499,43 @@
         renderLeaderboards();
       });
     });
+
+    if (state.lbSubTab === 'clutch') {
+      el.querySelectorAll('#lb-clutch-pills .pill-btn').forEach((b) => {
+        b.addEventListener('click', () => {
+          state.clutchMode = b.dataset.cm;
+          renderLeaderboards();
+        });
+      });
+      el.querySelectorAll('[data-clutch-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.clutchSort;
+          state.clutchSort = state.clutchSort.col === k
+            ? { col: k, dir: state.clutchSort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: k === 'player_name' ? 'asc' : 'desc' };
+          renderLeaderboards();
+        });
+      });
+    }
+
+    if (state.lbSubTab === 'impact') {
+      const imSel = document.getElementById('lb-impact-mingp');
+      if (imSel) {
+        imSel.addEventListener('change', (e) => {
+          state.impactMinGp = parseInt(e.target.value, 10) || 20;
+          renderLeaderboards();
+        });
+      }
+      el.querySelectorAll('[data-impact-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.impactSort;
+          state.impactSort = state.impactSort.col === k
+            ? { col: k, dir: state.impactSort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: k === 'player_name' ? 'asc' : 'desc' };
+          renderLeaderboards();
+        });
+      });
+    }
 
     if (state.lbSubTab === 'single_season') {
       el.querySelectorAll('#lb-ss-term-pills .pill-btn').forEach((b) => {
@@ -1834,6 +2091,339 @@
     applyStickyColumns(el);
   }
 
+
+  // =========================================================================
+  // TAB 7B: SPECIAL TEAMS (ESTIMATED PP / PK / SHG FROM TIMESTAMPS 2012-13+)
+  // =========================================================================
+  function renderSpecialTeams() {
+    const el = document.getElementById('tab-specialteams');
+    const stAll = state.core.special_teams;
+    if (!stAll) {
+      el.innerHTML = `<div class="card"><p>Special Teams data not available.</p></div>`;
+      return;
+    }
+    const mode = (!hasPoBox() && state.stMode === 'playoffs') ? 'regular' : state.stMode;
+    const data = stAll[mode] || stAll.regular;
+    const sum = data.summary;
+    const topLeader = data.skater_leaders[0];
+    const gtFilter = mode === 'regular' ? 'R' : mode === 'playoffs' ? 'P' : 'all';
+    const clockLbl = sum.clock_label || '10–10–12';
+
+    const sDir = state.stSeasonSort.dir === 'asc' ? 1 : -1;
+    const sCol = state.stSeasonSort.col;
+    const sortedSeasons = [...data.by_season].sort((a, b) => {
+      const va = a[sCol] ?? '';
+      const vb = b[sCol] ?? '';
+      if (typeof va === 'string') return va.localeCompare(String(vb)) * sDir;
+      return (va - vb) * sDir;
+    });
+
+    const pDir = state.stPlayerSort.dir === 'asc' ? 1 : -1;
+    const pCol = state.stPlayerSort.col;
+    const sortedSkaters = [...data.skater_leaders].sort((a, b) => {
+      const va = a[pCol] ?? '';
+      const vb = b[pCol] ?? '';
+      if (typeof va === 'string') return va.localeCompare(String(vb)) * pDir;
+      if (va !== vb) return (va - vb) * pDir;
+      return (b.st_pts - a.st_pts) || a.player_name.localeCompare(b.player_name);
+    });
+
+    const thS = (key, label, isNum = true) => {
+      const cls = [isNum ? 'num' : '', 'sortable', sCol === key ? `sort-${state.stSeasonSort.dir}` : ''].join(' ');
+      return `<th class="${cls}" data-sts-sort="${key}">${label}</th>`;
+    };
+    const thP = (key, label, isNum = true) => {
+      const cls = [isNum ? 'num' : '', 'sortable', pCol === key ? `sort-${state.stPlayerSort.dir}` : ''].join(' ');
+      return `<th class="${cls}" data-stp-sort="${key}">${label}</th>`;
+    };
+
+    el.innerHTML = `
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Special Teams (Estimated)</h2>
+          <p class="section-sub">Power Play, Penalty Kill, and Shorthanded production estimated from game-sheet timestamps (2012-13+ Box Scores • ${esc(clockLbl)} clock, 2:00 stop-time minors).</p>
+        </div>
+        ${hasPoBox() ? `
+          <div class="pill-group" id="st-mode-pills">
+            <button class="pill-btn ${mode === 'regular' ? 'active' : ''}" data-m="regular">Regular Season</button>
+            <button class="pill-btn ${mode === 'playoffs' ? 'active' : ''}" data-m="playoffs">Playoffs</button>
+            <button class="pill-btn ${mode === 'all' ? 'active' : ''}" data-m="all">All Games</button>
+          </div>
+        ` : ''}
+      </div>
+
+      <div class="grid grid-4 mb-24">
+        <div class="kpi-card">
+          <div class="kpi-label">Power Play (Est.)</div>
+          <div class="kpi-value" style="color:var(--cyan)">${sum.pp_pct.toFixed(1)}%</div>
+          <div class="kpi-detail"><strong>${sum.bd_ppg}/${sum.bd_ppo}</strong> • ${sum.bd_pp_min} min • SHGA: ${sum.bd_shga}${sum.five_on_three ? ` • ${sum.five_on_three} 5v3s` : ''}</div>
+        </div>
+        <div class="kpi-card green">
+          <div class="kpi-label">Penalty Kill (Est.)</div>
+          <div class="kpi-value">${sum.pk_pct.toFixed(1)}%</div>
+          <div class="kpi-detail"><strong>${sum.bd_kills}/${sum.opp_ppo}</strong> (${sum.opp_ppg} PPGA) • ${sum.bd_pk_min} min • <strong style="color:#c084fc">${sum.bd_shg} SHG</strong></div>
+        </div>
+        <div class="kpi-card gold">
+          <div class="kpi-label">Net Special Teams</div>
+          <div class="kpi-value">${sum.net_st > 0 ? `+${sum.net_st}` : sum.net_st}</div>
+          <div class="kpi-detail">For: ${sum.bd_ppg} PPG + ${sum.bd_shg} SHG (${sum.bd_ppg + sum.bd_shg}) • Against: ${sum.opp_ppg} PPGA + ${sum.bd_shga} SHGA (${sum.opp_ppg + sum.bd_shga})</div>
+        </div>
+        <div class="kpi-card purple">
+          <div class="kpi-label">Special Teams Points Leader</div>
+          <div class="kpi-value">${topLeader ? esc(topLeader.player_name) : '—'}</div>
+          <div class="kpi-detail">${topLeader ? `${topLeader.st_pts} ST Pts (${topLeader.ppg} PPG, ${topLeader.ppp} PPP • ${topLeader.shg} SHG, ${topLeader.shp} SHP)` : 'No special teams points'}</div>
+        </div>
+      </div>
+
+      ${data.by_season.length >= 2 ? `
+        <div class="card mb-24">
+          <h3 class="card-title">Season-by-Season PP% &amp; PK% Trend <small>Hover any season for exact ratios &amp; SHG</small></h3>
+          <div class="chart-box short">
+            <canvas id="chart-st-trend"></canvas>
+          </div>
+        </div>
+      ` : ''}
+
+      <div class="card mb-24">
+        <h3 class="card-title">Team Special Teams by Season <small>PP &amp; PK shown as both ratio and percentage • Click any season to open Season Explorer</small></h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                ${thS('season_id', 'Season', false)}
+                <th>Division</th>
+                ${thS('gp', 'GP')}
+                ${thS('ppg', 'PP (Ratio)')}
+                ${thS('pp_pct', 'PP%')}
+                ${thS('kills', 'PK (Ratio)')}
+                ${thS('pk_pct', 'PK%')}
+                ${thS('shg', 'SHG')}
+                ${thS('shga', 'SHGA')}
+                ${thS('net_st', 'Net ST')}
+              </tr>
+            </thead>
+            <tbody>
+              ${sortedSeasons.map((s) => `
+                <tr class="clickable" data-open-season="${s.season_id}">
+                  <td><button class="link-btn" data-open-season="${s.season_id}">${esc(s.label)}</button></td>
+                  <td style="font-size:12px;color:var(--text-muted)">${esc(s.division)}</td>
+                  <td class="num">${s.gp}</td>
+                  <td class="num" style="white-space:nowrap">${s.ppg}/${s.ppo}</td>
+                  <td class="num"><strong style="color:var(--cyan)">${s.pp_pct.toFixed(1)}%</strong></td>
+                  <td class="num" style="white-space:nowrap">${s.kills}/${s.pko}</td>
+                  <td class="num"><strong style="color:#34d399">${s.pk_pct.toFixed(1)}%</strong></td>
+                  <td class="num">${s.shg ? `<strong style="color:#c084fc">${s.shg}</strong>` : '<span style="color:var(--text-dim)">0</span>'}</td>
+                  <td class="num">${s.shga || '<span style="color:var(--text-dim)">0</span>'}</td>
+                  <td class="num">${fmtDiff(s.net_st)}</td>
+                </tr>
+              `).join('')}
+              <tr class="highlight-row">
+                <td colspan="2"><strong>Total (${data.by_season.length} season${data.by_season.length === 1 ? '' : 's'})</strong></td>
+                <td class="num"><strong>${sum.gp}</strong></td>
+                <td class="num" style="white-space:nowrap"><strong>${sum.bd_ppg}/${sum.bd_ppo}</strong></td>
+                <td class="num"><strong style="color:var(--cyan)">${sum.pp_pct.toFixed(1)}%</strong></td>
+                <td class="num" style="white-space:nowrap"><strong>${sum.bd_kills}/${sum.opp_ppo}</strong></td>
+                <td class="num"><strong style="color:#34d399">${sum.pk_pct.toFixed(1)}%</strong></td>
+                <td class="num"><strong style="color:#c084fc">${sum.bd_shg}</strong></td>
+                <td class="num"><strong>${sum.bd_shga}</strong></td>
+                <td class="num"><strong>${fmtDiff(sum.net_st)}</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card mb-24">
+        <h3 class="card-title">Special Teams Skater Leaders <small>Click any PPG or SHG count to view that player's filtered goal log</small></h3>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                ${thP('player_name', 'Player', false)}
+                ${thP('ppg', 'PPG')}
+                ${thP('ppa', 'PPA')}
+                ${thP('ppp', 'PPP')}
+                ${thP('shg', 'SHG')}
+                ${thP('sha', 'SHA')}
+                ${thP('shp', 'SHP')}
+                ${thP('st_pts', 'ST Pts')}
+              </tr>
+            </thead>
+            <tbody>
+              ${sortedSkaters.length ? sortedSkaters.map((p, i) => `
+                <tr>
+                  <td class="num">${i + 1}</td>
+                  <td><button class="link-btn" data-open-player="${esc(p.player_name)}">${esc(p.player_name)}</button></td>
+                  <td class="num">${p.ppg ? `<button class="link-btn" style="color:var(--cyan);font-weight:700" title="View ${p.ppg} estimated PP goal${p.ppg === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|ppg|${gtFilter}|">${p.ppg}</button>` : '<span style="color:var(--text-dim)">0</span>'}</td>
+                  <td class="num">${p.ppa || '<span style="color:var(--text-dim)">0</span>'}</td>
+                  <td class="num"><strong>${p.ppp}</strong></td>
+                  <td class="num">${p.shg ? `<button class="link-btn" style="color:#c084fc;font-weight:700" title="View ${p.shg} estimated SH goal${p.shg === 1 ? '' : 's'}" data-open-st-goal="${esc(p.player_name)}|shg|${gtFilter}|">${p.shg}</button>` : '<span style="color:var(--text-dim)">0</span>'}</td>
+                  <td class="num">${p.sha || '<span style="color:var(--text-dim)">0</span>'}</td>
+                  <td class="num"><strong>${p.shp}</strong></td>
+                  <td class="num"><strong style="color:var(--gold)">${p.st_pts}</strong></td>
+                </tr>
+              `).join('') : '<tr><td colspan="9" style="color:var(--text-dim)">No special teams points in this scope.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid grid-2 mb-24">
+        <div class="card">
+          <h3 class="card-title">Best Team Power Play Games <small>Click any game for full box score</small></h3>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Date</th><th>Opponent</th><th class="num">PP</th><th class="num">PP%</th><th class="num">Final</th></tr></thead>
+              <tbody>
+                ${data.best_pp_games.length ? data.best_pp_games.map((g) => `
+                  <tr class="clickable" data-open-game="${g.season_id}:${g.game_id}:${g.game_type}">
+                    <td style="white-space:nowrap">${esc(g.date_iso)}</td>
+                    <td><button class="link-btn" data-open-opp-team="${esc(g.opponent)}">${esc(g.opponent)}</button></td>
+                    <td class="num"><strong style="color:var(--cyan)">${g.ppg}/${g.ppo}</strong></td>
+                    <td class="num">${g.pp_pct.toFixed(0)}%</td>
+                    <td class="num" style="white-space:nowrap">${esc(g.score)} ${resultBadge(g.result)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="5" style="color:var(--text-dim)">No multi-PPG games in this scope.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Top Single-Season PPG &amp; SHG <small>Click counts for that season's goals</small></h3>
+          <div class="grid grid-2">
+            <div>
+              <h4 style="margin:0 0 8px;color:var(--cyan);font-size:13px">Single-Season PPG</h4>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Player</th><th>Season</th><th class="num">PPG</th></tr></thead>
+                  <tbody>
+                    ${data.single_season_ppg.slice(0, 8).map((r) => `
+                      <tr>
+                        <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
+                        <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(r.season_label)}</td>
+                        <td class="num"><button class="link-btn" style="color:var(--cyan);font-weight:700" data-open-st-goal="${esc(r.player_name)}|ppg|${gtFilter}|${r.season_id}">${r.ppg}</button></td>
+                      </tr>
+                    `).join('') || '<tr><td colspan="3" style="color:var(--text-dim)">—</td></tr>'}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+            <div>
+              <h4 style="margin:0 0 8px;color:#c084fc;font-size:13px">Single-Season SHG</h4>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Player</th><th>Season</th><th class="num">SHG</th></tr></thead>
+                  <tbody>
+                    ${data.single_season_shg.slice(0, 8).map((r) => `
+                      <tr>
+                        <td><button class="link-btn" data-open-player="${esc(r.player_name)}">${esc(r.player_name)}</button></td>
+                        <td style="font-size:12px;color:var(--text-muted);white-space:nowrap">${esc(r.season_label)}</td>
+                        <td class="num"><button class="link-btn" style="color:#c084fc;font-weight:700" data-open-st-goal="${esc(r.player_name)}|shg|${gtFilter}|${r.season_id}">${r.shg}</button></td>
+                      </tr>
+                    `).join('') || '<tr><td colspan="3" style="color:var(--text-dim)">—</td></tr>'}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p style="font-size:12px;color:var(--text-dim);margin:0">
+        Note: Special teams metrics are estimated from official game-sheet goal and penalty timestamps (Winter 2012-13 onward using ${esc(clockLbl)} stop-time periods; pre-2012-13 sheets did not log timestamps). Coincidental minors cancel, 4-minute double minors count as 2 PP opportunities when unscored and expire only the first segment on a PPG, 5-minute majors never expire early, and 10-minute/0-minute misconducts have no manpower effect.
+      </p>
+    `;
+
+    el.querySelectorAll('#st-mode-pills .pill-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.stMode = b.dataset.m;
+        renderSpecialTeams();
+      });
+    });
+
+    el.querySelectorAll('[data-sts-sort]').forEach((h) => {
+      h.addEventListener('click', () => {
+        const k = h.dataset.stsSort;
+        state.stSeasonSort = state.stSeasonSort.col === k
+          ? { col: k, dir: state.stSeasonSort.dir === 'desc' ? 'asc' : 'desc' }
+          : { col: k, dir: 'desc' };
+        renderSpecialTeams();
+      });
+    });
+
+    el.querySelectorAll('[data-stp-sort]').forEach((h) => {
+      h.addEventListener('click', () => {
+        const k = h.dataset.stpSort;
+        state.stPlayerSort = state.stPlayerSort.col === k
+          ? { col: k, dir: state.stPlayerSort.dir === 'desc' ? 'asc' : 'desc' }
+          : { col: k, dir: k === 'player_name' ? 'asc' : 'desc' };
+        renderSpecialTeams();
+      });
+    });
+
+    if (data.by_season.length >= 2) {
+      const chRows = data.by_season;
+      makeChart('st_trend', 'chart-st-trend', {
+        type: 'line',
+        data: {
+          labels: chRows.map((s) => s.label.replace('Summer ', 'S').replace('Winter ', 'W')),
+          datasets: [
+            {
+              label: 'PP%',
+              data: chRows.map((s) => s.pp_pct),
+              borderColor: '#38bdf8',
+              backgroundColor: 'rgba(56, 189, 248, 0.15)',
+              borderWidth: 2.5,
+              tension: 0.25,
+              pointRadius: 3.5,
+            },
+            {
+              label: 'PK%',
+              data: chRows.map((s) => s.pk_pct),
+              borderColor: '#34d399',
+              backgroundColor: 'rgba(52, 211, 153, 0.15)',
+              borderWidth: 2.5,
+              tension: 0.25,
+              pointRadius: 3.5,
+            },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: { labels: { color: '#cbd5e1' } },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const row = chRows[ctx.dataIndex];
+                  if (ctx.datasetIndex === 0) {
+                    return `PP%: ${row.pp_pct.toFixed(1)}% (${row.ppg}/${row.ppo})`;
+                  }
+                  return `PK%: ${row.pk_pct.toFixed(1)}% (${row.kills}/${row.pko}) • ${row.shg} SHG`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: {
+              min: 0, max: 100,
+              ticks: { color: chartDefaults.tickColor, callback: (v) => `${v}%` },
+              grid: { color: chartDefaults.gridColor },
+            },
+          },
+        },
+      });
+    } else {
+      destroyChart('st_trend');
+    }
+
+    applyStickyColumns(el);
+  }
+
   // =========================================================================
   // TAB 3B: BEST GAMES OF ALL TIME (SINGLE-GAME INDIVIDUAL & TEAM RECORDS)
   // =========================================================================
@@ -2135,6 +2725,9 @@
     const po = data.playoff_results || {};
     const poRec = meta.playoff_record || {};
     const poGsSet = new Set((data.playoff_game_logs || []).map((g) => g.game_id));
+    const stInfo = data.special_teams || {};
+    const stReg = stInfo.regular;
+    const stPo = stInfo.playoffs;
 
     const container = document.getElementById('season-content');
     container.className = '';
@@ -2161,6 +2754,18 @@
           <div class="kpi-detail">${meta.gamesheets_count || 0} Regular • ${meta.playoff_gamesheets_count || 0} Playoff</div>
         </div>
       </div>
+
+      ${stReg ? `
+        <div class="st-strip mb-24">
+          <span class="st-strip-title">Est. Special Teams (Reg)</span>
+          <span class="st-strip-item">PP: <strong style="color:var(--cyan)">${stReg.pp_pct.toFixed(1)}%</strong> (${stReg.ppg}/${stReg.ppo})</span>
+          <span class="st-strip-item">PK: <strong style="color:#34d399">${stReg.pk_pct.toFixed(1)}%</strong> (${stReg.kills}/${stReg.pko})</span>
+          <span class="st-strip-item">SHG: <strong style="color:#c084fc">${stReg.shg}</strong></span>
+          <span class="st-strip-item">SHGA: <strong>${stReg.shga}</strong></span>
+          <span class="st-strip-item">Net ST: <strong>${fmtDiff(stReg.net_st)}</strong></span>
+          ${stPo ? `<span class="st-strip-item" style="margin-left:auto;border-left:1px solid var(--border);padding-left:12px"><span style="color:var(--gold);font-weight:700">PO:</span> PP ${stPo.pp_pct.toFixed(1)}% (${stPo.ppg}/${stPo.ppo}) • PK ${stPo.pk_pct.toFixed(1)}% (${stPo.kills}/${stPo.pko}) • SHG ${stPo.shg}</span>` : ''}
+        </div>
+      ` : ''}
 
       <div class="grid grid-2 mb-24">
         <div class="card">
@@ -2697,7 +3302,11 @@
     const periodKey = mode.startsWith('playoffs') ? 'playoffs' : (mode === 'all' ? 'all' : 'regular');
     const periods = sp.by_period[periodKey] || [];
     const divisions = (sp.by_division && sp.by_division[mode]) || [];
+    const months = (sp.by_month && sp.by_month[mode]) || [];
+    const margins = (sp.by_margin && sp.by_margin[mode]) || [];
     const sit = sp.period_situational && sp.period_situational[periodKey];
+    const hm = sp.goal_heatmap && sp.goal_heatmap[periodKey];
+    const hmMetric = state.heatmapMetric;
     const allRefRows = (sp.by_referee && sp.by_referee[periodKey]) || [];
     const refRows = allRefRows
       .filter((r) => r.gp >= state.refMinGp)
@@ -2922,6 +3531,140 @@
         </div>
       ` : ''}
 
+      ${hm && hm.buckets && hm.buckets.length ? (() => {
+        const bks = hm.buckets;
+        const pLens = hm.period_lengths || [10, 10, 12];
+        const bMin = hm.bucket_min || 2;
+        const maxSlots = Math.max(...pLens.map((m) => Math.floor(m / bMin)));
+        const maxAbsDiff = Math.max(1, ...bks.map((b) => Math.abs(b.diff)));
+        const maxGf = Math.max(1, ...bks.map((b) => b.gf));
+        const minGf = Math.min(...bks.map((b) => b.gf));
+        const maxGa = Math.max(1, ...bks.map((b) => b.ga));
+        const minGa = Math.min(...bks.map((b) => b.ga));
+        const cellStyle = (b) => {
+          if (hmMetric === 'diff') {
+            const ratio = Math.min(1, Math.abs(b.diff) / maxAbsDiff);
+            const alpha = (0.12 + ratio * 0.48).toFixed(2);
+            if (b.diff > 0) return `background:rgba(16,185,129,${alpha});border-color:rgba(16,185,129,0.45)`;
+            if (b.diff < 0) return `background:rgba(239,68,68,${alpha});border-color:rgba(239,68,68,0.45)`;
+            return 'background:rgba(148,163,184,0.12)';
+          }
+          if (hmMetric === 'gf') {
+            const ratio = maxGf === minGf ? 0.5 : (b.gf - minGf) / (maxGf - minGf);
+            const alpha = (0.10 + ratio * 0.50).toFixed(2);
+            return `background:rgba(56,189,248,${alpha});border-color:rgba(56,189,248,0.4)`;
+          }
+          const ratio = maxGa === minGa ? 0.5 : (b.ga - minGa) / (maxGa - minGa);
+          const alpha = (0.10 + ratio * 0.50).toFixed(2);
+          return `background:rgba(249,115,22,${alpha});border-color:rgba(249,115,22,0.45)`;
+        };
+        const renderHmRow = (pNum, pTitle, pLenLabel) => {
+          const rowB = bks.filter((b) => b.period === pNum);
+          const cells = [];
+          for (let s = 0; s < maxSlots; s++) {
+            const b = rowB.find((x) => x.slot === s);
+            if (!b) {
+              cells.push('<div class="hm-cell empty"></div>');
+            } else {
+              const mainVal = hmMetric === 'diff'
+                ? (b.diff > 0 ? `+${b.diff}` : `${b.diff}`)
+                : hmMetric === 'gf' ? `${b.gf} GF` : `${b.ga} GA`;
+              const mainColor = hmMetric === 'diff'
+                ? (b.diff > 0 ? '#6ee7b7' : b.diff < 0 ? '#fca5a5' : '#e2e8f0')
+                : hmMetric === 'gf' ? '#7dd3fc' : '#fdba74';
+              cells.push(`
+                <div class="hm-cell" style="${cellStyle(b)}" title="${esc(b.label)} (${esc(b.clock)}): ${b.gf} GF, ${b.ga} GA (${b.diff >= 0 ? '+' : ''}${b.diff})">
+                  <div class="hm-clock">${esc(b.clock)}</div>
+                  <div class="hm-val" style="color:${mainColor}">${mainVal}</div>
+                  <div class="hm-sub">${b.gf}–${b.ga}</div>
+                </div>
+              `);
+            }
+          }
+          return `
+            <div class="hm-row" style="--hm-cols:${maxSlots}">
+              <div class="hm-period">${pTitle}<small>${pLenLabel}</small></div>
+              ${cells.join('')}
+            </div>
+          `;
+        };
+        return `
+          <div class="card mb-24">
+            <div class="controls-bar" style="margin-bottom:12px">
+              <h3 class="card-title" style="margin:0">
+                Goal-Timing Heatmap (${bMin}-Minute Scoring Flow)
+                <small>${periodKey === 'playoffs' ? 'Playoff Box Scores' : `2012-13+ Box Scores • ${esc(hm.clock_label || pLens.join('–'))} clock`} (${hm.games} GP • ${hm.total_gf} GF – ${hm.total_ga} GA)</small>
+              </h3>
+              <div class="pill-group" id="splits-hm-pills">
+                <button class="pill-btn ${hmMetric === 'diff' ? 'active' : ''}" data-hm="diff">Goal Diff (+/-)</button>
+                <button class="pill-btn ${hmMetric === 'gf' ? 'active' : ''}" data-hm="gf">${esc(teamShort())} GF</button>
+                <button class="pill-btn ${hmMetric === 'ga' ? 'active' : ''}" data-hm="ga">Goals Against</button>
+              </div>
+            </div>
+            <div class="hm-wrap mb-16">
+              ${renderHmRow(1, 'Period 1', `${pLens[0]}:00`)}
+              ${renderHmRow(2, 'Period 2', `${pLens[1]}:00`)}
+              ${renderHmRow(3, 'Period 3', `${pLens[2]}:00`)}
+            </div>
+            <div class="chart-box short">
+              <canvas id="chart-goal-heatmap"></canvas>
+            </div>
+          </div>
+        `;
+      })() : ''}
+
+      <div class="grid grid-2 mb-24">
+        <div class="card">
+          <h3 class="card-title">Record by Month <small>${esc(modeLabels[mode])}</small></h3>
+          <div class="chart-box short mb-16">
+            <canvas id="chart-splits-month"></canvas>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Month</th><th class="num">GP</th><th class="num">Record</th><th class="num">Pts%</th><th class="num">GF/G</th><th class="num">GA/G</th><th class="num">+/-</th></tr></thead>
+              <tbody>
+                ${months.length ? months.map((r) => `
+                  <tr>
+                    <td><strong>${esc(r.label)}</strong></td>
+                    <td class="num">${r.gp}</td>
+                    <td class="num" style="white-space:nowrap">${fmtRec(r)}</td>
+                    <td class="num"><strong style="color:${r.pts_pct >= 50 ? '#34d399' : r.pts_pct < 40 ? '#f87171' : 'var(--text)'}">${r.pts_pct.toFixed(1)}%</strong></td>
+                    <td class="num">${r.gf_pg.toFixed(2)}</td>
+                    <td class="num">${r.ga_pg.toFixed(2)}</td>
+                    <td class="num">${fmtDiff(r.diff)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="7" style="color:var(--text-dim)">No monthly data for this filter.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="card-title">Record by Margin of Victory <small>${esc(modeLabels[mode])}</small></h3>
+          <div class="chart-box short mb-16">
+            <canvas id="chart-splits-margin"></canvas>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead><tr><th>Margin</th><th class="num">GP</th><th class="num">% Gms</th><th class="num">Record</th><th class="num">Pts%</th><th class="num">GF-GA</th><th class="num">+/-</th></tr></thead>
+              <tbody>
+                ${margins.length ? margins.map((r) => `
+                  <tr>
+                    <td><strong>${esc(r.label)}</strong></td>
+                    <td class="num">${r.gp}</td>
+                    <td class="num" style="color:var(--text-muted)">${r.share_pct.toFixed(1)}%</td>
+                    <td class="num" style="white-space:nowrap">${fmtRec(r)}</td>
+                    <td class="num"><strong style="color:${r.pts_pct >= 50 ? '#34d399' : r.pts_pct < 40 ? '#f87171' : 'var(--text)'}">${r.pts_pct.toFixed(1)}%</strong></td>
+                    <td class="num" style="white-space:nowrap">${r.gf}-${r.ga}</td>
+                    <td class="num">${fmtDiff(r.diff)}</td>
+                  </tr>
+                `).join('') : '<tr><td colspan="7" style="color:var(--text-dim)">No margin data for this filter.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
       <div class="card mb-24">
         <h3 class="card-title">
           Record &amp; PIM by Division
@@ -3029,6 +3772,12 @@
         renderSplits();
       });
     });
+    el.querySelectorAll('#splits-hm-pills .pill-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        state.heatmapMetric = b.dataset.hm;
+        renderSplits();
+      });
+    });
 
     el.querySelectorAll('#splits-ref-mingp .pill-btn').forEach((b) => {
       b.addEventListener('click', () => {
@@ -3117,6 +3866,114 @@
         },
       },
     });
+    if (months.length) {
+      makeChart('splits_month', 'chart-splits-month', {
+        type: 'bar',
+        data: {
+          labels: months.map((r) => r.short),
+          datasets: [
+            {
+              label: 'Points %',
+              data: months.map((r) => r.pts_pct),
+              backgroundColor: months.map((r) => r.pts_pct >= 50 ? '#10b981' : r.pts_pct < 40 ? '#ef4444' : '#38bdf8'),
+              borderRadius: 4,
+            },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                afterLabel: (ctx) => {
+                  const r = months[ctx.dataIndex];
+                  return `${fmtRec(r)} (${r.gp} GP) • GF/G ${r.gf_pg.toFixed(2)} / GA/G ${r.ga_pg.toFixed(2)}`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: { min: 0, max: 100, ticks: { color: chartDefaults.tickColor, callback: (v) => v + '%' }, grid: { color: chartDefaults.gridColor } },
+          },
+        },
+      });
+    } else {
+      destroyChart('splits_month');
+    }
+
+    const decidedMargins = margins.filter((r) => r.short !== 'Tie');
+    if (decidedMargins.length) {
+      makeChart('splits_margin', 'chart-splits-margin', {
+        type: 'bar',
+        data: {
+          labels: decidedMargins.map((r) => r.short),
+          datasets: [
+            { label: 'Wins', data: decidedMargins.map((r) => r.w), backgroundColor: '#10b981', borderRadius: 4 },
+            { label: 'Losses / OTL', data: decidedMargins.map((r) => r.l + (r.otl || 0)), backgroundColor: '#ef4444', borderRadius: 4 },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: {
+            legend: { labels: { color: '#cbd5e1' } },
+            tooltip: {
+              callbacks: {
+                afterBody: (items) => {
+                  const r = decidedMargins[items[0].dataIndex];
+                  return `Record: ${fmtRec(r)} (${r.pts_pct.toFixed(1)}%) • ${r.share_pct.toFixed(1)}% of games`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: { beginAtZero: true, ticks: { color: chartDefaults.tickColor }, grid: { color: chartDefaults.gridColor } },
+          },
+        },
+      });
+    } else {
+      destroyChart('splits_margin');
+    }
+
+    if (hm && hm.buckets && hm.buckets.length) {
+      makeChart('splits_heatmap', 'chart-goal-heatmap', {
+        type: 'bar',
+        data: {
+          labels: hm.buckets.map((b) => b.label),
+          datasets: [
+            { label: `${teamShort()} GF`, data: hm.buckets.map((b) => b.gf), backgroundColor: 'rgba(16, 185, 129, 0.82)', borderRadius: 3 },
+            { label: 'Opponent GA', data: hm.buckets.map((b) => b.ga), backgroundColor: 'rgba(239, 68, 68, 0.72)', borderRadius: 3 },
+          ],
+        },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          interaction: { mode: 'index', intersect: false },
+          plugins: {
+            legend: { labels: { color: '#cbd5e1' } },
+            tooltip: {
+              callbacks: {
+                title: (items) => {
+                  const b = hm.buckets[items[0].dataIndex];
+                  return `${b.label} (Clock ${b.clock})`;
+                },
+                afterBody: (items) => {
+                  const b = hm.buckets[items[0].dataIndex];
+                  return `Goal Diff: ${b.diff > 0 ? '+' : ''}${b.diff}`;
+                },
+              },
+            },
+          },
+          scales: {
+            x: { ticks: { color: chartDefaults.tickColor }, grid: { color: 'transparent' } },
+            y: { beginAtZero: true, ticks: { color: chartDefaults.tickColor }, grid: { color: chartDefaults.gridColor } },
+          },
+        },
+      });
+    } else {
+      destroyChart('splits_heatmap');
+    }
     applyStickyColumns(el);
   }
 
@@ -3225,6 +4082,15 @@
           </div>
         </div>
 
+        ${g.st ? `
+          <div class="st-strip">
+            <span class="st-strip-title">Est. Special Teams</span>
+            <span class="st-strip-item">${esc(teamShort())} PP: <strong style="color:var(--cyan)">${g.st.bd_ppg}/${g.st.bd_ppo}</strong></span>
+            <span class="st-strip-item">Opponent PP: <strong>${g.st.opp_ppg}/${g.st.opp_ppo}</strong></span>
+            ${(g.st.bd_shg || g.st.opp_shg) ? `<span class="st-strip-item">SHG: <strong style="color:#c084fc">${esc(teamShort())} ${g.st.bd_shg}</strong> / Opp ${g.st.opp_shg}</span>` : ''}
+          </div>
+        ` : ''}
+
         <div class="grid grid-2 mb-16">
           <div>
             <h4 style="margin:0 0 8px;color:var(--cyan)">Scoring Summary (${allGoals.length})</h4>
@@ -3236,11 +4102,16 @@
                     const scorer = gl.scorer_name || `#${gl.scorer_jersey}`;
                     const assists = [gl.assist1_name || (gl.assist1_jersey ? `#${gl.assist1_jersey}` : ''), gl.assist2_name || (gl.assist2_jersey ? `#${gl.assist2_jersey}` : '')].filter(Boolean);
                     const noAstLabel = seasonId < '201209' ? '(assists not logged pre-2012-13)' : '(unassisted)';
+                    const stBadge = gl.strength === 'PP'
+                      ? ` <span class="badge badge-cyan" title="Estimated Power Play (${esc(gl.manpower || 'PP')})">PP</span>`
+                      : gl.strength === 'SH'
+                        ? ` <span class="badge badge-purple" title="Estimated Shorthanded (${esc(gl.manpower || 'SH')})">SH</span>`
+                        : '';
                     return `<tr class="${gl.isBd ? 'highlight-row' : ''}">
                       <td>${gl.period ? `P${esc(gl.period)}` : '—'}</td>
                       <td style="white-space:nowrap">${esc(gl.time_remaining || '—')}</td>
                       <td style="font-size:12px">${esc(gl.team)}</td>
-                      <td><strong>${esc(scorer)}</strong>${gl.is_gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}${assists.length ? ` <span style="color:var(--text-muted)">(${esc(assists.join(', '))})</span>` : ` <span style="color:var(--text-dim)">${noAstLabel}</span>`}</td>
+                      <td><strong>${esc(scorer)}</strong>${stBadge}${gl.is_gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}${assists.length ? ` <span style="color:var(--text-muted)">(${esc(assists.join(', '))})</span>` : ` <span style="color:var(--text-dim)">${noAstLabel}</span>`}</td>
                     </tr>`;
                   }).join('') : '<tr><td colspan="4" style="color:var(--text-dim)">No goals recorded</td></tr>'}
                 </tbody>
@@ -3307,6 +4178,8 @@
       ppg: s.gp ? +(s.pts / s.gp).toFixed(2) : 0,
     }));
     const linemates = (pDetail && pDetail.linemates) || [];
+    const vsOpps = (pDetail && pDetail.vs_opponents) || [];
+    const pImpact = (pDetail && pDetail.impact) || null;
     const games = (pDetail && pDetail.games) || [];
     const goals = (pDetail && pDetail.goals) || [];
     const penalties = (pDetail && pDetail.penalties) || [];
@@ -3327,9 +4200,17 @@
 
     // Local modal state for sorting & term filtering
     const gwgGoals = goals.filter((g) => g.gwg);
+    const ppgGoals = goals.filter((g) => g.st === 'PP');
+    const shgGoals = goals.filter((g) => g.st === 'SH');
+    const p3Goals = goals.filter((g) => g.sid >= '201209' && g.per === '3');
+    const last2Goals = goals.filter((g) => g.l2);
+    const gtgGoals = goals.filter((g) => g.gtg);
+    const firstGoals = goals.filter((g) => g.fg);
     let pmTerm = 'all'; // 'all' | 'winter' | 'summer'
     let pmSeasonSort = { col: 'season_id', dir: 'desc' };
-    let pmLogView = opts.view || 'games'; // 'games' | 'goals' | 'gwg' | 'penalties'
+    let pmOppShowAll = false;
+    let pmOppSort = { col: 'pts', dir: 'desc' };
+    let pmLogView = opts.view || 'games'; // 'games' | 'goals' | 'gwg' | 'ppg' | 'shg' | 'p3' | 'last2' | 'gtg' | 'first' | 'penalties'
     let pmLogFilter = opts.filter || 'all'; // 'all' | 'R' | 'P'
     let pmSeasonFilter = opts.seasonId || null; // optional season filter (e.g. from Single-Season GWG)
     let pmLogSort = { col: 'd', dir: 'desc' };
@@ -3448,8 +4329,13 @@
       const summaryEl = document.getElementById('pm-goal-summary');
       if (!wrap) return;
 
-      if (pmLogView === 'goals' || pmLogView === 'gwg') {
-        const baseGoals = pmLogView === 'gwg' ? gwgGoals : goals;
+      const goalViews = ['goals', 'gwg', 'ppg', 'shg', 'p3', 'last2', 'gtg', 'first'];
+      if (goalViews.includes(pmLogView)) {
+        const viewMap = {
+          goals, gwg: gwgGoals, ppg: ppgGoals, shg: shgGoals,
+          p3: p3Goals, last2: last2Goals, gtg: gtgGoals, first: firstGoals,
+        };
+        const baseGoals = viewMap[pmLogView] || goals;
         let filtered = pmLogFilter === 'all' ? baseGoals : baseGoals.filter((g) => g.gt === pmLogFilter);
         if (pmSeasonFilter) filtered = filtered.filter((g) => g.sid === pmSeasonFilter);
         const dir = pmGoalSort.dir === 'asc' ? 1 : -1;
@@ -3467,12 +4353,30 @@
           const p3 = filtered.filter((g) => g.per === '3').length;
           const ot = filtered.filter((g) => g.per && !['1', '2', '3'].includes(g.per)).length;
           const gwgCnt = filtered.filter((g) => g.gwg).length;
+          const ppgCnt = filtered.filter((g) => g.st === 'PP').length;
+          const shgCnt = filtered.filter((g) => g.st === 'SH').length;
+          const gtgCnt = filtered.filter((g) => g.gtg).length;
+          const l2Cnt = filtered.filter((g) => g.l2).length;
           const pre12 = filtered.filter((g) => g.sid < '201209').length;
           const unast = filtered.filter((g) => g.sid >= '201209' && !g.a1 && !g.a2).length;
+          const badgeByView = {
+            gwg: `<span class="badge badge-gold">GWG: ${filtered.length}</span>`,
+            ppg: `<span class="badge badge-cyan">PPG (Est.): ${filtered.length}</span>`,
+            shg: `<span class="badge badge-purple">SHG (Est.): ${filtered.length}</span>`,
+            p3: `<span class="badge badge-cyan">3rd Period Goals: ${filtered.length}</span>`,
+            last2: `<span class="badge badge-l">Final 2 Min Goals: ${filtered.length}</span>`,
+            gtg: `<span class="badge badge-purple">Game-Tying Goals: ${filtered.length}</span>`,
+            first: `<span class="badge badge-w">Opening Goals (1st): ${filtered.length}</span>`,
+          };
+          const primaryBadge = badgeByView[pmLogView] || `<span class="badge badge-blue">Total: ${filtered.length} G</span>`;
           summaryEl.classList.remove('hidden');
           summaryEl.innerHTML = `
-            <span class="badge ${pmLogView === 'gwg' ? 'badge-gold' : 'badge-blue'}">${pmLogView === 'gwg' ? `GWG: ${filtered.length}` : `Total: ${filtered.length} G`}</span>
+            ${primaryBadge}
             ${pmLogView === 'goals' && gwgCnt ? `<span class="badge badge-gold">GWG: ${gwgCnt}</span>` : ''}
+            ${pmLogView === 'goals' && ppgCnt ? `<span class="badge badge-cyan">PPG: ${ppgCnt}</span>` : ''}
+            ${pmLogView === 'goals' && shgCnt ? `<span class="badge badge-purple">SHG: ${shgCnt}</span>` : ''}
+            ${pmLogView === 'goals' && gtgCnt ? `<span class="badge badge-purple">GTG: ${gtgCnt}</span>` : ''}
+            ${pmLogView === 'goals' && l2Cnt ? `<span class="badge badge-l">Last 2m: ${l2Cnt}</span>` : ''}
             <span class="badge badge-muted">P1: ${p1}</span>
             <span class="badge badge-muted">P2: ${p2}</span>
             <span class="badge badge-muted">P3: ${p3}</span>
@@ -3520,7 +4424,7 @@
                 const assists = [fmtAssist(g.a1), fmtAssist(g.a2)].filter(Boolean);
                 return `
                   <tr class="clickable" data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}">
-                    <td class="num" style="color:var(--cyan);white-space:nowrap"><strong>#${g.n}</strong>${g.gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}</td>
+                    <td class="num" style="color:var(--cyan);white-space:nowrap"><strong>#${g.n}</strong>${g.st === 'PP' ? ' <span class="badge badge-cyan">PP</span>' : g.st === 'SH' ? ' <span class="badge badge-purple">SH</span>' : ''}${g.gwg ? ' <span class="badge badge-gold">GWG</span>' : ''}${g.gtg ? ' <span class="badge badge-purple">GTG</span>' : ''}${g.l2 ? ' <span class="badge badge-l">≤2m</span>' : ''}</td>
                     <td style="white-space:nowrap">${esc(g.d)}</td>
                     <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
                     <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
@@ -3777,6 +4681,15 @@
           </div>
         ` : ''}
 
+        ${pImpact && pImpact.with_gp >= 5 ? `
+          <div class="st-strip mb-16">
+            <span class="st-strip-title">Lineup Impact (${pImpact.seasons}s)</span>
+            <span class="st-strip-item">WITH: <strong>${pImpact.with_w}-${pImpact.with_l}-${pImpact.with_t}</strong> (${pImpact.with_pts_pct.toFixed(1)}%)</span>
+            ${pImpact.wo_gp > 0 ? `<span class="st-strip-item">WITHOUT: <strong>${pImpact.wo_w}-${pImpact.wo_l}-${pImpact.wo_t}</strong> (${pImpact.wo_pts_pct.toFixed(1)}%)</span>` : '<span class="st-strip-item">Never missed a game in those seasons!</span>'}
+            ${pImpact.delta_pts_pct != null ? `<span class="st-strip-item">Delta: <strong class="${pImpact.delta_pts_pct > 0 ? 'pos-diff' : pImpact.delta_pts_pct < 0 ? 'neg-diff' : ''}">${pImpact.delta_pts_pct > 0 ? `+${pImpact.delta_pts_pct.toFixed(1)}%` : `${pImpact.delta_pts_pct.toFixed(1)}%`}</strong></span>` : ''}
+          </div>
+        ` : ''}
+
         ${linemates.length ? `
           <div class="mb-16">
             <h4 style="margin:0 0 8px;color:var(--cyan)">Top Chemistry Linemates (2012-13+ Box Scores)</h4>
@@ -3785,6 +4698,16 @@
                 <button class="badge badge-blue" style="cursor:pointer;padding:5px 10px" data-open-player="${esc(lm.name)}">${esc(lm.name)} (${lm.count})</button>
               `).join('')}
             </div>
+          </div>
+        ` : ''}
+
+        ${vsOpps.length ? `
+          <div class="mb-16">
+            <div class="controls-bar" style="margin-bottom:8px">
+              <h4 style="margin:0;color:var(--gold)">Favorite Opponents ("Opponent Killer") <small style="color:var(--text-muted);font-weight:400">— click opponent for H2H log</small></h4>
+              ${vsOpps.length > 8 ? `<button class="pill-btn" id="pm-opp-toggle">Show All (${vsOpps.length})</button>` : ''}
+            </div>
+            <div class="table-wrap" id="pm-opp-table-wrap"></div>
           </div>
         ` : ''}
 
@@ -3812,6 +4735,10 @@
               <button class="pill-btn ${pmLogView === 'games' ? 'active' : ''}" data-v="games">Game Log (${games.length})</button>
               <button class="pill-btn ${pmLogView === 'goals' ? 'active' : ''}" data-v="goals">Goal Log (${goals.length})</button>
               ${gwgGoals.length ? `<button class="pill-btn ${pmLogView === 'gwg' ? 'active' : ''}" data-v="gwg">GWG Log (${gwgGoals.length})</button>` : ''}
+              ${ppgGoals.length ? `<button class="pill-btn ${pmLogView === 'ppg' ? 'active' : ''}" data-v="ppg">PPG Log (${ppgGoals.length})</button>` : ''}
+              ${shgGoals.length ? `<button class="pill-btn ${pmLogView === 'shg' ? 'active' : ''}" data-v="shg">SHG Log (${shgGoals.length})</button>` : ''}
+              ${gtgGoals.length ? `<button class="pill-btn ${pmLogView === 'gtg' ? 'active' : ''}" data-v="gtg">GTG (${gtgGoals.length})</button>` : ''}
+              ${last2Goals.length ? `<button class="pill-btn ${pmLogView === 'last2' ? 'active' : ''}" data-v="last2">Last 2m (${last2Goals.length})</button>` : ''}
               <button class="pill-btn ${pmLogView === 'penalties' ? 'active' : ''}" data-v="penalties">Penalty Log (${penalties.length})</button>
             </div>
             <div class="pill-group" id="pm-log-filter">
@@ -3862,6 +4789,63 @@
       });
     }
 
+    const renderFavOpps = () => {
+      const wrap = document.getElementById('pm-opp-table-wrap');
+      if (!wrap || !vsOpps.length) return;
+      const oDir = pmOppSort.dir === 'asc' ? 1 : -1;
+      const oCol = pmOppSort.col;
+      const sorted = [...vsOpps].sort((a, b) => {
+        const va = a[oCol] ?? '', vb = b[oCol] ?? '';
+        if (typeof va === 'string') return va.localeCompare(String(vb)) * oDir;
+        if (va !== vb) return (va - vb) * oDir;
+        return (b.pts - a.pts) || (b.g - a.g);
+      });
+      const shown = pmOppShowAll ? sorted : sorted.slice(0, 8);
+      const thO = (k, lbl, isNum = true) => {
+        const cls = [isNum ? 'num' : '', 'sortable', oCol === k ? `sort-${pmOppSort.dir}` : ''].join(' ');
+        return `<th class="${cls}" data-pmo-sort="${k}">${lbl}</th>`;
+      };
+      wrap.innerHTML = `
+        <table class="data-table">
+          <thead><tr>${thO('opp', 'Opponent', false)}${thO('gp', 'GP')}${thO('g', 'G')}${thO('a', 'A')}${thO('pts', 'Pts')}${thO('ppg', 'P/G')}${thO('pim', 'PIM')}</tr></thead>
+          <tbody>
+            ${shown.map((o) => `
+              <tr class="clickable" data-open-opp-team="${esc(o.opp)}">
+                <td><button class="link-btn" data-open-opp-team="${esc(o.opp)}">${esc(o.opp)}</button></td>
+                <td class="num">${o.gp}</td>
+                <td class="num">${o.g}</td>
+                <td class="num">${o.a}</td>
+                <td class="num"><strong>${o.pts}</strong></td>
+                <td class="num" style="color:var(--cyan)">${o.ppg.toFixed(2)}</td>
+                <td class="num">${o.pim}</td>
+              </tr>
+            `).join('')}
+          </tbody>
+        </table>
+      `;
+      wrap.querySelectorAll('[data-pmo-sort]').forEach((h) => {
+        h.addEventListener('click', () => {
+          const k = h.dataset.pmoSort;
+          pmOppSort = pmOppSort.col === k
+            ? { col: k, dir: pmOppSort.dir === 'desc' ? 'asc' : 'desc' }
+            : { col: k, dir: k === 'opp' ? 'asc' : 'desc' };
+          renderFavOpps();
+        });
+      });
+      applyStickyColumns(wrap);
+    };
+    if (vsOpps.length) {
+      renderFavOpps();
+      const oppTog = document.getElementById('pm-opp-toggle');
+      if (oppTog) {
+        oppTog.addEventListener('click', () => {
+          pmOppShowAll = !pmOppShowAll;
+          oppTog.textContent = pmOppShowAll ? 'Show Top 8' : `Show All (${vsOpps.length})`;
+          renderFavOpps();
+        });
+      }
+    }
+
     if (seasons.length) renderSeasonSection();
     if (games.length || goals.length) renderLogSection();
     const jumpGwgBtn = document.getElementById('pm-jump-gwg');
@@ -3875,7 +4859,7 @@
         if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     }
-    if (opts.view === 'gwg') {
+    if (['gwg', 'ppg', 'shg', 'p3', 'last2', 'gtg', 'first'].includes(opts.view)) {
       requestAnimationFrame(() => {
         const bar = document.getElementById('pm-log-bar');
         if (bar) bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -4405,6 +5389,140 @@
     }
   }
 
+  function openStreakModal(modeKey, catKey, idx) {
+    const bundle = state.core.streaks && state.core.streaks[modeKey];
+    const streak = bundle && bundle[catKey] && bundle[catKey][Number(idx)];
+    if (!streak) return;
+    const titles = {
+      win: 'Winning Streak',
+      unbeaten: 'Unbeaten Streak',
+      losing: 'Losing Streak',
+      winless: 'Winless Streak',
+    };
+    const badgeCls = (catKey === 'win' || catKey === 'unbeaten') ? 'badge-w' : 'badge-l';
+    const games = streak.games || [];
+    const spanLabel = streak.start_season_id === streak.end_season_id
+      ? streak.end_season
+      : `${streak.start_season} → ${streak.end_season}`;
+
+    openModal(
+      `
+        <h3 class="modal-title">${streak.len}-Game ${titles[catKey] || 'Streak'} ${streak.active ? '<span class="badge badge-w">ACTIVE</span>' : `<span class="badge ${badgeCls}">${modeKey === 'all' ? 'ALL GAMES' : 'REGULAR SEASON'}</span>`}</h3>
+        <p class="modal-sub">${esc(streak.start_date)} → ${esc(streak.end_date)} • ${esc(spanLabel)}</p>
+      `,
+      `
+        <div class="grid grid-4 mb-16">
+          <div class="kpi-card">
+            <div class="kpi-label">Streak Length</div>
+            <div class="kpi-value">${streak.len} GP</div>
+            <div class="kpi-detail">${streak.active ? 'Active streak' : 'Completed streak'}</div>
+          </div>
+          <div class="kpi-card ${catKey === 'win' || catKey === 'unbeaten' ? 'green' : ''}">
+            <div class="kpi-label">Record</div>
+            <div class="kpi-value">${streak.w}-${streak.l}-${streak.t}</div>
+            <div class="kpi-detail">${(((streak.w * 2 + streak.t) / (streak.len * 2)) * 100).toFixed(1)}% Pts%</div>
+          </div>
+          <div class="kpi-card gold">
+            <div class="kpi-label">Goals For / Against</div>
+            <div class="kpi-value">${streak.gf}-${streak.ga}</div>
+            <div class="kpi-detail">Diff: ${fmtDiff(streak.diff)} (${(streak.gf / streak.len).toFixed(2)} GF/G)</div>
+          </div>
+          <div class="kpi-card purple">
+            <div class="kpi-label">Season Span</div>
+            <div class="kpi-value" style="font-size:20px">${esc(streak.start_season_id === streak.end_season_id ? streak.end_season : `${streak.start_season.slice(0, 11)}…`)}</div>
+            <div class="kpi-detail">${esc(streak.start_date)} → ${esc(streak.end_date)}</div>
+          </div>
+        </div>
+        <h4 style="margin:0 0 8px">Games in Streak (${games.length}) <small style="color:var(--text-muted);font-weight:400">— click any game for full box score</small></h4>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>#</th><th>Date</th><th>Season</th><th>Type</th><th>Opponent</th><th class="num">Score</th><th>Goalie</th><th>Rink</th></tr>
+            </thead>
+            <tbody>
+              ${games.length ? games.map((g, i) => `
+                <tr class="clickable" ${g.bs ? `data-open-game="${g.sid}:${g.gid}:${g.gt === 'P' ? 'playoff' : 'regular'}"` : `data-open-season="${g.sid}"`}>
+                  <td class="num">${i + 1}</td>
+                  <td style="white-space:nowrap">${esc(g.d)}</td>
+                  <td style="white-space:nowrap"><button class="link-btn" data-open-season="${g.sid}">${esc(g.slbl)}</button></td>
+                  <td>${g.gt === 'P' ? '<span class="badge badge-gold">PO</span>' : '<span class="badge badge-muted">Reg</span>'}</td>
+                  <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
+                  <td class="num" style="white-space:nowrap"><strong>${esc(g.sc)}</strong> ${resultBadge(g.res)}</td>
+                  <td style="white-space:nowrap">${g.gl && !g.gl.toLowerCase().includes('default') ? `<button class="link-btn" data-open-player="${esc(g.gl)}">${esc(g.gl)}</button>` : (g.gl ? '<span class="badge badge-muted">Rental</span>' : '—')}</td>
+                  <td style="font-size:12px;color:var(--text-muted)">${esc(g.rk || '—')}</td>
+                </tr>
+              `).join('') : '<tr><td colspan="8" style="color:var(--text-dim)">No games recorded.</td></tr>'}
+            </tbody>
+          </table>
+        </div>
+      `
+    );
+  }
+
+  function openPlayerStreakModal(cat, idx) {
+    const ps = state.core.player_streaks;
+    const item = ps && ps[cat] && ps[cat][Number(idx)];
+    if (!item) return;
+    const catTitles = {
+      point: 'Point Streak',
+      goal: 'Goal Streak',
+      assist: 'Assist Streak',
+      ironman: 'Ironman Streak',
+    };
+    const title = `${item.player_name} — ${item.length}-Game ${catTitles[cat] || 'Streak'}`;
+    const games = item.games || [];
+    const span = item.start_season === item.end_season ? item.start_season : `${item.start_season} – ${item.end_season}`;
+    openModal(
+      `
+        <h3 class="modal-title">${esc(title)} ${item.active ? '<span class="badge badge-w">ACTIVE</span>' : ''}</h3>
+        <p class="modal-sub">${esc(item.start_date)} → ${esc(item.end_date)} (${esc(span)})</p>
+      `,
+      `
+        <div class="grid grid-4 mb-16">
+          <div class="kpi-card">
+            <div class="kpi-label">Streak Length</div>
+            <div class="kpi-value" style="color:var(--cyan)">${item.length} GP</div>
+            <div class="kpi-detail">${item.active ? 'Currently Active!' : 'Regular Season'}</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Goals</div>
+            <div class="kpi-value">${item.g}</div>
+            <div class="kpi-detail">${(item.g / item.length).toFixed(2)} G/G</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Assists</div>
+            <div class="kpi-value">${item.a}</div>
+            <div class="kpi-detail">${(item.a / item.length).toFixed(2)} A/G</div>
+          </div>
+          <div class="kpi-card gold">
+            <div class="kpi-label">Total Points</div>
+            <div class="kpi-value">${item.pts}</div>
+            <div class="kpi-detail">${(item.pts / item.length).toFixed(2)} P/G</div>
+          </div>
+        </div>
+        <h4 style="margin:0 0 8px;color:var(--cyan)">Games in Streak (${games.length}) <small style="color:var(--text-muted);font-weight:400">— click any game for full box score</small></h4>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead><tr><th class="num">#</th><th>Date</th><th>Opponent</th><th class="num">G</th><th class="num">A</th><th class="num">Pts</th><th class="num">Score</th></tr></thead>
+            <tbody>
+              ${games.map((g, i) => `
+                <tr class="clickable" data-open-game="${g.sid}:${g.gid}:regular">
+                  <td class="num" style="color:var(--text-muted)">${i + 1}</td>
+                  <td style="white-space:nowrap">${esc(g.d)}</td>
+                  <td><button class="link-btn" data-open-opp-team="${esc(g.opp)}">${esc(g.opp)}</button></td>
+                  <td class="num">${g.g}</td>
+                  <td class="num">${g.a}</td>
+                  <td class="num"><strong>${g.p}</strong></td>
+                  <td class="num" style="white-space:nowrap">${esc(g.sc)} ${resultBadge(g.res)}</td>
+                </tr>
+              `).join('')}
+            </tbody>
+          </table>
+        </div>
+      `
+    );
+  }
+
   // ---- Global Event Delegation ----
   document.addEventListener('click', (e) => {
     const gwgBtn = e.target.closest('[data-open-gwg]');
@@ -4412,6 +5530,13 @@
       e.stopPropagation();
       const [pname, flt, sid] = gwgBtn.dataset.openGwg.split('|');
       openPlayerModal(pname, { view: 'gwg', filter: flt || 'all', seasonId: sid || null });
+      return;
+    }
+    const stGoalBtn = e.target.closest('[data-open-st-goal]');
+    if (stGoalBtn) {
+      e.stopPropagation();
+      const [pname, view, flt, sid] = stGoalBtn.dataset.openStGoal.split('|');
+      openPlayerModal(pname, { view: view || 'ppg', filter: flt || 'all', seasonId: sid || null });
       return;
     }
     const playerBtn = e.target.closest('[data-open-player]');
@@ -4449,6 +5574,18 @@
       e.stopPropagation();
       closeModal();
       switchTab('season', seasonBtn.dataset.openSeason);
+      return;
+    }
+    const streakRow = e.target.closest('[data-open-streak]');
+    if (streakRow) {
+      const [sm, cat, idx] = streakRow.dataset.openStreak.split(':');
+      openStreakModal(sm, cat, idx);
+      return;
+    }
+    const pStreakRow = e.target.closest('[data-open-pstreak]');
+    if (pStreakRow) {
+      const [cat, idx] = pStreakRow.dataset.openPstreak.split(':');
+      openPlayerStreakModal(cat, idx);
       return;
     }
     const gameEl = e.target.closest('[data-open-game]');
